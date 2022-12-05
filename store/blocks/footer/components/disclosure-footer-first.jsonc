@@ -1,0 +1,69 @@
+{
+    "react-flex-layout-col#disclosure-footer-first": {
+        "title": "Disclosure 1",
+        "children": [
+            "disclosure-layout#disclosure-footer-first"
+        ],
+        "props": {
+            "blockClass": "disclosure-footer-area"
+        }
+    },
+
+    "disclosure-layout#disclosure-footer-first": {
+        "children": ["disclosure-trigger#disclosure-footer-first", "disclosure-content#disclosure-footer-first"]
+    },
+
+    "disclosure-trigger#disclosure-footer-first": {
+        "children": ["rich-text#disclosure-footer-first-title"]
+    },
+
+    "rich-text#disclosure-footer-first-title": {
+        "title": "Trigger Text",
+        "props": {
+            "text": "Conheça o bom de beer"
+        }
+    },
+
+    "disclosure-content#disclosure-footer-first": {
+        "title": "Links",
+        "children": [
+            "link#content-first-link-1",
+            "link#content-first-link-2",
+            "link#content-first-link-3",
+            "link#content-first-link-4"
+        ]
+    },
+
+
+    "link#content-first-link-1": {
+        "title": "Link 1",
+        "props": {
+          "href": "/",
+          "label": "Sobre o Bom de Beer"
+        }
+    },
+
+    "link#content-first-link-2": {
+        "title": "Link 2",
+        "props": {
+          "href": "/",
+          "label": "Conheça nosso blog"
+        }
+    },
+
+    "link#content-first-link-3": {
+        "title": "Link 3",
+        "props": {
+          "href": "/",
+          "label": "Minha Conta"
+        }
+    },
+
+    "link#content-first-link-4": {
+        "title": "Link 4",
+        "props": {
+          "href": "/",
+          "label": "Meus Pedidos"
+        }
+    }
+}

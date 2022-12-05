@@ -1,0 +1,33 @@
+{
+    "react-flex-layout-col#disclosure-pdp-share": {
+        "title": "Disclosure Share",
+        "children": [
+            "disclosure-layout#disclosure-pdp-first"
+        ],
+        "props": {
+            "blockClass": "disclosure-pdp-share"
+        }
+    },
+
+    "disclosure-layout#disclosure-pdp-first": {
+        "children": ["disclosure-trigger#disclosure-pdp-first", "disclosure-content#disclosure-pdp-first"]
+    },
+
+    "disclosure-trigger#disclosure-pdp-first": {
+        "children": ["rich-text#disclosure-pdp-first-title"]
+    },
+
+    "rich-text#disclosure-pdp-first-title": {
+        "title": "Trigger Text",
+        "props": {
+            "text": "Compartilhar"
+        }
+    },
+
+    "disclosure-content#disclosure-pdp-first": {
+        "title": "Links",
+        "children": [
+            "share#default"
+        ]
+    }
+}

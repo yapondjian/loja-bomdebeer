@@ -1,0 +1,36 @@
+{
+    "modal-trigger#lgpd": {
+        "title": "Modal LGPD",
+        "children": [
+            "modal-layout#lgpd"
+        ],
+        "props": {
+            "trigger": "load-session",
+            "blockClass": "lgpd"
+        }
+    },
+    "modal-layout#lgpd": {
+        "children": [
+            "rich-text#modal-lgpd-content",
+            "modal-actions.close"
+        ],
+        "props": {
+            "backdrop": "none",
+            "fullScreen": false,
+            "blockClass": "lgpd",
+            "scroll": "body"
+        }
+    },
+    "rich-text#modal-lgpd-content": {
+        "title": "LGPD Text",
+        "props": {
+            "text": "Este site usa cookies para garantir que você obtenha a melhor experiência em nosso site. [Saiba Mais](https://www.cookiesandyou.com/)",
+            "blockClass": "lgpd"
+        }
+    },
+    "modal-actions.close": {
+        "props": {
+            "label": "Prosseguir"
+        }
+    }
+}

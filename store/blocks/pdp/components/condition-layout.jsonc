@@ -1,0 +1,59 @@
+{
+    "condition-layout.product#availability":{
+        "props": {
+            "conditions": [
+              {
+                "subject": "isProductAvailable"
+              }
+            ],
+            "Then": "react-flex-layout-col#product-wrapper-qtd-bt-shipping",
+            "Else": "react-flex-layout-row#availability"
+          }
+    },
+    "react-flex-layout-col#product-wrapper-qtd-bt-shipping":{
+        "children":[
+            "react-flex-layout-row#product-quantity-buy-button",
+            "react-flex-layout-col#disclosure-pdp-share",
+            "react-flex-layout-row#shipping-simulator"
+        ],
+        "props":{
+            "blockClass":"qtd-bt-shipping"
+        }
+    },
+    "react-flex-layout-row#product-quantity-buy-button":{
+        "children":[
+            "flex-layout.row#product-quantity",
+            "flex-layout.row#buy-button"
+        ],
+        "props":{
+            "blockClass":"product-quantity-buy-button"
+        }
+    },
+    "flex-layout.row#product-quantity":{
+        "children":[
+          "product-quantity"
+        ],
+        "props":{
+          "blockClass":"product-quantity-pdp"
+        }
+    },
+    "flex-layout.row#buy-button": {
+        "props": {
+          "marginTop": 4,
+          "marginBottom": 7,
+          "blockClass": "buy-button-pdp"
+        },
+        "children": ["add-to-cart-button"]
+    },
+    "react-flex-layout-row#shipping-simulator":{
+        "children": ["shipping-simulator"],
+        "props":{
+          "justifyContent": "center",
+          "blockClass": "shipping-simulator-pdp"
+        }
+    },
+    
+    "react-flex-layout-row#availability": {
+        "children": ["AvailabilitySubscriber"]
+    }
+}

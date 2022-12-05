@@ -1,0 +1,14 @@
+{
+  "react-navbar": {},
+
+  "drawer#react-menu": {
+    "children": [
+      "react-navbar"
+    ],
+    "props": {
+      "maxWidth": 270,
+      "slideDirection": "leftToRight",
+      "blockClass": "menu-mobile"
+    }
+  }
+}

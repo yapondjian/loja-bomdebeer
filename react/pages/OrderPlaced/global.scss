@@ -1,0 +1,118 @@
+:global(.vtex-order-placed-2-x-printButtonWrapper){
+    :global(.vtex-button){
+        color: #FFF;
+        background-color: #F1B51C;
+        border-radius: 4px;
+        border-color: #F1B51C;
+    }
+}
+
+:global(.vtex-order-placed-2-x-noticeListItem){
+    :global(.vtex-button){
+        color: #FFF;
+        background-color: #F1B51C;
+        border-radius: 4px;
+        border-color: #F1B51C;
+
+        &:hover{
+            background-color: #E99A00;
+            border-color: #E99A00;
+        }
+    }
+}
+
+:global(.vtex-order-placed-2-x-barCodeContainer){
+    :global(.vtex-order-placed-2-x-barCodeWrapper){
+        border: none;
+        gap: 20px;
+        :global(.vtex-order-placed-2-x-barCodeNumber){
+            border: 1px solid #B7B7B7;
+            border-radius: 4px;
+            font-size: 16px;
+            padding: 15px 0;
+            padding-right: 50px;
+            padding-left: 10px;
+        }
+
+        :global(.vtex-order-placed-2-x-barCodeCopyButtonWrapper){
+            :global(.vtex-button){
+                font-size: 13px;
+                color: #F1B51C;
+                border: 2px solid #F1B51C;
+                border-radius: 4px;
+                color: #F1B51C;
+                &:hover{
+                    background-color: #f1b51c1a;
+                }
+            }
+        }
+    }
+}
+
+:global(.vtex-flex-layout-0-x-flexRowContent--confirmationButtons){
+    :global(.vtex-button){
+        color: #F1B51C;
+        background-color: #fff;
+        border: 2px solid #F1B51C;
+        border-radius: 4px;
+
+        &:hover{
+            background-color: #f1b51c1a;
+        }
+    }
+}
+
+:global(.vtex-order-placed-2-x-bankInvoiceEmbedWrapper){
+    :global(.vtex-button){
+        background-color: #F1F1F1;
+        text-transform: capitalize;
+        color: #686868;
+        font-size: 13px;
+        &:hover{
+            background-color: #f1f1f125;
+        }
+    }
+}
+
+:global(.vtex-order-placed-2-x-orderOptionsWrapper){
+    :global(.vtex-order-placed-2-x-updateOrderButton){
+        :global(.vtex-button){
+            background-color: #fff;
+            color: #F1B51C;
+            border: 2px solid #F1B51C;
+            border-radius: 4px;
+
+            &:hover{
+                background-color: #f1b51c1a;
+            }
+        }
+    }
+    :global(.vtex-order-placed-2-x-myOrdersButton){
+        :global(.vtex-button){
+            background-color: #fff;
+            color: #F1B51C;
+            border: 2px solid #F1B51C;
+            border-radius: 4px;
+
+            &:hover{
+                background-color: #f1b51c1a;
+            }
+        }
+    }
+}
+
+:global(.vtex-order-placed-2-x-orderPaymentItem){
+    :global(.mt5){
+        :global(.vtex-button){
+            color: #FFF;
+            background-color: #F1B51C;
+            border-radius: 4px;
+            border-color: #F1B51C;
+
+            &:hover{
+                background-color: #E99A00;
+                border-color: #E99A00;
+            }
+        }
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "react-flex-layout-col#copyright-footer": {
+        "title": "Copyright",
+        "children": [
+            "rich-text#copyright-footer",
+            "image#infra-logo"
+        ],
+        "props": {
+          "blockClass": "copyright-footer"
+        }
+    },
+
+    "rich-text#copyright-footer": {
+        "title": "Text",
+        "props": {
+            "textAlignment": "CENTER",
+            "textPosition": "CENTER",
+            "text": "© Copyright 2019 - Marca Brasil | A Marca é operada na Av. Magalhães de Castro, 4800 - Jardim Panorama do Oeste, São Paulo - SP, 05679-010 | (11) 2108-4463. A loja online Marca é operada pela Infracommerce Negócios e Soluções em Internet Ltda. CNPJ 15.427.207/0001-14 - Av. Doutor Cardoso De Melo, 1855,15 andar Conjunto 151, Jardim Paulistano - 04548-005 - São Paulo/SP."
+        }
+    },
+
+    "image#infra-logo": {
+        "title": "Infra Logo",
+        "props": {
+          "src": "/arquivos/infra-logo.png",
+          "maxHeight": 35,
+          "blockClass": "infra-logo"
+        }
+    }
+}

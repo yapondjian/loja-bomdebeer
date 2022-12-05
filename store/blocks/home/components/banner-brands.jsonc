@@ -1,0 +1,86 @@
+{
+  "react-flex-layout-row#banner-slider-brands": {
+    "title": "Brands",
+    "children": [
+      "rich-text#banner-slider-brands",
+      "react-slider-layout#banner-slider-brands"
+    ],
+    "props": {
+      "blockClass": "brands-row"
+    }
+  },
+
+  "rich-text#banner-slider-brands": {
+    "title": "Title",
+    "props": {
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "text": "Mais de dez mil rótulos estão aqui",
+      "blockClass": "banner-slider-brands"
+    }
+  },
+
+  "react-slider-layout#banner-slider-brands": {
+    "title": "Banner Brands Slider",
+    "children": ["list-context.image-list#banner-slider-brands"],
+    "props": {
+      "blockClass": "banner-slider-brands"
+    }
+  },
+
+  "list-context.image-list#banner-slider-brands": {
+    "title": "Slider Images List",
+    "children": ["slider-layout#banner-slider-brands"],
+    "props": {
+      "images": [
+        {
+          "image": "/arquivos/banner-brands-itaipava.png",
+          "mobileImage": "/arquivos/banner-brands-itaipava.png"
+        },
+        {
+          "image": "/arquivos/banner-brands-weltenburger.png",
+          "mobileImage": "/arquivos/banner-brands-weltenburger.png"
+        },
+        {
+          "image": "/arquivos/banner-brands-tnt.png",
+          "mobileImage": "/arquivos/banner-brands-tnt.png"
+        },
+        {
+          "image": "/arquivos/banner-brands-petra.png",
+          "mobileImage": "/arquivos/banner-brands-petra.png"
+        },
+        {
+          "image": "/arquivos/banner-brands-nordka.png",
+          "mobileImage": "/arquivos/banner-brands-nordka.png"
+        },
+        {
+          "image": "/arquivos/banner-brands-itaipava_zero.png",
+          "mobileImage": "/arquivos/banner-brands-itaipava_zero.png"
+        },
+        {
+          "image": "/arquivos/banner-brands-itaipava_go_draft.png",
+          "mobileImage": "/arquivos/banner-brands-itaipava_go_draft.png"
+        }
+      ]
+    }
+  },
+
+  "slider-layout#banner-slider-brands": {
+    "title": "Slider Layout Configs",
+    "props": {
+      "itemsPerPage": {
+        "desktop": 6,
+        "tablet": 3,
+        "phone": 4
+      },
+      "infinite": true,
+      "showNavigationArrows": "always",
+      "showPaginationDots": "never",
+      "blockClass": "banner-slider-brands",
+      "arrowSize": {
+        "desktop": 15,
+        "mobile": 15
+      }
+    }
+  }
+}

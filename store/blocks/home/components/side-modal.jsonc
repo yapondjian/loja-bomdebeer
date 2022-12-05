@@ -1,0 +1,94 @@
+{
+    "react-flex-layout-row#side-modal": {
+        "title": "Side Modal Newsletter",
+        "children": [
+            "modal-trigger#side-modal"
+        ],
+        "props":{
+            "blockClass": "side-modal"
+            // "justifyContent":"flex-end"
+        }
+    },
+
+    "modal-trigger#side-modal": {
+        "children": [
+          "rich-text#side-modal",
+          "modal-layout#side-modal"
+        ],
+        "props":{
+            "trigger":"click"
+        }
+    },
+
+    "rich-text#side-modal": {
+        "title": "Button Title",
+        "props": {
+            "blockClass": "side-modal-button",
+            "text": "GANHE 10% OFF !"
+        }
+    },
+
+    "modal-layout#side-modal": {
+        "children": [
+          "react-newsletter-sidebar"
+            // "rich-text#modal-content",
+            // "react-flex-layout-row#side-modal-inputs"
+        ],
+        "props": {
+            "blockClass": "side"
+        }
+    },
+
+    "rich-text#modal-content": {
+        "title": "Form Title",
+        "props": {
+            "blockClass": "modal-title",
+            "text": "CADASTRE-SE PARA ACESSO AS OFERTAS E CONTEÚDOS EXCLUSIVOS!"
+        }
+    },
+
+    "react-flex-layout-row#side-modal-inputs":{
+        "title": "Form",
+        "children":[
+            "newsletter-form#side-modal"
+        ],
+        "props":{
+            "justifyContent":"center"
+        }
+    },
+
+    "newsletter-form#side-modal": {
+        "children": [
+            "newsletter-input-name#side-modal",
+            "newsletter-input-email#side-modal",
+            "newsletter-checkbox-confirmation#side-modal",
+            "newsletter-submit#side-modal"
+        ]
+    },
+
+    "newsletter-input-email#side-modal":{
+        "props":{
+            "blockClass":"side",
+            "placeholderText":"email"
+        }
+    },
+    "newsletter-input-name#side-modal":{
+        "props":{
+            "blockClass":"side",
+            "placeholderText":"nome"
+        }
+    },
+
+    "newsletter-checkbox-confirmation#side-modal": {
+        "props": {
+            "checkboxLabel": "Eu concordo com os Termos & Condições e Política de Privacidade"
+        }
+    },
+
+    "newsletter-submit#side-modal":{
+        "props":{
+            "blockClass":"side",
+            "submitButtonLabel":"CADASTRAR"
+        }
+    }
+}

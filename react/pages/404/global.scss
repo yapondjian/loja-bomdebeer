@@ -1,0 +1,57 @@
+:global(.flex-layout-row-wrapper.page-404) {
+    display: flex;
+    flex-direction: column;
+     :global(.flex-layout-col-wrapper.page-404-content) {
+        padding: 0 24px;
+        background-image: url("/arquivos/bg-not-found.png");
+        background-repeat: repeat;
+        // text
+         :global(.vtex-rich-text-0-x-wrapper--page-404-number) {
+            font-family: 'Lato';
+            font-style: normal;
+            font-weight: 700;
+            font-size: 150px;
+            line-height: 180px;
+            text-align: center;
+            letter-spacing: 16px;
+            margin: 40px 0 12px;
+            color: #F1B51C;
+             :global(.vtex-rich-text-0-x-paragraph--page-404-number) {
+                margin: 0;
+            }
+        }
+
+        :global(.vtex-store-link-0-x-link--page-404){
+            width: 204px;
+            height: 50px;
+            display: flex;
+            justify-content: center;
+            background: #F1B51C;
+            border-radius: 4px;
+            align-items: center;
+            text-decoration: none;
+            margin-bottom: 50px;
+            margin-top: 20px;
+        }
+        :global(.vtex-store-link-0-x-label--page-404){
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 600;
+            font-size: 13px;
+            line-height: 18px;
+            color: #fff;
+        }
+
+         :global(.vtex-rich-text-0-x-paragraph--page-404) {
+            font-family: 'Lato';
+            font-style: normal;
+            font-weight: 400;
+            font-size: 13px;
+            line-height: 24px;
+            text-align: center;
+            color: #1F1F1F;
+        }
+
+
+    }
+}

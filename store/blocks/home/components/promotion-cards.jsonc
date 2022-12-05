@@ -1,0 +1,55 @@
+{
+  "react-slider-layout#promotion-card-slide": {
+    "title": "Promotion Card Slider",
+    "children": ["list-context.image-list#promotion-card-slide"],
+    "props": {
+      "blockClass": "promotion-card-slide"
+    }
+  },
+
+  "list-context.image-list#promotion-card-slide": {
+    "title": "Slider Images List",
+    "children": ["slider-layout#promotion-card-slide"],
+    "props": {
+      "images": [
+        {
+          "image": "/arquivos/promotion-cards-image1.jpg",
+          "mobileImage": "/arquivos/promotion-cards-image1.jpg"
+        },
+        {
+          "image": "/arquivos/promotion-cards-image2.jpg",
+          "mobileImage": "/arquivos/promotion-cards-image2.jpg"
+        },
+        {
+          "image": "/arquivos/promotion-cards-image3.jpg",
+          "mobileImage": "/arquivos/promotion-cards-image3.jpg"
+        },
+        {
+          "image": "/arquivos/promotion-cards-image4.jpg",
+          "mobileImage": "/arquivos/promotion-cards-image4.jpg"
+        }
+      ]
+    }
+  },
+
+  "slider-layout#promotion-card-slide": {
+    "title": "Slider Layout Configs",
+    "props": {
+      "itemsPerPage": {
+        "desktop": 4,
+        "tablet": 3,
+        "phone": 2
+      },
+      "infinite": true,
+      "showNavigationArrows": "never",
+      "showPaginationDots": "never",
+      "blockClass": "promotion-card-slide",
+      "centerMode": {
+        "desktop": "disabled",
+        "tablet": "to-the-left",
+        "phone": "to-the-left"
+      },
+      "centerModeSlidesGap": 0
+    }
+  }
+}

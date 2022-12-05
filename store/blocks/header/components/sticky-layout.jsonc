@@ -1,0 +1,42 @@
+{
+  "sticky-layout#header-mobile": {
+      "children": [
+        "react-flex-layout-row#header-mobile-row",
+        "thermometer"
+      ]
+  },
+  "react-flex-layout-row#header-mobile-row": {
+      "children": [
+          "drawer#react-menu",
+          "react-flex-layout-col#logo",
+          "react-flex-layout-col#search-bar-mobile",
+          "react-flex-layout-col#login-header",
+          "react-flex-layout-col#wishlist",
+          "react-flex-layout-col#minicart"
+      ]
+  },
+
+  "sticky-layout#header-desktop": {
+      "children": [
+          "react-flex-layout-row#header-desktop-row",
+          "react-navbar",
+          "thermometer"
+      ]
+  },
+
+  "react-flex-layout-row#header-desktop-row": {
+      "title": "Header Row",
+      "children": [
+          "react-flex-layout-col#logo",
+          "react-flex-layout-col#search-bar-desktop",
+          "react-flex-layout-col#login-header",
+          "react-flex-layout-col#wishlist",
+          "react-flex-layout-col#minicart"
+
+      ],
+      "props": {
+        "blockClass": "header-row",
+        "alignItems": "flex-start"
+      }
+  }
+}
