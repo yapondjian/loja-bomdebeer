@@ -6,7 +6,7 @@
         "blockClass": "banner-list"
       }
     },
-  
+
     "list-context.image-list#banner-list": {
       "title": "Slider Images List",
       "children": ["slider-layout#banner-list"],
@@ -31,7 +31,7 @@
         ]
       }
     },
-  
+
     "slider-layout#banner-list": {
       "title": "Slider Layout Configs",
       "props": {
@@ -39,6 +39,10 @@
           "desktop": 1,
           "tablet": 1,
           "phone": 1
+        },
+        "autoplay": {
+          "stopOnHover":true,
+          "timeout": 4000
         },
         "infinite": true,
         "showNavigationArrows": "always",
