@@ -1,0 +1,41 @@
+{
+    "react-flex-layout-col#disclosure-footer-fourth": {
+        "title": "Disclosure 4",
+        "children": [
+            "disclosure-layout#disclosure-footer-fourth"
+        ],
+        "props": {
+            "blockClass": "disclosure-footer-area"
+        }
+    },
+
+    "disclosure-layout#disclosure-footer-fourth": {
+        "children": ["disclosure-trigger#disclosure-footer-fourth", "disclosure-content#disclosure-footer-fourth"]
+    },
+
+    "disclosure-trigger#disclosure-footer-fourth": {
+        "children": ["rich-text#disclosure-footer-fourth-title"]
+    },
+
+    "rich-text#disclosure-footer-fourth-title": {
+        "title": "Trigger Text",
+        "props": {
+            "text": "Formas de pagamento"
+        }
+    },
+
+    "disclosure-content#disclosure-footer-fourth": {
+        "children": [
+            "image#disclosure-footer-fourth-image-1"
+        ]
+    },
+
+    "image#disclosure-footer-fourth-image-1": {
+        "title": "Image",
+        "props": {
+          "src": "/arquivos/formasdepag.png",
+          "maxHeight": 66,
+          "blockClass": "payment"
+        }
+    }
+}

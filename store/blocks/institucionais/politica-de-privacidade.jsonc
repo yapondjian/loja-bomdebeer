@@ -1,0 +1,44 @@
+{
+    "store.custom#institucional-politica-de-privacidade":{
+        "children":[
+            "react-flex-layout-row#institucional-politica-de-privacidade"
+        ]
+    },
+
+    "react-flex-layout-row#institucional-politica-de-privacidade":{
+        "children":[
+            "react-flex-layout-col#institucional-menu",
+            "react-flex-layout-col#institucional-content--politica-de-privacidade"
+        ],
+        "props":{
+            "justifyContent": "space-between",
+            "blockClass": "institucional-main"
+        }
+    },
+
+    "react-flex-layout-col#institucional-content--politica-de-privacidade":{
+        "children":[
+            "rich-text#institucional-politica-de-privacidade-title",
+            "rich-text#institucional-politica-de-privacidade-paragraph"
+        ],
+        "props":{
+            "blockClass": "institucional-content"
+        }
+    },
+
+    "rich-text#institucional-politica-de-privacidade-title":{
+        "title": "Title",
+        "props":{
+            "text": "# Politica de privacidade",
+            "blockClass": "institucional-title"
+        }
+    },
+
+    "rich-text#institucional-politica-de-privacidade-paragraph":{
+        "title": "Paragraph",
+        "props":{
+            "text": "O pagamento e a entrega são processados pela empresa SYNAPCOM COMERCIO ELETRONICO LTDA – CNPJ 27.932.734/0001-65 – Rodovia Coronel Polícia Militar Nelson Tranchesi 1730, Itapevi/SP, CEP 06696-110. A Synapcom é responsável pelos reembolsos, devoluções, cancelamentos, SAC e demais questões relacionadas ao pagamento.\n \n A loja online BOM DE BEER tem como objetivo ser um centro comercial virtual para a promoção e comercialização varejista de produtos e/ou serviços relacionadas à indústria de alimentos e bebidas, acessórios e vestuários.\n \n A loja online BOM DE BEER tem o compromisso com a privacidade e a segurança de seus clientes durante todo o processo de navegação e compra no site. Os dados cadastrais dos clientes não são vendidos, trocados ou divulgados para terceiros, exceto quando essas informações são necessárias para o processo de entrega ou para cobrança. Os dados cadastrais são fundamentais para que o pedido chegue em segurança, na sua casa, de acordo com nosso prazo de entrega. \n \n A loja online BOM DE BEER utiliza cookies e informações de sua navegação (sessão do browser) com o objetivo de traçar um perfil do público que visita o site e aperfeiçoar sempre nossos serviços, produtos, conteúdos e garantir as melhores ofertas e promoções pra você. Durante todo este processo, mantemos suas informações em sigilo absoluto. Vale lembrar que seus dados são registrados pela BOM DE BEER de forma automatizada, dispensando manipulação humana. Para que estes dados permaneçam intactos, nós desaconselhamos expressamente a divulgação de sua senha a terceiros, mesmo a amigos e parentes.\n \n O outro fator que identifica a segurança do site é a imagem do desenho de um cadeado fechado sempre que você estiver navegando em uma página segura.\n \n Nunca solicitamos nenhum tipo de confirmação de dados ou informação no corpo do e- mail, tampouco nenhum cadastro também é realizado através de e-mails. Principalmente alteração/confirmação de senha.\n \n Utilizaremos seu e-mail para envio de promoções e lançamentos de produtos em nosso site, desde que você tenha previamente autorizado em seu cadastro na BOM DE BEER.\n \n Caso não deseje receber nossas ofertas por e-mail, clique no link de descadastro que segue em todos os e-mails enviados.",
+            "blockClass": "institucional-paragraph"
+        }    
+    }
+}

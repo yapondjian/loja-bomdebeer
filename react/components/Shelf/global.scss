@@ -1,0 +1,55 @@
+   /* Shelf 1 Row */
+   :global(.shelf-row) {
+        flex-direction: column;
+        width: 95%;
+        margin: 0 auto 22px;
+        @media only screen and (min-width: 1026px) {
+            margin-bottom: 64px;
+            max-width: 1195px;
+            width: 90%;
+        }
+        :global(.shelf-slide) {
+            border: 0;
+            border-radius: 0;
+            @media only screen and (min-width: 1026px) {}
+        }
+       /* Title Container */
+        :global(.vtex-rich-text-0-x-container--banner-slider-shelf) {
+            margin-bottom: 11px;
+            @media only screen and (min-width: 1026px) {
+                margin-bottom: 32px;
+            }
+       }
+       /* Title */
+        :global(.vtex-rich-text-0-x-paragraph--banner-slider-shelf) {
+            font-family: 'Lato';
+            font-style: normal;
+            font-weight: 900;
+            font-size: 16px;
+            line-height: 19px;
+            text-align: center;
+            text-transform: uppercase;
+            color: #2A2A2A;
+            margin: 0;
+            @media only screen and (min-width: 1026px) {
+                font-size: 18px;
+                line-height: 22px;
+                text-align: center;
+                text-transform: uppercase;
+                color: #2A2A2A;
+                margin: 0;
+            }
+       }
+       /* Slider Container */
+        :global(.vtex-slider-layout-0-x-sliderLayoutContainer--shelf) {
+           flex-direction: column;
+       }
+       /* Slider Track Container */
+        :global(.vtex-slider-layout-0-x-sliderTrackContainer--shelf) {
+           margin-bottom: 14px;
+       }
+       /* Dots */
+        :global(.vtex-slider-layout-0-x-paginationDotsContainer--shelf) {
+           position: unset;
+       }
+   }

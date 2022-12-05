@@ -1,0 +1,160 @@
+/* Navbar */
+@media only screen and (min-width: 1026px) {
+  :global(.navbar-custom) {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    max-width: 1240px;
+    margin: 0 auto; } }
+
+:global(.navbar-custom) :global(.menu__list) {
+  list-style: none;
+  padding: 0;
+  margin: 0; }
+  @media only screen and (min-width: 1026px) {
+    :global(.navbar-custom) :global(.menu__list) {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      gap: 40px; } }
+
+@media only screen and (min-width: 1026px) {
+  :global(.navbar-custom) :global(.menu__item) {
+    position: relative; } }
+
+:global(.navbar-custom) :global(.menu__item):hover :global(.item__submenu) {
+  opacity: 1; }
+
+:global(.navbar-custom) :global(.menu__item):hover :global(.item__link) {
+  color: #FDBC1E; }
+  @media only screen and (min-width: 1026px) {
+    :global(.navbar-custom) :global(.menu__item):hover :global(.item__link)::after {
+      transform: rotate(180deg); } }
+
+:global(.navbar-custom) :global(.item__link) {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  color: #1E1E1E;
+  text-decoration: none;
+  display: block;
+  padding: 16px 0; }
+  @media only screen and (min-width: 1026px) {
+    :global(.navbar-custom) :global(.item__link) {
+      font-size: 14px;
+      line-height: 16px;
+      display: flex;
+      align-items: center; } }
+  @media only screen and (min-width: 1026px) {
+    :global(.navbar-custom) :global(.item__link)--submenu::after {
+      content: '';
+      background-image: url(/arquivos/new-arrow-down.png);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      width: 7px;
+      height: 3px;
+      display: block;
+      margin-left: 8px; } }
+
+@media only screen and (min-width: 1026px) {
+  :global(.navbar-custom) :global(.item__submenu) {
+    background-color: #FFFFFF;
+    box-shadow: 0px 17px 16px rgba(0, 0, 0, 0.08);
+    position: absolute;
+    left: 0;
+    top: 35px;
+    overflow: hidden;
+    opacity: 0;
+    transition: opacity .2s ease-in-out; } }
+
+:global(.navbar-custom) :global(.submenu-opened-enter) {
+  height: 0;
+  opacity: 0; }
+
+:global(.navbar-custom) :global(.submenu-opened-enter-active) {
+  height: 290px;
+  opacity: 1;
+  transition: opacity .2s ease-in-out, height .2s ease-in-out; }
+
+:global(.navbar-custom) :global(.submenu-opened-exit) {
+  opacity: 1; }
+
+:global(.navbar-custom) :global(.submenu-opened-exit-active) {
+  opacity: 0;
+  transition: opacity .2s ease-in-out, height .1s ease-in-out; }
+
+@media only screen and (min-width: 1026px) {
+  :global(.navbar-custom) :global(.submenu__content) {
+    display: flex;
+    width: auto;
+    overflow: hidden; } }
+
+@media only screen and (min-width: 1026px) {
+  :global(.navbar-custom) :global(.subemnu__image-link) {
+    display: block;
+    min-width: 314px;
+    margin: 23px;
+    margin-left: 0; } }
+
+@media only screen and (min-width: 1026px) {
+  :global(.navbar-custom) :global(.subemnu__image) {
+    width: 314px;
+    height: 244px;
+    display: block;
+    margin: auto;
+    border-radius: 6px; } }
+
+:global(.navbar-custom) :global(.submenu__list) {
+  list-style: none;
+  padding: 0;
+  margin: 0; }
+  @media only screen and (min-width: 1026px) {
+    :global(.navbar-custom) :global(.submenu__list) {
+      height: 100%;
+      width: 100%;
+      margin: 0;
+      max-width: 501px;
+      margin-right: auto;
+      padding: 23px; } }
+
+:global(.navbar-custom) :global(.submenu__item) {
+  min-width: 177px;
+  margin-bottom: 10px; }
+  :global(.navbar-custom) :global(.submenu__item):last-child {
+    margin-bottom: 0; }
+  @media only screen and (min-width: 1026px) {
+    :global(.navbar-custom) :global(.submenu__item):hover :global(.submenu__link) {
+      color: #FDBC1E; } }
+
+@media only screen and (min-width: 1026px) {
+  :global(.navbar-custom) :global(.submenu__link) {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 14px;
+    letter-spacing: 0.04em;
+    color: #686868;
+    text-decoration: none;
+    padding: 3px 0;
+    display: block;
+    width: 100%; } }
+
+:global(.navbar-opened-enter) {
+  height: 0;
+  opacity: 0; }
+
+:global(.navbar-opened-enter-active) {
+  height: 48px;
+  opacity: 1;
+  transition: opacity .2s ease-in-out; }
+
+:global(.navbar-opened-exit) {
+  height: 48px;
+  opacity: 1; }
+
+:global(.navbar-opened-exit-active) {
+  height: 0;
+  opacity: 0; }

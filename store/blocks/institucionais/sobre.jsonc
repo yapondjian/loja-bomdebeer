@@ -1,0 +1,74 @@
+{
+    "store.custom#institucional-sobre":{
+        "children":[
+            "react-flex-layout-row#institucional-sobre"
+        ]
+        
+    },
+    "react-flex-layout-row#institucional-sobre":{
+        "children":[
+            "react-flex-layout-col#institucional-menu",
+            "react-flex-layout-col#institucional-content--sobre"
+        ],
+        "props":{
+            "justifyContent": "space-between",
+            "blockClass": "institucional-main"
+        }
+        
+    },
+
+    
+    "react-flex-layout-col#institucional-content--sobre":{
+        "children":[
+            "rich-text#institucional-sobre-title",
+            "rich-text#institucional-sobre-subtitle",
+            "rich-text#institucional-sobre-subtitle-2",
+            "rich-text#institucional-sobre-paragraph",
+            "react-flex-layout-row#institucional-spacer",
+            "react-flex-layout-row#banner-slider-brands"
+        ],
+        "props":{
+            "blockClass": "institucional-content"
+        }
+    },
+
+    "rich-text#institucional-sobre-title":{
+        "title": "Title",
+        "props":{
+            "text": "# O Bom de beer",
+            "blockClass": "institucional-title"
+        }
+    },
+
+    "rich-text#institucional-sobre-subtitle":{
+        "title": "Subtitle",
+        "props":{
+            "text": "## Quem somos",
+            "blockClass": "institucional-subtitle"
+        }
+    },
+
+    "rich-text#institucional-sobre-subtitle-2":{
+        "title": "Subtitle",
+        "props":{
+            "text": "## Nossa História",
+            "blockClass": "institucional-subtitle"
+        }
+    },
+
+    "rich-text#institucional-sobre-paragraph":{
+        "title": "Paragraph",
+        "props":{
+            "text": "O Bom de Beer surgiu em 2016, como um espaço para conversar sobre cerveja. Aqui, nós mostramos que malte e lúpulo são muito mais do que meros ingredientes, e como a cultura cervejeira é gigante pelo mundo todo. Em 2019, nosso objetivo passou a ser ainda maior: Levar as cervejas especiais e a cultura cervejeira para todos! Aqui, você encontrará diversos rótulos e estilos de cerveja para receber em casa, além de produtos especiais. Quer sua cerveja favorita? O Bom de Beer leva até você!",
+            "blockClass": "institucional-paragraph"
+        }    
+    },
+
+    "react-flex-layout-row#institucional-spacer":{
+      "props":{
+          "blockClass":"institucional-spacer-40"
+      }
+    }
+
+
+}

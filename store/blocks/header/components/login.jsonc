@@ -1,0 +1,24 @@
+{
+    "react-flex-layout-col#login-header": {
+        "title": "Login",
+        "children": [
+            "login"
+        ],
+        "props": {
+          "blockClass": "login",
+          "alignItems": "center"
+        }
+    },
+    
+    "login": {
+        "props": {
+          "optionsTitle": "Escolha uma das opções para acessar sua conta",
+          "emailAndPasswordTitle": "Entrar com e-mail e senha",
+          "accessCodeTitle": "Por favor, informe seu e-mail",
+          "emailPlaceholder": "Insira seu e-mail",
+          "passwordPlaceholder": "Insira sua senha",
+          "showPasswordVerificationIntoTooltip": false,
+          "iconLabel": "Olá! Faça login ou cadastre-se"
+        }
+    }
+}

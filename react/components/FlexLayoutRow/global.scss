@@ -1,0 +1,9 @@
+/* Flex Layout Row Mobile First*/
+:global(.flex-layout-row-wrapper) {
+    display: flex;
+    width: 100%;
+
+    @media only screen and (min-width: 1026px) {
+
+    }
+}

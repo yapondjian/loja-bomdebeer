@@ -1,0 +1,31 @@
+/* Banner Slider Layout Mobile First */
+:global(.slider-layout-wrapper) {
+  width: 100%;
+  /* Dots */
+  /* Arrows */
+  /* Left Arrow */
+  /* Right Arrow */ }
+  @media only screen and (min-width: 1026px) {
+    :global(.slider-layout-wrapper) {
+      border: 2px solid #D3D3D3;
+      border-radius: 10px; } }
+  :global(.slider-layout-wrapper) :global(.vtex-slider-layout-0-x-paginationDot) {
+    background-color: #F1F1F1;
+    width: 6px !important;
+    height: 6px !important;
+    padding: 0; }
+  :global(.slider-layout-wrapper) :global(.vtex-slider-layout-0-x-paginationDot--isActive) {
+    background-color: #F1B51C; }
+  :global(.slider-layout-wrapper) :global(.vtex-slider-layout-0-x-sliderArrows) {
+    margin: 0;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.4);
+    padding: 0; }
+  @media only screen and (min-width: 1026px) {
+    :global(.slider-layout-wrapper) :global(.vtex-slider-layout-0-x-sliderLeftArrow) {
+      left: 0px;
+      padding: 10px 10px 10px 0px; } }
+  @media only screen and (min-width: 1026px) {
+    :global(.slider-layout-wrapper) :global(.vtex-slider-layout-0-x-sliderRightArrow) {
+      right: 0px;
+      padding: 10px 0 10px 10px; } }

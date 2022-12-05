@@ -1,0 +1,105 @@
+{
+    "store.custom#institucional-politica-de-entrega":{
+        "children":[
+            "react-flex-layout-row#institucional-politica-de-entrega"
+        ]
+    },
+
+    "react-flex-layout-row#institucional-politica-de-entrega":{
+        "children":[
+            "react-flex-layout-col#institucional-menu",
+            "react-flex-layout-col#institucional-content--politica-de-entrega"
+        ],
+        "props":{
+            "justifyContent": "space-between",
+            "blockClass": "institucional-main"
+        }
+    },
+
+    "react-flex-layout-col#institucional-content--politica-de-entrega":{
+        "children":[
+            "rich-text#institucional-politica-de-entrega-title",
+            "rich-text#institucional-politica-de-entrega-subtitle-1",
+            "rich-text#institucional-politica-de-entrega-paragraph",
+            "rich-text#institucional-politica-de-entrega-subtitle-2",
+            "rich-text#institucional-politica-de-entrega-paragraph-2",
+            "rich-text#institucional-politica-de-entrega-subtitle-3",
+            "rich-text#institucional-politica-de-entrega-paragraph-3",
+            "rich-text#institucional-politica-de-entrega-subtitle-4",
+            "rich-text#institucional-politica-de-entrega-paragraph-4"
+        ],
+        "props":{
+            "blockClass": "institucional-content"
+        }
+    },
+
+    "rich-text#institucional-politica-de-entrega-title":{
+        "title": "Title",
+        "props":{
+            "text": "# Política de entrega",
+            "blockClass": "institucional-title"
+        }
+    },
+
+    
+    "rich-text#institucional-politica-de-entrega-subtitle-1":{
+        "title": "Title",
+        "props":{
+            "text": "## Prazo de entrega",
+            "blockClass": "institucional-subtitle"
+        }
+    },
+
+    "rich-text#institucional-politica-de-entrega-paragraph":{
+        "title": "Paragraph",
+        "props":{
+            "text": "O prazo de entrega de produtos pode variar de acordo com a região de entrega, local de disponibilidade do produto e forma de pagamento. O cálculo do frete e prazo de entrega pode ser simulado após adicionar os produtos de interesse no carrinho de compras e clicar em CALCULAR para saber o prazo e valor da entrega\n \n Em seguida, você deve informar o CEP que o sistema automaticamente irá informar o prazo estimado para entrega e o valor do frete. Caso prefira, você também poderá acessar o campo acompanhe seu pedido, após realizar login e senha no site. Atente-se às nossas promoções de frete grátis pois nestes casos a simulação não irá considerar o valor do frete para estes itens do carrinho.\n \n Atenção: Sob qualquer circunstância, o prazo de entrega passa a valer após a confirmação de pagamento de seu pedido e aprovação da análise e liberação de crédito e não o momento da sua compra;\n \n Na compra de mais de um item por pedido, as entregas podem ser realizadas separadamente em datas diferentes, variando de acordo com a modalidade de entrega da transportadora e disponibilidade do produto. O prazo de cálculo do frete não leva em consideração esta possibilidade, informando a você apenas o menor prazo.\n \n Nossas entregas são realizadas entre às 8 e 22 horas, de segunda a sexta, alguns parceiros podem fazer entregas também aos sábados.\n \n Para pagamento por Cartão de Crédito, o prazo de aprovação é de até 48 horas. Será considerado como início da contagem do prazo, o dia útil seguinte ao dia de aprovação da análise e liberação de crédito e não o momento da sua compra.\n \n Pedidos feitos aos sábados, domingos ou feriados, serão despachados no segundo dia útil subsequente ao dia de aprovação da análise e liberação de crédito e não o momento da sua compra.\n \n Compras aprovadas pela análise de crédito até às 17h serão despachadas no dia seguinte, em caso de dia útil.\n \n A entrega poderá ser feita a terceiros, como porteiros de condomínios ou parentes, desde que assinem o comprovante de recebimento da mercadoria, não sendo possível agendar o horário e data de entrega de seus pedidos, cabendo ao cliente acompanhar o roteiro de entrega através do menu superior Meus Pedidos.\n \n É de responsabilidade do consumidor o preenchimento do cadastro correto, para a entrega do produto. O Bom de Beer não se responsabiliza caso não seja possível efetuar a entrega por motivo de erros no cadastro, como endereço, nome do recebedor, CEP ou falta de complemento (como, por exemplo, apartamento, complexo, bloco, lote e similares).\n \n As datas de entrega são estimadas, podendo haver pequenos atrasos devido à fatores externos ou de força maior.\n \n Serão realizadas até 3 tentativas de entrega, e caso nenhuma delas tenha sucesso, a sua encomenda retornará ao centro de distribuição do Bom de Beer para um novo envio. Será dado um novo prazo de entrega para o reenvio do produto.\n \n Caso a embalamgem estiver danificada, apresentar dados de violação ou quebra por favor recuse o pedido e entre em contato conosco.",
+            "blockClass": "institucional-paragraph"
+        }    
+    },
+    "rich-text#institucional-politica-de-entrega-subtitle-2":{
+        "title": "Title",
+        "props":{
+            "text": "## Entrega Express",
+            "blockClass": "institucional-subtitle"
+        }
+    },
+
+    "rich-text#institucional-politica-de-entrega-paragraph-2":{
+        "title": "Paragraph",
+        "props":{
+            "text": "A Entrega Express é a facilidade para comprar e receber seu produto em até 2h, disponível em algumas regiões de São Paulo em determinados dias e horários.\n \n O serviço de Entrega Express está disponível somente para produtos selecionados e frete correspondente.\n \n Disponível de segunda-feira à sábado, das 9h às 20h, exceto domingos e feriados.\n \n Compras aprovadas até às 20h serão entregues no mesmo dia até às 22h e, após às 20h, considerar o dia seguinte de acordo com calendário de funcionamento.\n \n Entrega disponível somente para pagamentos com cartão de débito, crédito e transferência bancária. O prazo de entrega passa a contar a partir da aprovação no pedido.\n \n A Entrega Express é válida para algumas regiões de São Paulo. Confira se o serviço está disponível para seu CEP no momento da compra.\n \n Atenção para os endereços comerciais, pois as entregas podem ocorrer após o horário comercial, até as 22h.",
+            "blockClass": "institucional-paragraph"
+        }    
+    },
+    "rich-text#institucional-politica-de-entrega-subtitle-3":{
+        "title": "Title",
+        "props":{
+            "text": "## Frete Expresso São Paulo",
+            "blockClass": "institucional-subtitle"
+        }
+    },
+
+    "rich-text#institucional-politica-de-entrega-paragraph-3":{
+        "title": "Paragraph",
+        "props":{
+            "text": "A opção de Entrega Expressa (Mesmo dia e Dia seguinte) é válida apenas para a faixa de CEP de 01000-000 à 05999-999 e 08000-000 à 08499-999 de São Paulo e não contempla outras regiões.\n \n Essas entregas são realizadas apenas em dias úteis, para pedidos fechados com cartão de crédito e com pagamentos e análise de crédito confirmados até as 14:30h para entregas no mesmo dia e 13:00h para entregas no dia seguinte.\n \n Atenção: Sob qualquer circunstância, o prazo de entrega passa a valer após a confirmação de pagamento de seu pedido e aprovação da análise e liberação de crédito e não o momento da sua compra. A entrega poderá ocorrer até as 22:00hrs, caso seja endereço comercial e não pudermos entregar até as 22:00hrs a entrega será feita no dia seguinte.",
+            "blockClass": "institucional-paragraph"
+        }    
+    },
+    "rich-text#institucional-politica-de-entrega-subtitle-4":{
+        "title": "Title",
+        "props":{
+            "text": "## Receba seu lúpulo",
+            "blockClass": "institucional-subtitle"
+        }
+    },
+
+    "rich-text#institucional-politica-de-entrega-paragraph-4":{
+        "title": "Paragraph",
+        "props":{
+            "text": "A entrega do Lúpulo em Flor será realizada para algumas regiões do país. Confira se o serviço está disponível para seu CEP no momento da compra.",
+            "blockClass": "institucional-paragraph"
+        }    
+    }
+}

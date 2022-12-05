@@ -1,0 +1,9 @@
+/* Flex Layout Col Mobile First */
+:global(.flex-layout-col-wrapper) {
+    display: flex;
+    flex-direction: column;
+    
+    @media only screen and (min-width: 1026px) {
+
+    }
+}

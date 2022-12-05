@@ -1,0 +1,141 @@
+:global(.vtex-search-result-3-x-notFound--layout) {
+  /* Shelf 1 Row */ }
+  :global(.vtex-search-result-3-x-notFound--layout) :global(.flex-layout-col-wrapper.not-found) {
+    padding: 0 24px;
+    background-image: url("/arquivos/bg-not-found.png");
+    background-repeat: repeat; }
+    :global(.vtex-search-result-3-x-notFound--layout) :global(.flex-layout-col-wrapper.not-found) :global(.vtex-store-components-3-x-imageElement--not-found) {
+      margin: 36px;
+      height: 60.27px;
+      width: 66px; }
+    :global(.vtex-search-result-3-x-notFound--layout) :global(.flex-layout-col-wrapper.not-found) :global(.vtex-rich-text-0-x-container--not-found) :global(.vtex-rich-text-0-x-paragraph--not-found) {
+      font-family: 'Lato';
+      font-style: normal;
+      font-weight: 400;
+      font-size: 13px;
+      line-height: 24px;
+      text-align: center;
+      color: #000000;
+      margin: 0; }
+    :global(.vtex-search-result-3-x-notFound--layout) :global(.flex-layout-col-wrapper.not-found) :global(.vtex-rich-text-0-x-container--not-found) :global(.vtex-rich-text-0-x-headingLevel2--not-found) {
+      margin: 6px 0;
+      font-family: 'Lato';
+      font-style: normal;
+      font-weight: 700;
+      font-size: 24px;
+      line-height: 30px;
+      text-align: center;
+      color: #1F1F1F; }
+    :global(.vtex-search-result-3-x-notFound--layout) :global(.flex-layout-col-wrapper.not-found) :global(.vtex-store-components-3-x-searchBarContainer) {
+      padding: 0;
+      margin-top: 31px;
+      margin-bottom: 46px; }
+      :global(.vtex-search-result-3-x-notFound--layout) :global(.flex-layout-col-wrapper.not-found) :global(.vtex-store-components-3-x-searchBarContainer) :global(.vtex-store-components-3-x-autoCompleteOuterContainer--not-found) :global(.vtex-input-prefix__group) {
+        border: none;
+        height: 100%;
+        position: relative; }
+        :global(.vtex-search-result-3-x-notFound--layout) :global(.flex-layout-col-wrapper.not-found) :global(.vtex-store-components-3-x-searchBarContainer) :global(.vtex-store-components-3-x-autoCompleteOuterContainer--not-found) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-searchBarIcon--not-found--clear) {
+          display: none; }
+        :global(.vtex-search-result-3-x-notFound--layout) :global(.flex-layout-col-wrapper.not-found) :global(.vtex-store-components-3-x-searchBarContainer) :global(.vtex-store-components-3-x-autoCompleteOuterContainer--not-found) :global(.vtex-input-prefix__group) :global(.vtex-styleguide-9-x-input) {
+          background: #FFFFFF;
+          border: 1px solid #F1F1F1;
+          border-radius: 2px;
+          padding-left: 60px; }
+        :global(.vtex-search-result-3-x-notFound--layout) :global(.flex-layout-col-wrapper.not-found) :global(.vtex-store-components-3-x-searchBarContainer) :global(.vtex-store-components-3-x-autoCompleteOuterContainer--not-found) :global(.vtex-input-prefix__group)::before {
+          content: url(/arquivos/search-bdb.png);
+          color: red;
+          font-size: 23px;
+          height: 20px;
+          width: 20px;
+          border-right: 1px solid #F1F1F1;
+          position: absolute;
+          padding: 3px 12px;
+          margin-top: 7px;
+          display: flex;
+          justify-content: center;
+          align-items: center; }
+        :global(.vtex-search-result-3-x-notFound--layout) :global(.flex-layout-col-wrapper.not-found) :global(.vtex-store-components-3-x-searchBarContainer) :global(.vtex-store-components-3-x-autoCompleteOuterContainer--not-found) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-externalSearchButtonWrapper--not-found) {
+          border: none; }
+          :global(.vtex-search-result-3-x-notFound--layout) :global(.flex-layout-col-wrapper.not-found) :global(.vtex-store-components-3-x-searchBarContainer) :global(.vtex-store-components-3-x-autoCompleteOuterContainer--not-found) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-externalSearchButtonWrapper--not-found) :global(.vtex-store-components-3-x-searchBarIcon--not-found--external-search) {
+            background: #F1B51C;
+            border-radius: 4px;
+            width: 105.84px;
+            height: 40px;
+            display: flex;
+            justify-content: center; }
+            :global(.vtex-search-result-3-x-notFound--layout) :global(.flex-layout-col-wrapper.not-found) :global(.vtex-store-components-3-x-searchBarContainer) :global(.vtex-store-components-3-x-autoCompleteOuterContainer--not-found) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-externalSearchButtonWrapper--not-found) :global(.vtex-store-components-3-x-searchBarIcon--not-found--external-search)::before {
+              content: 'Buscar ';
+              font-family: 'Open Sans';
+              font-style: normal;
+              font-weight: 600;
+              font-size: 13px;
+              color: #FFFFFF;
+              line-height: 18px;
+              display: flex;
+              align-items: center;
+              text-align: center; }
+            :global(.vtex-search-result-3-x-notFound--layout) :global(.flex-layout-col-wrapper.not-found) :global(.vtex-store-components-3-x-searchBarContainer) :global(.vtex-store-components-3-x-autoCompleteOuterContainer--not-found) :global(.vtex-input-prefix__group) :global(.vtex-store-components-3-x-externalSearchButtonWrapper--not-found) :global(.vtex-store-components-3-x-searchBarIcon--not-found--external-search) :global(.vtex-store-components-3-x-searchIcon--not-found) {
+              display: none !important; }
+        @media screen and (max-width: 640px) {
+          :global(.vtex-search-result-3-x-notFound--layout) :global(.flex-layout-col-wrapper.not-found) :global(.vtex-store-components-3-x-searchBarContainer) :global(.vtex-store-components-3-x-autoCompleteOuterContainer--not-found) :global(.vtex-input-prefix__group) {
+            display: flex;
+            flex-direction: column;
+            height: 100%; }
+            :global(.vtex-search-result-3-x-notFound--layout) :global(.flex-layout-col-wrapper.not-found) :global(.vtex-store-components-3-x-searchBarContainer) :global(.vtex-store-components-3-x-autoCompleteOuterContainer--not-found) :global(.vtex-input-prefix__group) :global(.vtex-styleguide-9-x-input) {
+              height: 40px; }
+            :global(.vtex-search-result-3-x-notFound--layout) :global(.flex-layout-col-wrapper.not-found) :global(.vtex-store-components-3-x-searchBarContainer) :global(.vtex-store-components-3-x-autoCompleteOuterContainer--not-found) :global(.vtex-input-prefix__group) :global(.vtex-input__suffix) {
+              width: 100%;
+              padding: 0; }
+              :global(.vtex-search-result-3-x-notFound--layout) :global(.flex-layout-col-wrapper.not-found) :global(.vtex-store-components-3-x-searchBarContainer) :global(.vtex-store-components-3-x-autoCompleteOuterContainer--not-found) :global(.vtex-input-prefix__group) :global(.vtex-input__suffix) :global(.vtex-store-components-3-x-suffixWrapper--not-found),
+              :global(.vtex-search-result-3-x-notFound--layout) :global(.flex-layout-col-wrapper.not-found) :global(.vtex-store-components-3-x-searchBarContainer) :global(.vtex-store-components-3-x-autoCompleteOuterContainer--not-found) :global(.vtex-input-prefix__group) :global(.vtex-input__suffix) :global(.vtex-store-components-3-x-externalSearchButtonWrapper--not-found),
+              :global(.vtex-search-result-3-x-notFound--layout) :global(.flex-layout-col-wrapper.not-found) :global(.vtex-store-components-3-x-searchBarContainer) :global(.vtex-store-components-3-x-autoCompleteOuterContainer--not-found) :global(.vtex-input-prefix__group) :global(.vtex-input__suffix) :global(.vtex-store-components-3-x-searchBarIcon--external-search) {
+                width: 100%;
+                padding: 0; }
+              :global(.vtex-search-result-3-x-notFound--layout) :global(.flex-layout-col-wrapper.not-found) :global(.vtex-store-components-3-x-searchBarContainer) :global(.vtex-store-components-3-x-autoCompleteOuterContainer--not-found) :global(.vtex-input-prefix__group) :global(.vtex-input__suffix) :global(.vtex-store-components-3-x-externalSearchButtonWrapper--not-found) {
+                margin-top: 10px; } }
+  :global(.vtex-search-result-3-x-notFound--layout) :global(.not-found-row) {
+    flex-direction: column;
+    width: 95%;
+    margin: 0 auto 22px;
+    /* Title Container */
+    /* Title */
+    /* Slider Container */
+    /* Slider Track Container */
+    /* Dots */ }
+    @media only screen and (min-width: 1026px) {
+      :global(.vtex-search-result-3-x-notFound--layout) :global(.not-found-row) {
+        margin-bottom: 64px;
+        max-width: 1195px;
+        width: 90%; } }
+    :global(.vtex-search-result-3-x-notFound--layout) :global(.not-found-row) :global(.shelf-slide-not-found) {
+      border: 0;
+      border-radius: 0; }
+    :global(.vtex-search-result-3-x-notFound--layout) :global(.not-found-row) :global(.vtex-rich-text-0-x-container--banner-slider-not-found) {
+      margin-bottom: 11px; }
+      @media only screen and (min-width: 1026px) {
+        :global(.vtex-search-result-3-x-notFound--layout) :global(.not-found-row) :global(.vtex-rich-text-0-x-container--banner-slider-not-found) {
+          margin-bottom: 32px; } }
+    :global(.vtex-search-result-3-x-notFound--layout) :global(.not-found-row) :global(.vtex-rich-text-0-x-paragraph--banner-slider-not-found) {
+      font-family: 'Lato';
+      font-style: normal;
+      font-weight: 900;
+      font-size: 16px;
+      line-height: 19px;
+      text-align: center;
+      text-transform: uppercase;
+      color: #2A2A2A;
+      margin: 0; }
+      @media only screen and (min-width: 1026px) {
+        :global(.vtex-search-result-3-x-notFound--layout) :global(.not-found-row) :global(.vtex-rich-text-0-x-paragraph--banner-slider-not-found) {
+          font-size: 18px;
+          line-height: 22px;
+          text-align: center;
+          text-transform: uppercase;
+          color: #2A2A2A;
+          margin: 0; } }
+    :global(.vtex-search-result-3-x-notFound--layout) :global(.not-found-row) :global(.vtex-slider-layout-0-x-sliderLayoutContainer--not-found) {
+      flex-direction: column; }
+    :global(.vtex-search-result-3-x-notFound--layout) :global(.not-found-row) :global(.vtex-slider-layout-0-x-sliderTrackContainer--not-found) {
+      margin-bottom: 14px; }
+    :global(.vtex-search-result-3-x-notFound--layout) :global(.not-found-row) :global(.vtex-slider-layout-0-x-paginationDotsContainer--not-found) {
+      position: unset; }

@@ -1,0 +1,142 @@
+{
+    "react-flex-layout-col#about-product":{
+        "children":[
+            "rich-text#about-product",
+            "react-flex-layout-col#product-description-1",
+            "react-flex-layout-col#product-description-2"
+        ],
+        "props":{
+            "alignItems":"center",
+            "blockClass":"about-product-pdp"
+        }
+    },
+
+    "rich-text#about-product":{
+        "props":{
+            "text":"### DICA DOS MESTRES CERVEJEIROS",
+            "blockClass":"about-product-title"
+        }
+    },
+
+
+    ////////////////////////////////////////////////////////////////////////////////
+    ///// DESCRIPTION 1
+
+    "react-flex-layout-col#product-description-1":{
+        "children":[
+            "react-flex-layout-col#product-description-1-container"
+        ],
+        "props":{
+            "blockClass":"product-description"
+        }
+    },
+
+    "rich-text#prod-description-title-1":{
+        "props":{
+            "text":"### SOBRE O PRODUTO",
+            "blockClass":"prod-description-title"
+        }
+    },
+
+    "react-flex-layout-col#product-description-1-container":{
+        "children":[
+            "react-flex-layout-col#product-text-wrapper-1",
+            "image#product-image-1"
+        ],
+        "props":{
+            "blockClass":["product-description-container container-1"]
+        }
+    },
+
+    "react-flex-layout-col#product-text-wrapper-1":{
+        "children":[
+            "rich-text#prod-description-title-1",
+            "rich-text#prod-description-text-1",
+            "link#product-link-1"
+        ],
+        "props":{
+            "blockClass":"product-text-wrapper"
+        }
+    },
+
+    "link#product-link-1":{
+        "props":{
+            "href":"/",
+            "label":"SAIBA MAIS"
+        }
+    },
+
+    "rich-text#prod-description-text-1":{
+        "props":{
+            "blockClass":"prod-description-text",
+            "text":"Você que é uma pessoa distinta, quem sabe até um bacharel, uma diplomata... pessoa de fino tratis e biriteiro(a) assíduo(a) que já conhece e aprecia a qualidade surpreendente da nossa Biritis™, ficará de queixo caídis ao bebericar esta rara belezuris. Trata-se de uma edição especial limitada que, atendendo a pedido de fãs saudosistas, remete à receita original da Biritis™, tal e qual foi degustada em seu lançamento, nas primeiras brassagens de apenas poucos litros."
+        }
+    },
+    "image#product-image-1":{
+        "props":{
+            "src":"/arquivos/forevis-azul.png",
+            "blockClass":"about-product-image-pdp"
+        }
+    },
+
+
+
+    ////////////////////////////////////////////////////////////////////////////////
+    ///// DESCRIPTION 2
+
+    "react-flex-layout-col#product-description-2":{
+        "children":[
+            "react-flex-layout-col#product-description-2-container"
+        ],
+        "props":{
+            "blockClass":"product-description"
+        }
+    },
+
+    "rich-text#prod-description-title-2":{
+        "props":{
+            "text":"### SOBRE O PRODUTO",
+            "blockClass":"prod-description-title"
+        }
+    },
+
+    "react-flex-layout-col#product-description-2-container":{
+        "children":[
+            "react-flex-layout-col#product-text-wrapper-2",
+            "image#product-image-2"
+        ],
+        "props":{
+            "blockClass":["product-description-container container-2"]
+        }
+    },
+
+    "react-flex-layout-col#product-text-wrapper-2":{
+        "children":[
+            "rich-text#prod-description-title-2",
+            "rich-text#prod-description-text-2",
+            "link#product-link-2"
+        ],
+        "props":{
+            "blockClass":"product-text-wrapper"
+        }
+    },
+    "link#product-link-2":{
+        "props":{
+            "href":"/",
+            "label":"SAIBA MAIS"
+        }
+    },
+
+    "rich-text#prod-description-text-2":{
+        "props":{
+            "blockClass":"prod-description-text",
+            "text":"Para você, biriteiro ou biriteira experiente, que já senta a beiçadis com desenvoltura. Aquele que quando o assunto é mé não tem léro-léris nem vem-cá-que-eu-também-queris. É para você que dizemos “Parabéns!”, já que acaba de se deparar com uma bela birita, desenvolvida especialmente para bebedores do seu pedigreezis. A nossa Forévis™ é deliciosamente amarga, lupulada, aromática... Só de ficar aqui explicando já deu uma sede danadis."
+        }
+    },
+    "image#product-image-2":{
+        "props":{
+            "src":"/arquivos/biritis-branca.png",
+            "blockClass":"about-product-image-pdp"
+        }
+    }
+}

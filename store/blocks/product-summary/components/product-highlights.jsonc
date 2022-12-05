@@ -1,0 +1,25 @@
+{
+    "react-flex-layout-col#product-hightligh-novidade": {
+        "title": "Highlight (Novidade)",
+        "children": [
+            "vtex.product-highlights@2.x:product-highlights"
+        ],
+        "props": {
+            "blockClass": "product-highlight-novidade"
+        }
+    },
+    "vtex.product-highlights@2.x:product-highlights": {
+      "children": ["product-highlight-text"],
+      "props": {
+        "filter": {
+            "type": "show",
+            "highlightNames": ["SELO"]
+        }
+      }
+    },
+    "product-highlight-text": {
+      "props": {
+        "message": "{highlightName}"
+      }
+    }
+}

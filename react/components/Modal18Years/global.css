@@ -1,0 +1,288 @@
+:global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) {
+  margin: 1rem;
+  max-width: 730px;
+  width: 100%; }
+  :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) {
+    padding: 16px; }
+    @media screen and (min-width: 768px) {
+      :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) {
+        padding: 30px 20px; } }
+    :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) :global(.vtex-rich-text-0-x-container) :global(.vtex-rich-text-0-x-headingLevel2),
+    :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) :global(.vtex-rich-text-0-x-container) :global(.vtex-rich-text-0-x-headingLevel3),
+    :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) :global(.vtex-rich-text-0-x-container) :global(.vtex-rich-text-0-x-paragraph) {
+      font-family: 'Lato';
+      font-style: normal;
+      font-weight: 700;
+      color: #333333;
+      text-align: center; }
+    :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) :global(.vtex-rich-text-0-x-container) :global(.vtex-rich-text-0-x-headingLevel2) {
+      font-size: 18px;
+      line-height: 30px; }
+      @media screen and (min-width: 768px) {
+        :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) :global(.vtex-rich-text-0-x-container) :global(.vtex-rich-text-0-x-headingLevel2) {
+          font-size: 24px;
+          line-height: 30px; } }
+      :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) :global(.vtex-rich-text-0-x-container) :global(.vtex-rich-text-0-x-headingLevel2):global(.vtex-rich-text-0-x-headingLevel2--eighteen-content) {
+        color: #F08700;
+        line-height: 24px; }
+    :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) :global(.vtex-rich-text-0-x-container) :global(.vtex-rich-text-0-x-headingLevel3--eighteen-title) {
+      font-size: 14px;
+      line-height: 30px; }
+      @media screen and (min-width: 768px) {
+        :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) :global(.vtex-rich-text-0-x-container) :global(.vtex-rich-text-0-x-headingLevel3--eighteen-title) {
+          font-size: 18px;
+          line-height: 30px; } }
+    :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) :global(.vtex-rich-text-0-x-container) :global(.vtex-rich-text-0-x-paragraph--eighteen-content) {
+      font-size: 14px;
+      line-height: 30px; }
+    :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) :global(.vtex-rich-text-0-x-container) :global(.vtex-rich-text-0-x-headingLevel3--eighteen-content) {
+      font-size: 18px;
+      line-height: 18px; }
+    :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) :global(.vtex-rich-text-0-x-container) :global(.vtex-rich-text-0-x-paragraph--eighteen-footer) {
+      font-weight: 400;
+      font-size: 12px;
+      line-height: 24px; }
+    :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) :global(.flex-layout-row-wrapper.eighteen-buttons-row) {
+      gap: 16px;
+      margin-top: 20px; }
+      @media screen and (min-width: 768px) {
+        :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) :global(.flex-layout-row-wrapper.eighteen-buttons-row) {
+          gap: 30px; } }
+      :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) :global(.flex-layout-row-wrapper.eighteen-buttons-row) :global(.vtex-modal-layout-0-x-closeButton--eighteen-button) {
+        max-width: 204px;
+        width: 100%;
+        height: 50px;
+        background: transparent;
+        border: 1px solid;
+        border: 1px solid #333333;
+        border-radius: 4px; }
+        :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) :global(.flex-layout-row-wrapper.eighteen-buttons-row) :global(.vtex-modal-layout-0-x-closeButton--eighteen-button) :global(.vtex-modal-layout-0-x-closeButtonLabel--eighteen-button) {
+          font-family: 'Lato';
+          font-style: normal;
+          font-weight: 700;
+          font-size: 15px;
+          line-height: 30px;
+          color: #333333; }
+      :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) :global(.flex-layout-row-wrapper.eighteen-buttons-row) :global(.vtex-store-link-0-x-link--eighteen-button) {
+        max-width: 204px;
+        width: 100%;
+        height: 50px;
+        border: none;
+        background: #64AA00;
+        border-radius: 4px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-decoration: none; }
+        :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) :global(.flex-layout-row-wrapper.eighteen-buttons-row) :global(.vtex-store-link-0-x-link--eighteen-button) :global(.vtex-store-link-0-x-label--eighteen-button) {
+          color: #FFFFFF; }
+    :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) :global(.flex-layout-row-wrapper.eighteen-institutional-links) {
+      flex-wrap: wrap;
+      gap: 0 30px;
+      margin: 40px 0 32px; }
+      :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) :global(.flex-layout-row-wrapper.eighteen-institutional-links) :global(.vtex-store-link-0-x-link--eighteen-institutional-link) {
+        color: #333333; }
+        :global(.vtex-modal-layout-0-x-container--eighteen) :global(.vtex-modal-layout-0-x-paper--eighteen) :global(.flex-layout-col-wrapper.eighteen) :global(.flex-layout-row-wrapper.eighteen-institutional-links) :global(.vtex-store-link-0-x-link--eighteen-institutional-link) :global(.vtex-store-link-0-x-label--eighteen-institutional-link) {
+          font-family: 'Lato';
+          font-style: normal;
+          font-weight: 700;
+          font-size: 13px;
+          line-height: 24px;
+          color: #333333; }
+
+:global(.modal18yearscustom) {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(51, 51, 51, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center; }
+  :global(.modal18yearscustom) :global(.modal18yearscustom__area) {
+    margin: auto;
+    background-color: #FFFFFF;
+    border-radius: 100%;
+    padding: 17px 16px 36px 16px;
+    width: 355px;
+    height: 355px;
+    display: flex; }
+    @media only screen and (min-width: 768px) {
+      :global(.modal18yearscustom) :global(.modal18yearscustom__area) {
+        width: 410px;
+        height: 400px;
+        display: flex;
+        justify-content: center; } }
+  :global(.modal18yearscustom) :global(.modal18yearscustom__content) {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 45px;
+    max-width: 80%;
+    gap: 30px; }
+    @media (max-width: 640px) {
+      :global(.modal18yearscustom) :global(.modal18yearscustom__content) {
+        margin: 27px;
+        gap: 0;
+        justify-content: space-between; } }
+  :global(.modal18yearscustom) :global(.modal18yearscustom__title) {
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 30px;
+    text-align: center;
+    color: #333333;
+    margin-top: 0;
+    margin-bottom: 8px; }
+    @media only screen and (min-width: 768px) {
+      :global(.modal18yearscustom) :global(.modal18yearscustom__title) {
+        font-size: 24px;
+        line-height: 30px; } }
+  :global(.modal18yearscustom) :global(.modal18yearscustom__subtitle) {
+    display: none;
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 30px;
+    text-align: center;
+    color: #333333;
+    margin-top: 0;
+    margin-bottom: 8px; }
+    @media only screen and (min-width: 768px) {
+      :global(.modal18yearscustom) :global(.modal18yearscustom__subtitle) {
+        font-size: 18px;
+        line-height: 30px; } }
+  :global(.modal18yearscustom) :global(.modal18yearscustom__question) {
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 30px;
+    text-align: center;
+    color: #000000;
+    margin-top: 0;
+    margin-bottom: 8px; }
+    @media only screen and (min-width: 768px) {
+      :global(.modal18yearscustom) :global(.modal18yearscustom__question) {
+        font-size: 24px;
+        line-height: 30px; } }
+  :global(.modal18yearscustom) :global(.modal18yearscustom__question) strong {
+    font-weight: 700; }
+  :global(.modal18yearscustom) :global(.modal18yearscustom__warning) {
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 30px;
+    text-align: center;
+    color: #333333;
+    margin-top: 0;
+    margin-bottom: 8px;
+    display: none; }
+    :global(.modal18yearscustom) :global(.modal18yearscustom__warning)--lettering {
+      font-size: 10px;
+      line-height: 12px;
+      margin-bottom: 0;
+      display: none; }
+      @media only screen and (min-width: 768px) {
+        :global(.modal18yearscustom) :global(.modal18yearscustom__warning)--lettering {
+          font-size: 10px;
+          line-height: 24px;
+          width: 42ch; } }
+  :global(.modal18yearscustom) :global(.modal18yearscustom__advice) {
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 30px;
+    text-align: center;
+    color: #333333;
+    margin-top: 0;
+    margin-bottom: 8px;
+    display: none; }
+    @media only screen and (min-width: 768px) {
+      :global(.modal18yearscustom) :global(.modal18yearscustom__advice) {
+        margin-bottom: 20px; } }
+  :global(.modal18yearscustom) :global(.modal18yearscustom__actions) {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin-bottom: 24px;
+    justify-content: center; }
+    @media only screen and (min-width: 768px) {
+      :global(.modal18yearscustom) :global(.modal18yearscustom__actions) {
+        margin-bottom: 20px; } }
+  :global(.modal18yearscustom) :global(.actions__item) {
+    border: 1px solid #333333;
+    border-radius: 4px;
+    width: 120px;
+    height: 50px;
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 30px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    color: #333333;
+    padding: 0;
+    margin: 0 8px;
+    text-transform: uppercase;
+    cursor: pointer; }
+    @media only screen and (min-width: 768px) {
+      :global(.modal18yearscustom) :global(.actions__item) {
+        width: 204px;
+        margin: 0 16px; } }
+    :global(.modal18yearscustom) :global(.actions__item)--false {
+      background-color: transparent;
+      border-color: #64AA00;
+      color: #64AA00;
+      text-decoration: none; }
+      :global(.modal18yearscustom) :global(.actions__item)--false:hover {
+        color: #64AA00;
+        border-color: #64AA00;
+        text-decoration: none; }
+    :global(.modal18yearscustom) :global(.actions__item)--true {
+      background-color: #64AA00;
+      border-color: #64AA00;
+      color: #FFFFFF;
+      text-decoration: none; }
+      :global(.modal18yearscustom) :global(.actions__item)--true:hover {
+        border: 1px solid #ad9863; }
+  :global(.modal18yearscustom) :global(.modal18yearscustom__links) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+    width: 100%;
+    display: none; }
+    @media only screen and (min-width: 768px) {
+      :global(.modal18yearscustom) :global(.modal18yearscustom__links) {
+        margin-bottom: 16px;
+        justify-content: space-around; } }
+  :global(.modal18yearscustom) :global(.links__item) {
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 30px;
+    text-decoration-line: underline;
+    color: #333333;
+    cursor: pointer; }
+    @media only screen and (min-width: 768px) {
+      :global(.modal18yearscustom) :global(.links__item) {
+        font-size: 13px;
+        line-height: 24px; } }
+    :global(.modal18yearscustom) :global(.links__item):first-child {
+      margin-right: auto; }
+      @media only screen and (min-width: 768px) {
+        :global(.modal18yearscustom) :global(.links__item):first-child {
+          margin-right: unset; } }

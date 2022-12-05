@@ -1,0 +1,36 @@
+:global(.vtex-modal-layout-0-x-paper) {
+  text-align: center; }
+  :global(.vtex-modal-layout-0-x-paper) h2 {
+    font-size: 16px;
+    font-family: 'Lato', sans-serif; }
+  :global(.vtex-modal-layout-0-x-paper) p {
+    padding: 10px 30px;
+    border: 1px solid #FFFFFF;
+    color: #FFFFFF;
+    font-weight: 700;
+    width: fit-content;
+    margin: 0 auto 20px; }
+  :global(.vtex-modal-layout-0-x-paper) button {
+    background-color: #d09913;
+    border: none;
+    color: #FFF;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 10px;
+    border-radius: 100px; }
+    :global(.vtex-modal-layout-0-x-paper) button :hover {
+      cursor: pointer; }
+  :global(.vtex-modal-layout-0-x-paper) :global(.flex-layout-row-wrapper) :global(.vtex-store-newsletter-1-x-confirmationCheckboxContainer) {
+    font-size: 14px; }
+
+.customCg-codeContainer {
+  display: flex; }
+
+:global(.vtex-modal-layout-0-x-paper .coupom--info) {
+  border: none;
+  color: #000000;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 14px;
+  text-align: center;
+  font-weight: 400; }

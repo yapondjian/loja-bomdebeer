@@ -1,0 +1,143 @@
+/* Modal Newsletter */
+:global(.vtex-modal-layout-0-x-hiddenContainer) {
+    overflow: auto;
+}
+
+:global(.vtex-modal-layout-0-x-paper--newsletter) {
+    border-radius: 6px;
+    max-width: 730px;
+     :global(.flex-layout-row-wrapper.newsletter) {
+        padding: 5px 15px 40px;
+        flex-direction: column;
+         :global(.newsletter-close-desk) {
+            display: none;
+        }
+         :global(.newsletter-mob) {
+             :global(.vtex-modal-layout-0-x-closeButton--newsletter) {
+                width: 30px;
+                height: 30px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+        }
+        @media screen and (min-width: 1026px) {
+            flex-direction: row;
+            padding: 0;
+             :global(.newsletter-close-desk) {
+                display: flex;
+            }
+             :global(.newsletter-mob) {
+                display: none;
+            }
+        }
+    }
+    // close button
+     :global(.vtex-modal-layout-0-x-closeButton--newsletter) {
+        background: transparent;
+        border: none;
+        font-size: 20px;
+        color: #000;
+         :global(.vtex-modal-layout-0-x-closeButtonLabel) {
+            font-size: 0px;
+            color: #000;
+            font-weight: 500;
+            padding: 10px;
+            &::after {
+                content: url('/arquivos/close-icon.png');
+                width: 40px;
+                font-size: 40px;
+                height: 40px;
+            }
+        }
+    }
+    //  text
+
+     :global(.vtex-rich-text-0-x-wrapper--newsletter) {
+         :global(.vtex-rich-text-0-x-heading--newsletter) {
+            font-family: 'Lato';
+            font-style: normal;
+            font-weight: 700;
+            font-size: 18px;
+            line-height: 30px;
+            text-align: center;
+            color: #333333;
+        }
+         :global(.vtex-rich-text-0-x-paragraph--newsletter) {
+            font-family: 'Lato';
+            font-style: normal;
+            font-weight: 400;
+            font-size: 13px;
+            line-height: 24px;
+            text-align: center;
+            color: #000;
+        }
+    }
+     :global(.newsletter-row-2) {
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+        @media screen and (min-width: 1026px) {
+            padding: 0 24px;
+        }
+    }
+
+    // success message
+    
+    :global(.vtex-store-newsletter-1-x-defaultSuccessMessage--modal){
+        font-family: 'Lato';
+        font-style: normal;
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 30px;
+        text-align: center;
+        color: #333333;
+    }
+    /* form */
+     :global(.vtex-store-newsletter-1-x-newsletterForm--modal) {
+        width: 100%;
+         :global(.vtex-input-prefix__group) {
+            border: 1px solid #686868;
+            box-sizing: border-box;
+            border-radius: 10px;
+            height: 50px;
+             :global(.vtex-styleguide-9-x-input) {
+                font-family: 'Nunito';
+                font-style: normal;
+                font-weight: 400;
+                font-size: 12px;
+                line-height: 20px;
+                text-transform: lowercase;
+                color: #686868;
+                &::placeholder {
+                    color: #68686898;
+                }
+            }
+        }
+         :global(.vtex-store-newsletter-1-x-formSubmitContainer) {
+             :global(.vtex-button) {
+                width: 100%;
+                margin-top: 32px;
+                background: #F1B51C;
+                border-radius: 4px;
+                border: none;
+                font-family: 'Open Sans';
+                font-style: normal;
+                font-weight: 600;
+                font-size: 13px;
+                line-height: 18px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                text-transform: capitalize;
+                height: 50px;
+                transition: all 0.28s ease-in-out;
+                &:hover {
+                    transition: all 0.28s ease-in-out;
+                    background: #F08700;
+                }
+            }
+        }
+    }
+}

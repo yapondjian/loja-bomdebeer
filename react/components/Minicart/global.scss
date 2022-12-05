@@ -1,0 +1,246 @@
+/* Overlay */
+:global(.vtex-minicart-2-x-overlay) {
+    background-color: #333333;
+}
+/* Tamanho da altura do minicart */
+:global(.vtex-minicart-2-x-minicartSideBarContentWrapper){
+    height: 100vh!important;
+}
+
+/* Botão Fechar */
+:global(.vtex-minicart-2-x-closeIconButton){
+    display: none;
+    color: #FFFFFF;
+}
+:global(.vtex-minicart-2-x-opened){
+    :global(.vtex-minicart-2-x-closeIconButton){
+        position: absolute;
+        display: block;
+        left: -50px;
+    }
+}
+
+/* Titulo Carrinho */
+:global(.vtex-minicart-2-x-minicartTitle){
+    display: none;
+    background: #333333;
+    font-size: 0px;
+    margin-top: 0;
+    margin-bottom: 10px;
+
+    &::after{
+        content: 'Seu Carrinho';
+        display: block;
+        color: #FFF;
+        font-size: 14px;
+        text-align: center;
+        font-weight: 400;
+        padding: 20px;
+    }
+}
+
+
+
+
+/* Products */
+:global(.minicart){
+    margin-bottom: 10px;
+    padding-right: 10px;
+
+    @media screen and (min-width: 768px){
+        margin-bottom: 20px;
+    }
+}
+
+:global(.minicart-product) {
+    font-family: "Lato", sans-serif!important;
+    border: 1px solid #F1F1F1;
+    border-radius: 6px;
+    padding: 10px;
+
+    :global(.vtex-product-list-0-x-productImageContainer){
+        max-width: 60px;
+        padding-right: 5px;
+        border-right: 1px solid #F1F1F1;
+        margin-right: 5px;
+        @media screen and (min-width: 768px) {
+            max-width: 80px;
+            padding-right: 10px;
+            margin-right: 10px;
+        }
+    }
+    :global(.minicart-product-info){
+        :global(.vtex-product-list-0-x-productVariationsContainer){
+            margin-top: 5px;
+        }
+
+        :global(.vtex-product-list-0-x-productName),
+        :global(.vtex-product-list-0-x-productVariationsContainer),
+        :global(.vtex-product-list-0-x-productPriceCurrency),
+        :global(.vtex-product-list-0-x-productQuantityLabel){
+            font-size: 10px;
+        }
+
+        :global(.vtex-product-list-0-x-productName){
+            line-height: 14px;
+            font-weight: 900;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+    }
+    :global(.vtex-product-list-0-x-productPriceContainer){
+        margin-bottom: 5px;
+
+        :global(.vtex-product-list-0-x-productPrice){
+            font-size: 12px;
+            line-height: 20px;
+            color: #F08700;
+            font-weight: 700;
+        }
+
+        :global(.vtex-product-list-0-x-productPriceCurrency){
+            font-size: 10px;
+            color: #686868;
+            margin: 0;
+        }
+    }
+    :global(.vtex-product-list-0-x-productQuantityLabel){
+        &::before{
+            content: 'Quantidade: ';
+            display: inline-block;
+            font-weight: 700;
+        }
+    }
+}
+
+/* Checkout Summary "SUBTOTAL"*/
+:global(.vtex-checkout-summary-0-x-summaryItemContainer:nth-child(2)),
+:global(.vtex-checkout-summary-0-x-summarySmallDisclaimer--minicart-summary){
+    display: none;
+}
+
+:global(.vtex-checkout-summary-0-x-summaryItemContainer){
+    font-family: "Lato", sans-serif;
+    font-size: 14px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    font-weight: 400;
+    margin-bottom: 13px;
+
+    :global(.vtex-checkout-summary-0-x-summaryItemLabel){
+        &:after{
+            content: ':';
+        }
+    }
+
+    :global(.vtex-checkout-summary-0-x-summaryItemPrice){
+        max-width: 80px;
+        text-align: left;
+        font-weight: 700;
+    }
+    @media screen and (min-width: 768px){
+        margin-bottom: 22px;
+        font-size: 18px;
+    }
+}
+
+/* Checkout Summary "BOTÃO CONTINUAR COMPRANDO" */
+:global(.button-continuar-comprando){
+    display: none;
+    :global(.vtex-store-link-0-x-link--button-continuar-comprando){
+        font-family: "Lato", sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        color: #F1B51C;
+        text-decoration: none;
+        display: flex;
+        height: 50px;
+        align-items: center;
+        justify-content: center;
+        max-width: 344px;
+        border: 2px solid #F1B51C;
+        width: 100%;
+        border-radius: 4px;
+        transition: all 0.3s ease;
+
+        &:hover{
+            transition: all 0.3s ease;
+            border: 2px solid #F08700;
+            color: #F08700;
+        }
+
+        @media screen and (min-width: 1024px){
+            max-width: 320px;
+        }
+    }
+    @media screen and (min-width: 768px){
+        display: flex;
+    }
+}
+
+:global(.vtex-store-icons-0-x-cartIcon--minicart-empty-state){
+    overflow: inherit!important;
+}
+
+/* Checkout Summary "BOTAO FINALIZAR COMPRA" */
+:global(.vtex-minicart-2-x-minicartCheckoutButton){
+    display: flex;
+    justify-content: center;
+
+    :global(.vtex-button){
+        font-family: "Lato", sans-serif;
+        background: #64C800;
+        border-radius: 4px;
+        font-family: 'Lato';
+        font-style: normal;
+        font-weight: 600;
+        font-size: 13px;
+        line-height: 16px;
+        text-transform: capitalize;
+        color: #FFFFFF;
+        height: 50px;
+        border: none !important;
+        
+        @media screen and (min-width: 1024px){
+            max-width: 320px;
+        }
+
+        :global(.vtex-button__label){
+            display: none;
+        }
+
+        &::after{
+            content: 'Finalizar Compra';
+            display: block;
+            color: #FFF;
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: capitalize;
+        }
+        &:hover{
+            transition: all 0.3s ease;
+            background-color: #F08700;
+        }
+    }
+}
+:global(.minicart){
+    :global(.vtex-product-list-0-x-removeButton){
+        :global(.vtex-product-list-0-x-deleteIcon){
+            display: none;
+        }
+        &::after{
+            content: '';
+            display: block;
+            width: 20px;
+            height: 20px;
+            background-image: url(/arquivos/lixeira-minicart.png);
+        }
+    }
+}
+
+:global(.vtex-minicart-2-x-opened) {
+    :global(.vtex-minicart-2-x-drawerContent) {
+        -webkit-overflow-scrolling: unset !important;
+    }
+}

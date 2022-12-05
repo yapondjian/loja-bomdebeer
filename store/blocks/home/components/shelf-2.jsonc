@@ -1,0 +1,51 @@
+{
+    "react-flex-layout-row#shelf-home-2": {
+        "title": "Shelf 2",
+        "children": [
+            "rich-text#banner-slider-shelf-home-2",
+            "react-slider-layout#shelf-home-2"
+        ],
+        "props": {
+          "blockClass": "shelf-home-2-row"
+        }
+    },
+
+    "rich-text#banner-slider-shelf-home-2": {
+      "title": "Title",
+      "props": {
+        "textAlignment": "CENTER",
+        "textPosition": "CENTER",
+        "text": "Dica dos mestres cerveijeiros",
+        "blockClass": "banner-slider-shelf-home-2"
+      }
+    },
+
+    "react-slider-layout#shelf-home-2": {
+      "title": "Shelf 2",
+      "children": ["list-context.product-list#shelf-home-2"],
+      "props": {
+        "blockClass": "shelf-slide-shelf-home-2"
+      }
+    },
+
+    "list-context.product-list#shelf-home-2": {
+        "title": "Product List Configs",
+        "blocks": ["product-summary.shelf"],
+        "children": ["slider-layout#shelf-home-2"]
+    },
+
+    "slider-layout#shelf-home-2": {
+        "title": "Slider Layout Configs",
+        "props": {
+          "itemsPerPage": {
+            "desktop": 5,
+            "tablet": 3,
+            "phone": 2
+          },
+          "infinite": true,
+          "showNavigationArrows": "never",
+          "showPaginationDots": "mobileOnly",
+          "blockClass": "shelf-home-2"
+        }
+    }
+}

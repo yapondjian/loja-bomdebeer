@@ -1,0 +1,660 @@
+/* Common */
+:global(.vtex-login-2-x-content--codeConfirmation),
+:global(.vtex-login-2-x-content--emailAndPassword),
+:global(.vtex-login-2-x-content--beginCreatePass),
+:global(.vtex-login-2-x-content--emailVerification),
+:global(.vtex-login-2-x-content--recoveryPassword) {
+    min-height: unset;
+    max-width: unset;
+    padding: 0;
+    margin-top: 90px;
+    width: 90%;
+    max-width: 500px;
+    flex-direction: column-reverse;
+
+    @media only screen and (min-width: 1026px) {
+        max-width: unset;
+        flex-direction: row;
+        justify-content: space-evenly;
+        max-width: 1195px;
+    }
+
+    :global(.vtex-login-2-x-contentForm),
+    :global(.vtex-login-2-x-loginOptionsContainer) {
+        background: #FFFFFF;
+        border-radius: 6px;
+        padding: 0;
+        overflow: hidden;
+        margin-bottom: 40px;
+        width: 100%;
+
+        @media only screen and (min-width: 1026px) {
+            width: 45%;
+            max-width: 420px;
+        }
+    }
+
+    :global(.vtex-login-2-x-formTitle) {
+        // margin: 0;
+        // font-family: 'Lato';
+        // font-style: normal;
+        // font-weight: 700;
+        // font-size: 16px;
+        // line-height: 30px;
+        // align-items: center;
+        // text-align: center;
+        // color: #F1F1F1;
+        // padding: 21px 13px;
+        // background-color: #FDBC1E;
+        // border-radius: 0;
+        // margin-bottom: 35px;
+    }
+
+    :global(.vtex-login-2-x-inputContainerEmail) {
+        margin-bottom: 15px;
+        order: 1;
+        width: 90%;
+
+        &::before {
+            content: 'E-mail';
+            font-family: 'Lato';
+            font-style: normal;
+            font-weight: 600;
+            font-size: 12px;
+            line-height: 20px;
+            text-transform: capitalize;
+            color: #686868;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        :global(.vtex-input-prefix__group) {
+            height: 50px;
+            border: 1px solid #686868;
+            border-radius: 10px;
+        }
+
+        :global(.vtex-styleguide-9-x-input) {
+            &::placeholder {
+                font-family: 'Lato';
+                font-style: normal;
+                font-weight: 400;
+                font-size: 13px;
+                line-height: 20px;
+                display: flex;
+                align-items: center;
+                text-transform: lowercase;
+                color: #B7B7B7;
+            }
+        }
+    }
+
+    :global(.vtex-login-2-x-content--codeConfirmation),
+    :global(.vtex-login-2-x-emailAndPasswordForm),
+    :global(.vtex-login-2-x-beginCreatePass),
+    :global(.vtex-login-2-x-emailVerification),
+    :global(.vtex-login-2-x-content--recoveryPassword) {
+        & > :global(form) {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+
+    :global(.vtex-login-2-x-formFooter) {
+        order: 5;
+        min-height: unset;
+        margin: 0;
+        width: 100%;
+        padding: 25px 0;
+        background-color: #fff;
+        border: 0;
+        margin-top: 50px;
+
+        :global(.vtex-login-2-x-sendButton) {
+            margin: 0;
+            :global(.vtex-button) {
+                width: 66% !important;
+                margin: 0 auto;
+                border: 0;
+                border-radius: 4px;
+                background-color: #51a351;
+                display: block;
+                padding: 16px 0px;
+            }
+
+            :global(.vtex-button__label) {
+                font-family: 'Lato';
+                font-style: normal;
+                font-weight: 600;
+                font-size: 13px;
+                line-height: 18px;
+                display: flex;
+                align-items: center;
+                text-align: center;
+                text-transform: capitalize;
+                color: #FFFFFF;
+                padding: 0 !important;
+            }
+        }
+
+        :global(.vtex-login-2-x-backButton) {
+            :global(.vtex-button) {
+                margin: 0;
+                border: 0;
+                border-radius: 0;
+                display: block;
+                padding: 16px 0px;
+
+                &:hover {
+                    background-color: unset;
+                }
+            }
+
+            :global(.vtex-button__label) {
+                display: flex;
+                align-items: center;
+                padding: 0 !important;
+
+                span {
+                    margin: 0;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+
+                    & > div {
+                        margin: 0;
+                    }
+
+                    div > span {
+                        font-family: 'Lato';
+                        font-style: normal;
+                        font-weight: 600;
+                        font-size: 13px;
+                        line-height: 18px;
+                        text-align: center;
+                        text-transform: capitalize;
+                        color: #000000;
+                    }
+                }
+            }
+        }
+    }
+
+    :global(.vtex-login-2-x-options) {
+        min-width: unset;
+    }
+
+    :global(.vtex-login-2-x-accessCodeOptionBtn) {
+        width: 70% !important;
+        margin: 0 auto;
+        display: block;
+        :global(.vtex-button) {
+            border: 0;
+            background-color: #3DB7E4;
+            border-radius: 4px;
+
+        }
+
+        :global(.vtex-button__label) {
+            padding: 20px 0 !important;
+
+            &::before {
+                content: "Receber chave por e-mail";
+                font-family: 'Lato';
+                font-style: normal;
+                font-weight: 600;
+                font-size: 13px;
+                line-height: 18px;
+                display: flex;
+                align-items: center;
+                text-align: center;
+                text-transform: capitalize;
+                color: #FFFFFF;
+                width: 100%;
+                display: block;
+            }
+
+            span {
+                display: none;
+            }
+        }
+    }
+
+    :global(.vtex-login-2-x-emailPasswordOptionBtn) {
+        width: 70% !important;
+        margin: 0 auto;
+        display: block;
+
+        :global(.vtex-button) {
+            border: 0;
+            background-color: #5BC101;
+            border-radius: 4px;
+        }
+
+        :global(.vtex-button__label) {
+            padding: 20px 0 !important;
+
+            &::before {
+                content: "Entra com e-mail e senha";
+                font-family: 'Lato';
+                font-style: normal;
+                font-weight: 600;
+                font-size: 13px;
+                line-height: 18px;
+                display: flex;
+                align-items: center;
+                text-align: center;
+                text-transform: capitalize;
+                color: #FFFFFF;
+                width: 100%;
+                display: block;
+            }
+
+            span {
+                display: none;
+            }
+        }
+    }
+}
+
+/* Email N Password */
+:global(.vtex-login-2-x-content--emailAndPassword) {
+    :global(.vtex-login-2-x-formLinkContainer.flex.justify-end.ph0.pv2) {
+        order: 2;
+        padding: 0;
+        margin-bottom: 5px;
+        width: 90%;
+
+        :global(.vtex-login-2-x-forgotPasswordLink) {
+            font-family: 'Lato';
+            font-style: normal;
+            font-weight: 600;
+            font-size: 12px;
+            line-height: 20px;
+            text-align: right;
+            color: #50BAA9;
+        }
+    }
+
+    :global(.vtex-login-2-x-inputContainerPassword ) {
+        padding: 0;
+        order: 3;
+        width: 90%;
+        margin-bottom: 8px;
+
+        &::before {
+            content: 'Senha';
+            font-family: 'Lato';
+            font-style: normal;
+            font-weight: 600;
+            font-size: 12px;
+            line-height: 20px;
+            text-transform: capitalize;
+            color: #686868;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        :global(.vtex-input-prefix__group) {
+            height: 50px;
+            border: 1px solid #686868;
+            border-radius: 10px;
+        }
+
+        :global(.vtex-styleguide-9-x-input) {
+            &::placeholder {
+                font-family: 'Lato';
+                font-style: normal;
+                font-weight: 400;
+                font-size: 13px;
+                line-height: 20px;
+                display: flex;
+                align-items: center;
+                text-transform: lowercase;
+                color: #B7B7B7;
+            }
+        }
+    }
+
+    :global(.vtex-login-2-x-formLinkContainer) {
+        order: 4;
+        width: 90%;
+        margin-top: 0;
+        justify-content: flex-end;
+
+        :global(.vtex-login-2-x-dontHaveAccount) {
+            font-family: 'Lato';
+            font-style: normal;
+            font-weight: 600;
+            font-size: 12px;
+            line-height: 20px;
+            text-align: right;
+            color: #50BAA9;
+        }
+    }
+
+    :global(.vtex-login-2-x-options) {
+        min-width: unset;
+
+        :global(.vtex-login-2-x-formTitle) {
+            margin-bottom: 21px;
+        }
+    }
+}
+
+:global(.vtex-login-2-x-content--codeConfirmation),
+:global(.vtex-login-2-x-content--emailVerification),
+:global(.vtex-login-2-x-content--beginCreatePass),
+:global(.vtex-login-2-x-content--recoveryPassword) {
+    :global(.vtex-login-2-x-formFooter) {
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    :global(.vtex-login-2-x-formFooter ) {
+        :global(.vtex-login-2-x-sendButton) {
+            :global(.vtex-button) {
+                width: unset !important;
+                min-width: 130px;
+            }
+        }
+    }
+
+    :global(.vtex-login-2-x-inputContainerEmail) {
+        &::before {
+            display: none;
+        }
+    }
+}
+
+/* Login Popover */
+:global(.vtex-login-2-x-box) {
+    @media only screen and (min-width: 640px) {
+        right: -16px !important;
+        top: 9px;
+        background: #FFFFFF;
+        box-shadow: 0px 1px 46px rgba(0, 0, 0, 0.323809);
+        border-radius: 6px;
+        overflow: hidden;
+        width: 458px;
+    }
+
+    @media only screen and (min-width: 1026px) {
+        right: -144px !important;
+        top: 9px;
+        background: #FFFFFF;
+        box-shadow: 0px 1px 46px rgba(0, 0, 0, 0.323809);
+        border-radius: 6px;
+        overflow: hidden;
+        width: 458px;
+    }
+
+    :global(.vtex-login-2-x-arrowUp) {
+        @media only screen and (min-width: 640px) {
+            display: none;
+        }
+
+        @media only screen and (min-width: 1026px) {
+            display: none;
+        }
+    }
+
+    :global(.vtex-login-2-x-contentContainer) {
+        @media only screen and (min-width: 640px) {
+            margin: 0;
+        }
+
+        @media only screen and (min-width: 1026px) {
+            margin: 0;
+        }
+    }
+
+    :global(.vtex-login-2-x-content--loginOptions) {
+        @media only screen and (min-width: 640px) {
+            padding: 0;
+        }
+
+        @media only screen and (min-width: 1026px) {
+            padding: 0;
+        }
+    }
+
+    :global(.vtex-login-2-x-contentForm) {
+        @media only screen and (min-width: 640px) {
+            width: 100%;
+            margin-bottom: 0;
+            max-width: unset;
+        }
+
+        @media only screen and (min-width: 1026px) {
+            width: 100%;
+            margin-bottom: 0;
+            max-width: unset;
+        }
+    }
+
+    :global(.vtex-login-2-x-formTitle) {
+        @media only screen and (min-width: 640px) {
+            border-radius: 6px 6px 0px 0px;
+            font-family: 'Lato';
+            font-style: normal;
+            font-weight: 700;
+            font-size: 16px;
+            line-height: 30px;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: #000000;
+            margin-top: 0;
+            padding: 20px 0;
+            justify-content: center;
+            margin-bottom: 35px;
+            background: none;
+
+        }
+
+        @media only screen and (min-width: 1026px) {
+            border-radius: 6px 6px 0px 0px;
+            font-family: 'Lato';
+            font-style: normal;
+            font-weight: 700;
+            font-size: 16px;
+            line-height: 30px;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: #000000;
+            margin-top: 0;
+            padding: 20px 0;
+            justify-content: center;
+            margin-bottom: 35px;
+
+        }
+    }
+
+    :global(.vtex-login-2-x-optionsList) {
+        margin: 0 auto;
+        padding: 20px 0 43px 0;
+    }
+
+    :global(.vtex-login-2-x-accessCodeOptionBtn) {
+        width: 70% !important;
+        margin: 0 auto;
+        display: block;
+
+        :global(.vtex-button) {
+            border: 0;
+            background-color: #5bb75b;
+            border-radius: 4px;
+        }
+
+        :global(.vtex-button__label) {
+            padding: 20px 0 !important;
+
+            &::before {
+                content: "Receber chave por e-mail";
+                font-family: 'Lato';
+                font-style: normal;
+                font-weight: 600;
+                font-size: 13px;
+                line-height: 18px;
+                display: flex;
+                align-items: center;
+                text-align: center;
+                text-transform: capitalize;
+                color: #FFFFFF;
+                width: 100%;
+                display: block;
+            }
+
+            span {
+                display: none;
+            }
+        }
+    }
+
+    :global(.vtex-login-2-x-emailPasswordOptionBtn) {
+        width: 70% !important;
+        margin: 0 auto;
+        display: block;
+
+        :global(.vtex-button) {
+            border: 0;
+            background-color: #2a2a2a;
+            border-radius: 4px;
+        }
+
+        :global(.vtex-button__label) {
+            padding: 20px 0 !important;
+
+            &::before {
+                content: "Entra com e-mail e senha";
+                font-family: 'Lato';
+                font-style: normal;
+                font-weight: 600;
+                font-size: 13px;
+                line-height: 18px;
+                display: flex;
+                align-items: center;
+                text-align: center;
+                text-transform: capitalize;
+                color: #FFFFFF;
+                width: 100%;
+                display: block;
+            }
+
+            span {
+                display: none;
+            }
+        }
+    }
+
+    :global(.vtex-login-2-x-content--codeConfirmation),
+    :global(.vtex-login-2-x-content--emailVerification),
+    :global(.vtex-login-2-x-content--emailAndPassword),
+    :global(.vtex-login-2-x-content--beginCreatePass),
+    :global(.vtex-login-2-x-content--recoveryPassword) {
+        width: 100%;
+        margin-top: 0;
+        max-width: unset;
+
+        :global(.vtex-login-2-x-formFooter) {
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        :global(.vtex-button) {
+            width: unset !important;
+            min-width: 130px;
+        }
+    }
+
+    :global(.vtex-login-2-x-content--codeConfirmation),
+    :global(.vtex-login-2-x-content--emailVerification),
+    :global(.vtex-login-2-x-content--beginCreatePass),
+    :global(.vtex-login-2-x-content--recoveryPassword) {
+        :global(.vtex-login-2-x-inputContainerEmail) {
+            &::before {
+                display: none;
+            }
+        }
+    }
+}
+
+/* Access Code */
+:global(.vtex-login-2-x-inputContainerAccessCode) {
+    :global(.vtex-input-prefix__group) {
+        border: 0;
+        border-radius: 0;
+        height: 50px;
+    }
+
+    :global(.vtex-styleguide-9-x-input) {
+        width: 80%;
+        max-width: 322px;
+        border: 1px solid #686868;
+        border-radius: 10px;
+        margin: 0 auto;
+        font-family: 'Lato';
+        font-style: normal;
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 20px;
+        text-align: center;
+        letter-spacing: 5px;
+        text-transform: lowercase;
+        color: #50BAA9;
+
+        &::placeholder {
+            font-weight: 400;
+            font-size: 13px;
+            line-height: 24px;
+            letter-spacing: 2px;
+            text-align: center;
+            color: #333333;
+        }
+    }
+}
+
+/* Recovery Password */
+:global(.vtex-login-2-x-content--recoveryPassword) {
+    :global(.vtex-login-2-x-inputContainerAccessCode) {
+        width: 100%;
+    }
+
+    :global(.vtex-login-2-x-inputContainerPassword) {
+        width: 100%;
+        max-width: 322px;
+
+        :global(.vtex-input-prefix__group) {
+            height: 50px;
+            border: 1px solid #686868;
+            border-radius: 10px;
+            
+        }
+    }
+
+    :global(.vtex-login-2-x-formTitle) {
+        flex-direction: column;
+    }
+}
+
+
+:global(.vtex-login-2-x-options){
+    :global(.vtex-login-2-x-formTitle){
+        background: none !important;
+        padding: 30px 15px 9px 15px;
+        font-size: 0;
+        margin-bottom: 0;
+        &:before{
+            content: "";
+            display: block;
+            background-image: url('/arquivos/logobommbe.png?v=1');
+            width: 100%;
+            max-width: 179px;
+            height: 113px;
+            background-repeat: no-repeat;
+        }
+    }
+}

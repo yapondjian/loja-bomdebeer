@@ -1,0 +1,49 @@
+{
+    "store.custom#institucional-privacidade":{
+        "children":[
+
+            "react-flex-layout-row#institucional-privacidade"
+        ]
+        
+    },
+    "react-flex-layout-row#institucional-privacidade":{
+        "children":[
+            "react-flex-layout-col#institucional-menu",
+            "react-flex-layout-col#institucional-content--privacidade"
+        ],
+        "props":{
+            "justifyContent": "space-between",
+            "blockClass": "institucional-main"
+        }
+        
+    },
+    
+    "react-flex-layout-col#institucional-content--privacidade":{
+        "children":[
+            "rich-text#institucional-privacidade-title",
+            "rich-text#institucional-privacidade-paragraph",
+            "PrivacidadeForm"
+        ],
+        "props":{
+            "blockClass": "institucional-content"
+        }
+    },
+
+    "rich-text#institucional-privacidade-title":{
+        "title": "Title",
+        "props":{
+            "text": "# Privacidade",
+            "blockClass": "institucional-title"
+        }
+    },
+
+    "rich-text#institucional-privacidade-paragraph":{
+        "title": "Paragraph",
+        "props":{
+            "text": "O Bomdebeer, com o intuito de demonstrar compromisso e transparência aos seus consumidores, colaboradores, e parceiros, e de atender à Lei 13.709/2018 – LGPD, nos termos do art. 18, Direitos dos Titulares, estabelece esse canal onde você poderá exercer seus direitos, conforme descritos nesta Lei.\n \n Transparência: Para atendermos o princípio da transparência informamos que precisaremos coletar e tratar os dados do formulário abaixo, os quais ficarão arquivados em nossas bases por 01 (um) ano, para que possamos evidenciar a execução deste processo caso solicitado pela ANPD – Autoridade Nacional de Proteção de Dados, ou outro órgão fiscalizador, visto que é uma obrigação legal. Utilizamos a hipótese ‘cumprimento de obrigação legal ou regulatória’ para esta operação.\n \n Informamos que você só deve solicitar informações sobre seus próprios dados, ou de outro titular do qual seja procurador, sendo considerado falsidade ideológica se passar por outra pessoa.\n \n Ao enviar o presente formulário assumo toda e qualquer responsabilidade por eventuais informações prestadas incorretamente, de modo ilegal ou enganoso - conduta tipificada no art. 299 do Código Penal Brasileiro.",
+            "blockClass": "institucional-paragraph"
+        }    
+    }
+
+
+}

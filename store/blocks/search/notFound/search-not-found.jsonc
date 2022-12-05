@@ -1,0 +1,44 @@
+{  
+    
+    "search-not-found-layout": {
+        "children": ["flex-layout.row#searchbread", "react-flex-layout-col#notfound", "react-flex-layout-row#shelf-default"]
+    },
+
+    "react-flex-layout-col#notfound": {
+        "children": [
+            "image#notfound-search",
+            "rich-text#not-found-title",
+            "search-bar#search-not-found"
+        ],
+        "props": {
+        "alignItems": "center",
+        "blockClass": "not-found",
+        "fullWidth": true
+        }
+    },
+
+    "image#notfound-search":{
+        "props": {
+        "src": "/arquivos/search-icon-yellow.png", 
+        "blockClass": "not-found"
+        }
+    },
+
+    "rich-text#not-found-title":{
+        "props": {
+        "text": "## Não encontramos nenhum resultado \n \n Que tal realizar uma nova busca?",
+        "blockClass": "not-found",
+        "textAlignment": "CENTER",
+        "textPosition": "CENTER"
+        }
+    },
+
+    "search-bar#search-not-found":{
+        "props": {
+        "blockClass": "not-found",
+        "displayMode": "search-and-clear-buttons"
+        }
+    }
+}
+
+

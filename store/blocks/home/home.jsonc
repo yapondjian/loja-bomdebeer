@@ -1,0 +1,24 @@
+{
+  "store.home": {
+    "blocks": [
+      "react-home-page"
+    ]
+  },
+
+  "react-home-page": {
+    "title": "Home Components",
+    "children": [
+      "react-slider-layout#hero",
+      "__fold__",
+      "modal-trigger#modal-newsletter",
+      "react-flex-layout-row#side-modal",
+      "react-flex-layout-row#regions",
+      "react-flex-layout-row#banner-slider-brands",
+      "react-slider-layout#promotion-card-slide",
+      "react-flex-layout-row#shelf-home-1",
+      "react-slider-layout#banner-list",
+      "react-flex-layout-row#shelf-home-2",
+      "react-blog-list"
+    ]
+  }
+}

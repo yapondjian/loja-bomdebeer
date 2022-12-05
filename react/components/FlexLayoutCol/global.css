@@ -1,0 +1,4 @@
+/* Flex Layout Col Mobile First */
+:global(.flex-layout-col-wrapper) {
+  display: flex;
+  flex-direction: column; }
