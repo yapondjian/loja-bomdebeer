@@ -1,0 +1,128 @@
+{   
+  "modal-trigger#modal-eighteen": {
+    "title": "Modal Newsletter",
+    "children": [
+      "modal-layout#modal-eighteen"
+    ],
+    "props":{
+      "blockClass":"eighteen",
+      "trigger": "load"
+    }
+  },
+
+  "modal-layout#modal-eighteen": {
+    "title": "Container",
+    "children": [
+      "react-flex-layout-col#modal-eighteen"
+    ],
+    "props":{
+      "blockClass":"eighteen"
+    }
+  },
+
+  "react-flex-layout-col#modal-eighteen":{
+    "title": "Modal Container",
+    "children":[
+      "rich-text#modal-eighteen-title",
+      "rich-text#modal-eighteen-content",
+      "react-flex-layout-row#eighteen-button-row",
+      "react-flex-layout-row#eighteen-institutional-links",
+      "rich-text#modal-eighteen-footer"
+    ],
+    "props":{
+      "alignItems":"center",
+      "blockClass": "eighteen"
+    }
+  },
+  
+  "rich-text#modal-eighteen-title":{
+    "title": "MODAL +18 TITLE",
+    "props":{
+      "blockClass":"eighteen-title",
+      "text":"## Seja bem-vindo(a)! \n \n ### Para acessar nosso conteúdo precisamos checar sua idade."
+    }
+  },
+  "rich-text#modal-eighteen-content":{
+    "title": "MODAL +18 Content",
+    "props":{
+      "blockClass":"eighteen-content",
+      "text":"## Você tem mais de 18 anos? \n \n Se for dirigir, não beba. Não compartilhe este conteúdo com menores de idade. \n \n ### BEBA COM MODERAÇÃO"
+    }
+  },
+  
+  "react-flex-layout-row#eighteen-button-row":{
+    "title": "MODAL +18 Button Row",
+    "children":[
+      "modal-actions.close#eighteen",
+      "link#eighteen-button-no"
+    ],
+    "props":{
+      "blockClass":"eighteen-buttons-row",
+      "justifyContent":"center"
+    }
+  },
+
+  "modal-actions.close#eighteen":{
+    "props":{
+      "label":"SIM",
+      "blockClass":"eighteen-button"
+    }
+  },
+  
+  "link#eighteen-button-no": {
+    "props": {
+      "blockClass":"eighteen-button",
+      "href": "https://www.grupopetropolis.com.br/saber-beber/",
+      "target": "_blank",
+      "label": "NÃO"
+    }
+  },
+  // institutional-links
+  "react-flex-layout-row#eighteen-institutional-links":{
+    "children":[
+      "link#eighteen-institutional-link-1",
+      "link#eighteen-institutional-link-2",
+      "link#eighteen-institutional-link-3"
+    ],
+    "props":{
+      "blockClass":"eighteen-institutional-links",
+      "justifyContent":"center"
+    }
+  },
+  
+  "link#eighteen-institutional-link-1":{
+    "title": "Institutional Link 1",
+    "props": {
+      "blockClass":"eighteen-institutional-link",
+      "href": "/institucional/termos-de-Consentimento",
+      "target": "_blank",
+      "label": "Termos de Consentimento"
+    }
+  },
+  "link#eighteen-institutional-link-2":{
+    "title": "Institutional Link 2",
+    "props": {
+      "blockClass":"eighteen-institutional-link",
+      "href": "/institucional/termos-e-condicoes",
+      "target": "_blank",
+      "label": "Termos & Condições"
+    }
+  },
+  "link#eighteen-institutional-link-3":{
+    "title": "Institutional Link 3",
+    "props": {
+      "blockClass":"eighteen-institutional-link",
+      "href": "/institucional/politica-de-privacidade",
+      "target": "_blank",
+      "label": "Política de Privacidade"
+    }
+  },
+
+  "rich-text#modal-eighteen-footer":{
+    "props":{
+      "blockClass":"eighteen-footer",
+      "text":"Se for dirigir, não beba. Não compartilhe este conteúdo com menores de idade."
+    }
+  }
+  
+}

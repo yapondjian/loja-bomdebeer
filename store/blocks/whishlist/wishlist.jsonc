@@ -1,0 +1,64 @@
+{
+    "my-account-link.wishlist-link": {
+      "props": {
+        "label": "Lista de desejo"
+      }
+    },
+    "my-account-page.wishlist-page": {
+      "children": [
+        
+        "react-flex-layout-row#shelf-wishlist"
+      ]
+    },
+    "store.wishlist": {
+      "blocks": [
+        "react-flex-layout-row#shelf-wishlist"
+      ]
+    },
+  
+    "react-flex-layout-row#shelf-wishlist": {
+      "title": "Flex Layout 1",
+      "children": [
+        "rich-text#wishlist-title", 
+        "react-slider-layout#shelf-wishlist"
+      ],
+      "props": {
+          "blockClass": "shelf-row"
+      }
+    },
+
+    "rich-text#wishlist-title": {
+      "props": {
+        "text": "### Lista de desejo"
+      }
+    },
+    
+    "react-slider-layout#shelf-wishlist": {
+        "title": "Shelf 1",
+        "children": ["list-context.wishlist"],
+        "props": {
+        "blockClass": "shelf-slide"
+        }
+    },
+
+    "list-context.wishlist": {
+      "title": "Product List Configs",
+      "blocks": ["product-summary.shelf"],
+      "children": ["slider-layout#wishlist"]
+    },
+   
+    "slider-layout#wishlist": {
+      "title": "Slider Layout Configs",
+      "props": {
+        "itemsPerPage": {
+            "desktop": 4,
+            "tablet": 3,
+            "phone": 2
+        },
+        "infinite": true,
+        "showNavigationArrows": "never",
+        "showPaginationDots": "mobileOnly",
+        "blockClass": "page-404"
+      }
+    }
+  }

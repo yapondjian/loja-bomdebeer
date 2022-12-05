@@ -1,0 +1,25 @@
+{
+    "react-flex-layout-col#wishlist": {
+        "title": "Wishlist",
+        "children": [
+            "image#wishlist"
+        ],
+        "props": {
+          "blockClass": "wishlist",
+          "alignItems": "center"
+        }
+    },
+
+    "image#wishlist": {
+        "title": "Wishlist Icon",
+        "props": {
+          "src": "/arquivos/wishlist-icon.png?v=2",
+          "maxHeight": 20,
+          "blockClass": "wishlist-icon",
+          "link": {
+            "url": "/wishlist",
+            "attributeNofollow": true
+          }
+        }
+    }
+}

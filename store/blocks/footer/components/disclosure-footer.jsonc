@@ -1,0 +1,22 @@
+{
+    "react-flex-layout-col#disclosure-footer": {
+        "title": "Disclosure footer",
+        "children": [
+            "disclosure-layout-group#group"
+        ],
+        "props": {
+            "blockClass": "disclosure-footer",
+            "alignItems": "flex-start"
+        }
+    },
+
+    "disclosure-layout-group#group": {
+        "children": [
+            "react-flex-layout-col#disclosure-footer-first",
+            "react-flex-layout-col#disclosure-footer-second",
+            "react-flex-layout-col#disclosure-footer-third",
+            "react-flex-layout-col#disclosure-footer-fourth",
+            "react-flex-layout-col#social-networks-col-footer"
+        ]
+    }
+}

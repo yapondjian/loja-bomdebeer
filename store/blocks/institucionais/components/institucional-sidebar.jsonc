@@ -1,0 +1,194 @@
+{
+
+    "react-flex-layout-col#institucional-menu":{
+        "children":[
+            "rich-text#institucional-menu-title",
+            "vtex.menu@2.x:menu#institucional-menu-item",
+            "rich-text#institucional-menu-title-2",
+            "vtex.menu@2.x:menu#institucional-menu-item-2",
+            "custom-sidebar-bolder"
+        ],
+        
+        "title":"Menu Lateral",
+        "props":{
+            "blockClass": "institucional-sidebar"
+        }
+    },
+    
+    "rich-text#institucional-menu-title":{
+        "title": "Title",
+        "props":{
+            "text": "## Conheça o Bom de Beerle",
+            "blockClass": "institucional-sidebar-title"
+        }
+    },
+
+    "vtex.menu@2.x:menu#institucional-menu-item": {
+        "props": {
+          "blockClass": "institucional-sidebar"
+        },
+        "children": [
+            "menu-item#sobre",
+            "menu-item#nosso-blog",
+            "menu-item#minha-conta",
+            "menu-item#meus-pedidos"
+        ]
+    },
+    "menu-item#sobre": {
+        "props": {
+            "blockClass":"institucional-sidebar",
+            "id": "sobre",
+            "type": "custom",
+            "highlight": false,
+            "itemProps": {
+                "type": "internal",
+                "href": "/institucional/sobre",
+                "noFollow": false,
+                "tagTitle": "Sobre o Bom de Beer",
+                "text": "Sobre o Bom de Beer"
+            }
+        }
+     },
+    "menu-item#nosso-blog": {
+        "props": {
+            "blockClass":"institucional-sidebar",
+            "id": "nosso-blog",
+            "type": "custom",
+            "highlight": false,
+            "itemProps": {
+                "type": "internal",
+                "href": "http://blog.bomdebeer.com.br/",
+                "noFollow": false,
+                "tagTitle": "Conheça nosso Blog",
+                "text": "Conheça nosso Blog"
+            }
+        }
+     },
+    "menu-item#minha-conta": {
+        "props": {
+            "blockClass":"institucional-sidebar",
+            "id": "minha-conta",
+            "type": "custom",
+            "highlight": false,
+            "itemProps": {
+                "type": "internal",
+                "href": "/account#/profile",
+                "noFollow": false,
+                "tagTitle": "Minha conta",
+                "text": "Minha conta"
+            }
+        }
+     },
+    "menu-item#meus-pedidos": {
+        "props": {
+            "blockClass":"institucional-sidebar",
+            "id": "meus-pedidos",
+            "type": "custom",
+            "highlight": false,
+            "itemProps": {
+                "type": "internal",
+                "href": "/account#/orders",
+                "noFollow": false,
+                "tagTitle": "Meus pedidos",
+                "text": "Meus pedidos"
+            }
+        }
+     },
+     
+     "rich-text#institucional-menu-title-2":{
+         "title": "Title",
+         "props":{
+             "text": "## Informações úteis",
+             "blockClass": "institucional-sidebar-title"
+            }
+        },
+        
+    "vtex.menu@2.x:menu#institucional-menu-item-2": {
+        "props": {
+            "blockClass": "institucional-sidebar"
+        },
+        "children": [
+            "menu-item#atendimento-e-faq",
+            "menu-item#trocas-e-devolucoes",
+            "menu-item#politica-de-entrega",
+            "menu-item#politica-de-privacidade",
+            "menu-item#privacidade"
+        ]
+    },
+    
+    "menu-item#atendimento-e-faq": {
+        "props": {
+            "blockClass":"institucional-sidebar",
+            "id": "atendimento-e-faq",
+            "type": "custom",
+            "highlight": false,
+            "itemProps": {
+                "type": "internal",
+                "href": "/institucional/atendimento-e-faq",
+                "noFollow": false,
+                "tagTitle": "Atendimento & FAQ",
+                "text": "Atendimento & FAQ"
+            }
+        }
+     },
+    "menu-item#trocas-e-devolucoes": {
+        "props": {
+            "blockClass": "institucional-sidebar",
+            "id":"trocas-e-devolucoes",
+            "type": "custom",
+            "highlight": false,
+            "itemProps": {
+                "type": "internal",
+                "href": "/institucional/trocas-e-devolucoes",
+                "noFollow": false,
+                "tagTitle": "Trocas e devoluções",
+                "text": "Trocas e devoluções"
+            }
+        }
+     },
+    "menu-item#politica-de-entrega": {
+        "props": {
+            "blockClass":"institucional-sidebar",
+            "id": "politica-de-entrega",
+            "type": "custom",
+            "highlight": false,
+            "itemProps": {
+                "type": "internal",
+                "href": "/institucional/politica-de-entrega",
+                "noFollow": false,
+                "tagTitle": "Política de entrega",
+                "text": "Política de entrega"
+            }
+        }
+     },
+    "menu-item#politica-de-privacidade": {
+        "props": {
+            "blockClass":"institucional-sidebar",
+            "id": "politica-de-privacidade",
+            "type": "custom",
+            "highlight": false,
+            "itemProps": {
+                "type": "internal",
+                "href": "/institucional/politica-de-privacidade",
+                "noFollow": false,
+                "tagTitle": "Política de Privacidade",
+                "text": "Política de Privacidade"
+            }
+        }
+     },
+    "menu-item#privacidade": {
+        "props": {
+            "blockClass":"institucional-sidebar",
+            "id": "privacidade",
+            "type": "custom",
+            "highlight": false,
+            "itemProps": {
+                "type": "internal",
+                "href": "/institucional/privacidade",
+                "noFollow": false,
+                "tagTitle": "Privacidade",
+                "text": "Privacidade"
+            }
+        }
+     }
+}

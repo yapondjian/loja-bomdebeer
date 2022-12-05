@@ -1,0 +1,316 @@
+:global(.flex-layout-row-wrapper.institucional-main) {
+    max-width: 1110px;
+    margin: 40px auto;
+     :global(.flex-layout-col-wrapper.institucional-content) {
+        padding: 0 15px;
+        @media screen and (min-width: 768px) {
+            padding: 40px;
+        }
+        @media screen and (min-width: 1026px) {
+            padding: 0;
+        }
+        max-width: 919px;
+         :global(.vtex-rich-text-0-x-heading--institucional-title) {
+            font-family: 'Lato';
+            font-style: normal;
+            font-weight: 700;
+            font-size: 24px;
+            line-height: 30px;
+            color: #F1B51C;
+        }
+        // paragraph
+         :global(.vtex-rich-text-0-x-paragraph--institucional-paragraph) {
+            font-family: 'Lato';
+            font-style: normal;
+            font-weight: 400;
+            font-size: 13px;
+            line-height: 24px;
+            color: #686868;
+        }
+         :global(.vtex-rich-text-0-x-headingLevel2--institucional-subtitle) {
+            font-family: 'Lato';
+            font-style: normal;
+            font-weight: 700;
+            font-size: 18px;
+            line-height: 30px;
+            color: #333333;
+        }
+         :global(.vtex-rich-text-0-x-headingLevel2--institucional-observer) {
+            font-weight: 400;
+            font-size: 13px;
+            line-height: 24px;
+        }
+        // QUOTE
+         :global(.vtex-rich-text-0-x-container--institucional-quote) {
+            background-image: url('/arquivos/quote-bg.png');
+            background-color: #F1F1F1;
+            background-repeat: no-repeat;
+            padding: 0 10px 20px 39px;
+            margin: 24px auto;
+            max-width: 694px;
+             :global(.vtex-rich-text-0-x-paragraph--institucional-quote) {
+                font-family: 'Open Sans';
+                font-style: italic;
+                font-weight: 400;
+                font-size: 17px;
+                line-height: 24px;
+                color: #686868;
+            }
+        }
+        // institucional-list
+         :global(.flex-layout-row-wrapper.institucional-list) {
+            flex-wrap: wrap;
+            gap: 30px;
+             :global(.vtex-rich-text-0-x-container--institucional-list) {
+                // list item 
+                 :global(.vtex-rich-text-0-x-listItem--institucional-list) {
+                    font-family: 'Open Sans';
+                    font-style: normal;
+                    font-weight: 400;
+                    font-size: 13px;
+                    line-height: 24px;
+                    color: #686868;
+                }
+                // LIST OL
+                 :global(.vtex-rich-text-0-x-listOrdered--institucional-list) {
+                     :global(.vtex-rich-text-0-x-listItem--institucional-list) {
+                        margin-left: 30px;
+                        padding-left: 14px;
+                        &::marker {
+                            font-family: 'Open Sans';
+                            font-style: normal;
+                            font-weight: 400;
+                            font-size: 15px!important;
+                            line-height: 18px;
+                            text-align: right;
+                            color: #F1B51C;
+                        }
+                    }
+                }
+                // LIST UL 
+                 :global(.vtex-rich-text-0-x-wrapper--institucional-list) {
+                    ul {
+                         :global(.vtex-rich-text-0-x-listItem--institucional-list) {
+                            margin-left: 30px;
+                            &::marker {
+                                font-size: 26px;
+                                color: #F1B51C;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    // sidebar
+     :global(.flex-layout-col-wrapper.institucional-sidebar) {
+        display: none;
+        @media screen and (min-width: 1026px) {
+            display: block;
+        }
+         :global(.vtex-rich-text-0-x-headingLevel2--institucional-sidebar-title) {
+            font-family: 'Lato';
+            font-style: normal;
+            font-weight: 900;
+            font-size: 13px;
+            line-height: 30px;
+            color: #F1B51C;
+        }
+        // nav
+         :global(.vtex-menu-2-x-menuContainer--institucional-sidebar) {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+             :global(.vtex-menu-2-x-styledLinkContainer--institucional-sidebar) {
+                padding: 0;
+                margin: 0;
+                 :global(.vtex-menu-2-x-styledLinkContent--institucional-sidebar) {
+                    font-family: 'Lato';
+                    font-style: normal;
+                    font-weight: 400;
+                    font-size: 13px;
+                    line-height: 36px;
+                    color: #686868;
+                }
+            }
+        }
+    }
+    // banner-sliders
+     :global(.flex-layout-row-wrapper.brands-row) {
+        display: flex;
+        flex-direction: column;
+         :global(.paragraph--banner-slider-shelf-home-1) {
+            font-size: 18px;
+            line-height: 22px;
+            text-align: center;
+            text-transform: uppercase;
+            color: #2A2A2A;
+            margin: 0;
+        }
+    }
+    // faq
+     :global(.flex-layout-row-wrapper.institucional-bg-white) {
+        flex-direction: column;
+        border-radius: 20px;
+        padding: 20px 8px;
+        background: #FFFFFF;
+        border-radius: 6px;
+        @media screen and (min-width: 768px) {
+            padding: 40px;
+        }
+    }
+    //spacer
+     :global(.flex-layout-row-wrapper.institucional-spacer-40) {
+        padding: 20px;
+    }
+    // banner desk 
+     :global(.vtex-store-components-3-x-imageElement--institucional-banner-desk) {
+        display: none;
+        @media screen and (min-width: 768px) {
+            display: block;
+        }
+    }
+     :global(.flex-layout-col-wrapper.institucional-banner-mob) {
+        margin: 0 auto;
+        @media screen and (min-width: 768px) {
+            display: none;
+        }
+         :global(.vtex-store-components-3-x-imageElement) {
+            margin-bottom: 1px;
+        }
+    }
+    // link list
+     :global(.flex-layout-row-wrapper.institucional-link-list) {
+        flex-direction: column;
+        @media screen and (min-width: 768px) {
+            flex-direction: row;
+            gap: 20px;
+        }
+         :global(.vtex-rich-text-0-x-wrapper--institucional-link-list) {
+             :global(.vtex-rich-text-0-x-paragraph--institucional-link-list) {
+                 :global(.vtex-rich-text-0-x-link--institucional-link-list) {
+                    font-family: 'Open Sans';
+                    font-style: normal;
+                    font-weight: 400;
+                    font-size: 13px;
+                    line-height: 18px;
+                    text-decoration: none;
+                    color: #686868;
+                    &:hover {
+                        text-decoration: underline;
+                        color: #F1B51C;
+                    }
+                }
+                &:last-child {
+                    margin-bottom: 0;
+                }
+            }
+        }
+    }
+
+    /* Brands Row */
+    :global(.brands-row) {
+        flex-direction: column;
+        width: 90%;
+        margin-bottom: 48px;
+        @media only screen and (min-width: 1026px) {
+            position: relative;
+            margin-bottom: 99px;
+            max-width: 1195px;
+        }
+        /* Title */
+            :global(.vtex-rich-text-0-x-paragraph--banner-slider-brands) {
+            font-family: 'Lato';
+            font-style: normal;
+            font-weight: 900;
+            font-size: 14px;
+            line-height: 17px;
+            text-align: center;
+            text-transform: uppercase;
+            color: #2A2A2A;
+            margin: 0 0 19px 0;
+            max-width: 224px;
+
+            @media only screen and (min-width: 768px) {
+                font-size: 16px;
+                line-height: 19px;
+                max-width: unset;
+            }
+
+            @media only screen and (min-width: 1026px) {
+                font-size: 18px;
+                line-height: 22px;
+                color: #2A2A2A;
+                margin: 0 0 40px 0;
+                max-width: unset;
+            }
+        }
+        /* Banner Slider Brands */
+            :global(.banner-slider-brands) {
+            border: 0;
+            border-radius: 0;
+        }
+        /* Slider */
+            :global(.vtex-slider-layout-0-x-sliderLayoutContainer--banner-slider-brands) {
+            margin: 0 auto;
+            position: relative;
+            border: 1px solid #D3D3D3;
+            border-radius: 10px;
+            padding: 0 6px;
+            @media only screen and (min-width: 1026px) {
+                position: unset;
+                max-width: 1155px;
+                border: 2px solid #D3D3D3;
+            }
+        }
+        /* Track Container */
+            :global(.vtex-slider-layout-0-x-sliderTrackContainer--banner-slider-brands) {
+            position: relative;
+            &::after {
+                content: '';
+                display: block;
+                width: 2px;
+                height: 100%;
+                background-color: #FFFDFA;
+                position: absolute;
+                top: 0;
+                right: 0px;
+                z-index: 1;
+            }
+            @media only screen and (min-width: 1026px) {}
+        }
+        /* Slides */
+            :global(.vtex-slider-layout-0-x-slide--banner-slider-brands.vtex-slider-layout-0-x-slide--banner-slider-brands--visible) {
+            border-right: 1px solid #DCDCDC;
+        }
+        /* Left Arrow */
+            :global(.vtex-slider-layout-0-x-sliderLeftArrow) {
+            left: -10px;
+            @media only screen and (min-width: 1026px) {
+                left: 0px;
+            }
+        }
+        /* Right Arrow */
+            :global(.vtex-slider-layout-0-x-sliderRightArrow) {
+            right: -10px;
+            @media only screen and (min-width: 1026px) {
+                right: 0px;
+            }
+        }
+        /* Images */
+            :global(.vtex-store-components-3-x-imageElement--banner-slider-brands) {
+            max-width: 41px;
+            display: block;
+            padding: 16px 17px 9px;
+            @media only screen and (min-width: 1026px) {
+                max-width: 89px;
+                display: block;
+                padding: 16px 36px 9px 36px;
+            }
+        }
+    }
+
+    :global(.institucional-content--faq) {
+        width: 100%;
+    }
+}

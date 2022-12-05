@@ -1,0 +1,69 @@
+{
+    "store.custom#institucional-atendimento-e-faq":{
+        "children":[
+            
+            "react-flex-layout-row#institucional-atendimento-e-faq"
+        ]
+    },
+
+    "react-flex-layout-row#institucional-atendimento-e-faq":{
+        "children":[
+            "react-flex-layout-col#institucional-menu",
+            "react-flex-layout-col#institucional-content--atendimento-e-faq"
+        ],
+        "props":{
+            "justifyContent": "space-between",
+            "blockClass": "institucional-main"
+        }
+    },
+
+    "react-flex-layout-col#institucional-content--atendimento-e-faq":{
+        "title":"CONTENT",
+        "children":[
+            "custom-faq"
+            // "rich-text#institucional-atendimento-e-faq-title",
+            // "rich-text#institucional-atendimento-e-faq-paragraph",
+            // "react-flex-layout-row#institucional-faq"
+        ],
+        "props":{
+            "blockClass": "institucional-content institucional-content--faq"
+        }
+    },
+
+    "react-flex-layout-row#institucional-faq":{
+        "title":"FAQ",
+        "children":[
+            "rich-text#institucional-atendimento-e-faq-title-2",
+            "react-dropdown-menu"
+        ],
+        "props":{
+            "blockClass": "institucional-bg-white"
+        }
+    },
+
+    "rich-text#institucional-atendimento-e-faq-title":{
+        "title": "Title",
+        "props":{
+            "text": "# Perguntas Frequêntes",
+            "blockClass": "institucional-title"
+        }
+    },
+    
+    "rich-text#institucional-atendimento-e-faq-paragraph":{
+        "title": "Paragraph",
+        "props":{
+            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ac mollis massa. Praesent aliquet enim tellus, sed cursus nulla efficitur sed. Vestibulum pharetra sem et orci maximus, nec malesuada ligula semper. Fusce volutpat est sed eros accumsan tincidunt. Pellentesque tellus erat, mattis in urna non, lacinia pharetra sem.",
+            "blockClass": "institucional-paragraph"
+        }    
+    },
+    // FAQ
+
+    "rich-text#institucional-atendimento-e-faq-title-2":{
+        "title": "Title",
+        "props":{
+            "text": "# FAQ",
+            "blockClass": "institucional-title"
+        }
+    }
+   
+}

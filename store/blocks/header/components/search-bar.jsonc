@@ -1,0 +1,76 @@
+{
+  "react-flex-layout-col#search-bar-mobile": {
+    "title": "Search Bar",
+    "children": [
+      "overlay-trigger"
+    ],
+    "props": {
+      "blockClass": "search-bar",
+      "alignItems": "flex-start"
+    }
+  },
+
+  "react-flex-layout-col#search-bar-desktop": {
+    "title": "Search Bar",
+    "children": [
+      "search-bar#desktop"
+    ],
+    "props": {
+      "blockClass": "search-bar",
+      "alignItems": "flex-start"
+    }
+  },
+
+  "overlay-trigger": {
+    "children": [
+      "image#search-icon",
+      "overlay-layout"    
+    ]
+  },
+
+  "image#search-icon": {
+    "title": "Search Icon",
+    "props": {
+      "src": "/arquivos/search-icon.png",
+      "maxHeight": 20,
+      "blockClass": "search-icon"
+    }
+  },
+
+  "overlay-layout": {
+    "props": {
+      "placement": "bottom"
+    },
+    "children": [
+      "search-bar#mobile"
+    ]
+  },
+
+  "search-bar#mobile": {
+    "blocks": ["autocomplete-result-list.v2"],
+    "props": {
+      "openAutocompleteOnFocus": true
+    }
+  },
+
+  "search-bar#desktop": {
+    "blocks": ["autocomplete-result-list.v2"],
+    "props": {
+      "openAutocompleteOnFocus": true,
+      "autocompleteFullWidth": true,
+      "autocompleteAlignment": "center",
+      "displayMode": "search-and-clear-buttons",
+      "placeholder": "Busque entre mais de 10 mil rótulos"
+    }
+  },
+
+  "autocomplete-result-list.v2": {
+    "blocks": [
+      "product-summary.shelf"
+    ],
+    "props": {
+      "HorizontalProductSummary": "product-summary.shelf",
+      "maxSuggestedProducts": 4
+    }
+  }
+}

@@ -1,0 +1,105 @@
+/* Thermometer */
+:global(.thermometer) {
+    width: 100%;
+    background-color: #F3AF00;
+    padding: 12px 16px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+
+    &__content {
+        width: 100%;
+
+        @media only screen and (min-width: 768px) {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            max-width: 968px;
+        }
+    }
+
+    &__text {
+        font-family: 'Lato';
+        font-style: normal;
+        font-weight: 700;
+        font-size: 8px;
+        line-height: 11px;
+        display: flex;
+        align-items: center;
+        text-align: center;
+        text-transform: uppercase;
+        color: #333333;
+        margin-top: 0;
+        margin-bottom: 7px;
+
+        @media only screen and (min-width: 768px) {
+            width: 50%;
+            margin-bottom: 0;
+            margin: 0 auto;
+        }
+
+        @media only screen and (min-width: 1026px) {
+            font-size: 10px;
+            line-height: 14px;
+        }
+    }
+
+    &__progress {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        @media only screen and (min-width: 768px) {
+            width: 50%;
+            max-width: 354px;
+            margin: 0 auto;
+        }
+    }
+
+    :global(.progress__current),
+    :global(.progress__total) {
+        font-family: 'Lato';
+        font-style: normal;
+        font-weight: 700;
+        font-size: 8px;
+        line-height: 11px;
+        display: flex;
+        align-items: center;
+        text-transform: uppercase;
+        color: #333333;
+
+        @media only screen and (min-width: 1026px) {
+            font-size: 10px;
+            line-height: 14px;
+        }
+    }
+
+    :global(.progress__line) {
+        width: 70%;
+        background-color: #FFF;
+        height: 5px;
+        border-radius: 28px;
+    }
+
+    :global(.progress__status) {
+        height: 5px;
+        background-color: #333333;
+        display: block;
+        border-radius: 28px;
+        position: relative;
+
+        &::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            right: 1px;
+            margin: auto;
+            height: 9px;
+            width: 9px;
+            background-color: #333333;
+            border-radius: 5px;
+        }
+    }
+}

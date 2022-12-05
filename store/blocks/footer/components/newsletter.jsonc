@@ -1,0 +1,76 @@
+{
+    "react-flex-layout-row#newsletter": {
+        "title": "Newsletter",
+        "children": [
+            "image#newsletter",
+            "react-flex-layout-col#newsletter-form"
+        ],
+        "props": {
+          "blockClass": "newsletter"
+        }
+    },
+
+    "image#newsletter": {
+        "props": {
+            "src": "/arquivos/newsletter-image.png",
+            "maxHeight": 551,
+            "blockClass": "newsletter"
+        }
+    },
+
+    "react-flex-layout-col#newsletter-form": {
+        "title": "Form",
+        "children": [
+            "rich-text#newletter",
+            "newsletter-form"
+        ],
+        "props": {
+          "blockClass": "newsletter-form"
+        }
+    },
+
+    "rich-text#newletter": {
+        "title": "Title",
+        "props": {
+            "textAlignment": "LEFT",
+            "textPosition": "LEFT",
+            "text": "Receba nossas cervejas no **seu e-mail**",
+            "blockClass": "newsletter"
+        }
+    },
+
+    "newsletter-form": {
+        "children": [
+          "newsletter-input-name",
+          "newsletter-input-email",
+          "newsletter-checkbox-confirmation",
+          "newsletter-submit"
+        ]
+    },
+
+    "newsletter-input-name": {
+        "props": {
+            "placeholderText": "Seu nome cervejeiro"
+        }
+    },
+
+    "newsletter-input-email": {
+        "props": {
+            "placeholderText": "Seu melhor e-mail"
+        }
+    },
+
+    "newsletter-checkbox-confirmation": {
+      "props": {
+        "checkboxLabel": "Eu concordo com os {firstLink} e {secondLink}.",
+        "firstLabelLink": {
+          "text":" Termos & Condições ",
+          "url": " https://www.bomdebeer.com.br/institucional/politica-de-privacidade "
+        },
+        "secondLabelLink": {
+          "text": " Política de Privacidade ",
+          "url": " https://www.bomdebeer.com.br/institucional/politica-de-privacidade "
+        }
+      }
+    }
+}

@@ -1,0 +1,78 @@
+{
+    "react-flex-layout-col#social-networks-col-footer": {
+        "title": "Social networks",
+        "children": [
+            "rich-text#social-networks-title",
+            "react-flex-layout-row#social-networks-footer"
+        ],
+        "props": {
+            "blockClass": "social-networks-footer",
+            "alignItems": "center"
+        }
+    },
+
+    "rich-text#social-networks-title": {
+        "title": "Text",
+        "props": {
+            "text": "Redes Sociais"
+        }
+    },
+
+    "react-flex-layout-row#social-networks-footer": {
+        "title": "Row Social Network Images",
+        "children": [
+            "image#social-networks-instagram",
+            "image#social-networks-twitter",
+            "image#social-networks-facebook",
+            "image#social-networks-youtube"
+            // "image#social-networks-tiktok"
+        ],
+        "props": {
+            "blockClass": "social-networks-row-footer",
+            "justifyContent": "center"
+        }
+    },
+
+    "image#social-networks-instagram": {
+        "title": "Image Instagram",
+        "props": {
+          "src": "/arquivos/instagram-logo.png",
+          "maxHeight": 13,
+          "blockClass": "social-networks"
+        }
+    },
+
+    "image#social-networks-twitter": {
+        "title": "Image Twitter",
+        "props": {
+          "src": "/arquivos/twitter-logo.png",
+          "maxHeight": 13,
+          "blockClass": "social-networks"
+        }
+    },
+
+    "image#social-networks-facebook": {
+        "title": "Image Facebook",
+        "props": {
+          "src": "/arquivos/facebook-logo.png",
+          "maxHeight": 13,
+          "blockClass": "social-networks"
+        }
+    },
+    "image#social-networks-youtube": {
+        "title": "Image Youtube",
+        "props": {
+          "src": "/arquivos/facebook-logo.png",
+          "maxHeight": 13,
+          "blockClass": "social-networks"
+        }
+    },
+    "image#social-networks-tiktok": {
+        "title": "Image Tiktok",
+        "props": {
+          "src": "/arquivos/facebook-logo.png",
+          "maxHeight": 13,
+          "blockClass": "social-networks"
+        }
+    }
+}

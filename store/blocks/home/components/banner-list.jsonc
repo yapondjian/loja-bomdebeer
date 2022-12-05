@@ -1,0 +1,52 @@
+{
+    "react-slider-layout#banner-list": {
+      "title": "Banner list Slider",
+      "children": ["list-context.image-list#banner-list"],
+      "props": {
+        "blockClass": "banner-list"
+      }
+    },
+  
+    "list-context.image-list#banner-list": {
+      "title": "Slider Images List",
+      "children": ["slider-layout#banner-list"],
+      "props": {
+        "images": [
+          {
+            "image": "/arquivos/banner-list-1-1.jpg",
+            "mobileImage": "/arquivos/banner-list-mobile-1-1.jpg?v=2"
+          },
+          {
+            "image": "/arquivos/banner-list-1-1.jpg",
+            "mobileImage": "/arquivos/banner-list-mobile-1-1.jpg?v=2"
+          },
+          {
+            "image": "/arquivos/banner-list-1-1.jpg",
+            "mobileImage": "/arquivos/banner-list-mobile-1-1.jpg?v=2"
+          },
+          {
+            "image": "/arquivos/banner-list-1-1.jpg",
+            "mobileImage": "/arquivos/banner-list-mobile-1-1.jpg?v=2"
+          }
+        ]
+      }
+    },
+  
+    "slider-layout#banner-list": {
+      "title": "Slider Layout Configs",
+      "props": {
+        "itemsPerPage": {
+          "desktop": 1,
+          "tablet": 1,
+          "phone": 1
+        },
+        "infinite": true,
+        "showNavigationArrows": "always",
+        "blockClass": "banner-list",
+        "arrowSize": {
+          "desktop": 15,
+          "mobile": 15
+        }
+      }
+    }
+  }

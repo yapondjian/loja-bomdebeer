@@ -1,0 +1,165 @@
+{
+  "react-flex-layout-row#deals": {
+    "title": "Deals Row",
+    "children": [
+      "react-flex-layout-row#deals-container"
+    ],
+    "props": {
+      "blockClass": "deals",
+      "justifyContent": "space-between"
+    }
+  },
+
+  "react-flex-layout-row#deals-container": {
+    "title": "Container",
+    "children": [
+      "react-flex-layout-row#deals-row-1",
+      "react-flex-layout-row#deals-row-2"
+    ],
+    "props": {
+      "blockClass": "deals-container",
+      "justifyContent": "space-between"
+    }
+  },
+
+  "react-flex-layout-row#deals-row-1": {
+    "title": "Row 1",
+    "children": [
+      "react-flex-layout-col#deals-col-1",
+      "react-flex-layout-col#deals-col-2"
+    ],
+    "props": {
+      "blockClass": "deals-row-one",
+      "justifyContent": "space-between"
+    }
+  },
+  
+  "react-flex-layout-col#deals-col-1": {
+    "title": "Coluna 1",
+    "children": [
+      "image#deals-col-1",
+      "rich-text#deals-col-1"
+    ],
+    "props": {
+      "blockClass": "deals-col",
+      "alignItems": "center"
+    }
+  },
+
+  "image#deals-col-1": {
+    "title": "Image",
+    "props": {
+      "src": "/arquivos/deals-image-1.png?v=2",
+      "maxHeight": 48
+    }
+  },
+
+  "rich-text#deals-col-1": {
+    "title": "Text",
+    "props": {
+      "textAlignment": "LEFT",
+      "textPosition": "LEFT",
+      "text": "**FRETE GRÁTIS** <br/>em compras a partir de R$ 100,00",
+      "blockClass": "deals-col"
+    }
+  },
+
+  "react-flex-layout-col#deals-col-2": {
+    "title": "Coluna 2",
+    "children": [
+      "image#deals-col-2",
+      "rich-text#deals-col-2"
+    ],
+    "props": {
+      "blockClass": "deals-col"
+    }
+  },
+
+  "image#deals-col-2": {
+    "title": "Image",
+    "props": {
+      "src": "/arquivos/deals-image-2.png?v=2",
+      "maxHeight": 51
+    }
+  },
+
+  "rich-text#deals-col-2": {
+    "title": "Text",
+    "props": {
+      "textAlignment": "LEFT",
+      "textPosition": "LEFT",
+      "text": "**CASHBACK** <br/>em todos os produtos! Pague com o Ame.",
+      "blockClass": "deals-col"
+    }
+  },
+
+  "react-flex-layout-row#deals-row-2": {
+    "title": "Row 2",
+    "children": [
+      "react-flex-layout-col#deals-col-3",
+      "react-flex-layout-col#deals-col-4"
+    ],
+    "props": {
+      "blockClass": "deals-row-two",
+      "justifyContent": "space-between"
+    }
+  },
+
+  "react-flex-layout-col#deals-col-3": {
+    "title": "Coluna 3",
+    "children": [
+      "image#deals-col-3",
+      "rich-text#deals-col-3"
+    ],
+    "props": {
+      "blockClass": "deals-col"
+    }
+  },
+
+  "image#deals-col-3": {
+    "title": "Image",
+    "props": {
+      "src": "/arquivos/deals-image-3.png?v=2",
+      "maxHeight": 56
+    }
+  },
+
+  "rich-text#deals-col-3": {
+    "title": "Text",
+    "props": {
+      "textAlignment": "LEFT",
+      "textPosition": "LEFT",
+      "text": "**COMPRE E GANHE** <br/>Compre nossos produtos e ganhe brindes exclusivos!",
+      "blockClass": "deals-col"
+    }
+  },
+
+  "react-flex-layout-col#deals-col-4": {
+    "title": "Coluna 4",
+    "children": [
+      "image#deals-col-4",
+      "rich-text#deals-col-4"
+    ],
+    "props": {
+      "blockClass": "deals-col"
+    }
+  },
+
+  "image#deals-col-4": {
+    "title": "Image",
+    "props": {
+      "src": "/arquivos/deals-image-4.png?v=2",
+      "maxHeight": 53
+    }
+  },
+
+  "rich-text#deals-col-4": {
+    "title": "Text",
+    "props": {
+      "textAlignment": "LEFT",
+      "textPosition": "LEFT",
+      "text": "**CONHEÇA O NOSSO CLUBE DE ASSINATURAS** <br/>Programa de vantagens",
+      "blockClass": "deals-col"
+    }
+  }
+}

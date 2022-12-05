@@ -1,0 +1,51 @@
+{
+  "react-flex-layout-col#shelf-pdp": {
+    "title": "Flex Layout 1",
+    "children": [
+      "rich-text#banner-slider-shelf-pdp",
+      "react-slider-layout#shelf-pdp"
+    ],
+    "props": {
+      "blockClass": "shelf-pdp"
+    }
+  },
+
+  "rich-text#banner-slider-shelf-pdp": {
+    "title": "Title",
+    "props": {
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "text": "DESTAQUES",
+      "blockClass": "banner-slider-shelf-home-1"
+    }
+  },
+
+  "react-slider-layout#shelf-pdp": {
+    "title": "Shelf 1",
+    "children": ["list-context.product-list#shelf-pdp"],
+    "props": {
+      "blockClass": "shelf-slide-shelf-home-1"
+    }
+  },
+
+  "list-context.product-list#shelf-pdp": {
+    "title": "Product List Configs",
+    "blocks": ["product-summary.shelf"],
+    "children": ["slider-layout#shelf-pdp"]
+  },
+
+  "slider-layout#shelf-pdp": {
+    "title": "Slider Layout Configs",
+    "props": {
+      "itemsPerPage": {
+        "desktop": 5,
+        "tablet": 3,
+        "phone": 2
+      },
+      "infinite": true,
+      "showNavigationArrows": "never",
+      "showPaginationDots": "mobileOnly",
+      "blockClass": "shelf-home-1"
+    }
+  }
+}

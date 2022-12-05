@@ -1,0 +1,99 @@
+{
+    "react-header": {
+        "component": "Header",
+        "composition": "children",
+        "render": "server"
+    },
+    "react-header-mobile": {
+        "component": "Header",
+        "composition": "children",
+        "render": "server"
+    },
+    "react-footer": {
+        "component": "Footer",
+        "composition": "children",
+        "render": "server"
+    },
+    "react-footer-mobile": {
+        "component": "Footer",
+        "composition": "children",
+        "render": "server"
+    },
+    "react-home": {
+        "component": "Home",
+        "render": "server"
+    },
+    "react-home-page": {
+        "component": "Home",
+        "composition": "children",
+        "render": "server"
+    },
+    "react-slider-layout": {
+        "component": "SliderLayout",
+        "composition": "children",
+        "render": "server"
+    },
+    "react-flex-layout-row": {
+        "component": "FlexLayoutRow",
+        "composition": "children",
+        "render": "server"
+    },
+    "react-flex-layout-col": {
+        "component": "FlexLayoutCol",
+        "composition": "children",
+        "render": "server"
+    },
+    "react-blog-list": {
+        "component": "BlogList",
+        "render": "server"
+    },
+    "react-navbar": {
+        "component": "Navbar"
+    },
+    "react-product-specifications": {
+        "component": "ProductSpecifications"
+    },
+    "react-product-about": {
+        "component": "AboutProduct"
+    },
+    "react-product-buy-together": {
+        "component": "BuyTogether"
+    },
+    "login-b2e": {
+        "component": "LoginB2E"
+    },
+    "thermometer": {
+        "component": "Thermometer"
+    },
+    "react-dropdown-menu": {
+        "component": "CustomDropDownMenu"
+    },
+    "PrivacidadeForm": {
+        "component": "PrivacidadeForm"
+    },
+    "AvailabilitySubscriber": {
+        "component": "AvailabilitySubscriber"
+    },
+    "MinicartTitle": {
+        "component": "MinicartTitle"
+    },
+    "modal-18-years": {
+        "component": "Modal18Years"
+    },
+    "shelf-product-specification": {
+        "component": "ShelfProductSpecifications"
+    },
+    "custom-faq": {
+        "component": "CustomFAQ"
+    },
+    "custom-sidebar-bolder": {
+        "component": "CustomSideBarBolder"
+    },
+    "react-newsletter-sidebar": {
+      "component": "customNewsletter"
+    },
+    "customSwitchRender": {
+      "component": "customSwitchRender",
+      "composition": "children"
+  }
+}

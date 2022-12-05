@@ -1,0 +1,84 @@
+{
+  "product-summary.shelf": {
+    "children": [
+      "react-flex-layout-col#shelf-products-floaters",
+      "product-price-savings",
+      "stack-layout#prodsum",
+      "react-flex-layout-col#product-summary-informations",
+      "react-flex-layout-col#product-summary-actions"
+    ]
+  },
+
+  "stack-layout#prodsum": {
+    "children": [
+      "product-summary-image#shelf"
+    ]
+  },
+  
+  "product-summary-image#shelf": {
+    "props": {
+      "showBadge": false,
+      "aspectRatio": "1:1",
+      "maxHeight": 221
+    }
+  },
+
+  "product-price-savings": {
+    "props": {
+      "message": "{savingsPercentage}",
+      "blockClass": "price-savings"
+    }
+  },
+
+  "react-flex-layout-col#product-summary-informations": {
+    "title": "Informations",
+    "children": [
+      "react-flex-layout-row#shelf-specifications-tags",
+      "product-summary-name",
+      "product-list-price",
+      "product-selling-price"
+    ],
+    "props": {
+      "alignItems": "center",
+      "blockClass": "product-summary-informations"
+    }
+  },
+
+  "react-flex-layout-col#product-summary-actions": {
+    "title": "Actions",
+    "children": [
+      "product-summary-quantity",
+      "add-to-cart-button"
+    ],
+    "props": {
+      "blockClass": "product-summary-actions"
+    }
+  },
+
+  "product-summary-quantity": {
+    "props": {
+      "showLabel": false
+    }
+  },
+
+  "add-to-cart-button": {
+    "props": {
+      "addToCartFeedback": "customEvent",
+      "customPixelEventId": "add-to-cart-button",
+      "unavailableText": "Produto indisponível",
+      "text": "Adicionar no carrinho"
+    }
+  },
+
+  "react-flex-layout-col#shelf-products-floaters": {
+    "title": "Product Floaters",
+    "children": [
+      "add-to-list-btn",
+      "vtex.product-highlights@2.x:product-highlights"
+    ],
+    "props": {
+      "blockClass": "product-floaters",
+      "alignItems": "center"
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+    "store.custom#institucional-mapa-do-site":{
+        "children":[
+            "react-flex-layout-row#institucional-mapa-do-site"
+        ]
+    },
+
+    "react-flex-layout-row#institucional-mapa-do-site":{
+        "children":[
+            "react-flex-layout-col#institucional-menu",
+            "react-flex-layout-col#institucional-content--mapa-do-site"
+        ],
+        "props":{
+            "justifyContent": "space-between",
+            "blockClass": "institucional-main"
+        }
+    },
+
+    "react-flex-layout-col#institucional-content--mapa-do-site":{
+        "title":"CONTENT",
+        "children":[
+            "rich-text#institucional-mapa-do-site-title",
+            "rich-text#institucional-mapa-do-site-paragraph",
+            "rich-text#institucional-mapa-do-site-subtitle-1",
+            "react-flex-layout-row#mapa-do-site-block-link-1",
+            "react-flex-layout-row#mapa-do-site-block-link-2"
+        ],
+        "props":{
+            "blockClass": "institucional-content"
+        }
+    },
+
+    "rich-text#institucional-mapa-do-site-title":{
+        "title": "Title",
+        "props":{
+            "text": "# Mapa do site",
+            "blockClass": "institucional-title"
+        }
+    },
+    
+    "rich-text#institucional-mapa-do-site-paragraph":{
+        "title": "Paragraph",
+        "props":{
+            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ac mollis massa. Praesent aliquet enim tellus, sed cursus nulla efficitur sed. Vestibulum pharetra sem et orci maximus, nec malesuada ligula semper. Fusce volutpat est sed eros accumsan tincidunt. Pellentesque tellus erat, mattis in urna non, lacinia pharetra sem.",
+            "blockClass": "institucional-paragraph"
+        }    
+    },
+    // FAQ
+
+    "rich-text#institucional-mapa-do-site-subtitle-1":{
+        "title": "Title",
+        "props":{
+            "text": "## Subtítulo H2",
+            "blockClass": "institucional-subtitle"
+        }
+    },
+
+    // ROW 1
+    "react-flex-layout-row#mapa-do-site-block-link-1":{
+        "children":[
+            "rich-text#mapa-do-site-block-link-1",
+            "rich-text#mapa-do-site-block-link-2",
+            "rich-text#mapa-do-site-block-link-3"
+        ],
+        "props":{
+            "blockClass": "institucional-link-list"
+        }
+    },
+    "rich-text#mapa-do-site-block-link-1":{
+        "title": "Title",
+        "props":{
+            "text": "[Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) ",
+            "blockClass": "institucional-link-list"
+        }
+    },
+    "rich-text#mapa-do-site-block-link-2":{
+        "title": "Title",
+        "props":{
+            "text": "[Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) ",
+            "blockClass": "institucional-link-list"
+        }
+    },
+    "rich-text#mapa-do-site-block-link-3":{
+        "title": "Title",
+        "props":{
+            "text": "[Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) ",
+            "blockClass": "institucional-link-list"
+        }
+    },
+    // ROW 2
+    "react-flex-layout-row#mapa-do-site-block-link-2":{
+        "children":[
+            "rich-text#mapa-do-site-block-link-4",
+            "rich-text#mapa-do-site-block-link-5",
+            "rich-text#mapa-do-site-block-link-6"
+        ],
+        "props":{
+            "blockClass": "institucional-link-list"
+        }
+    },
+    "rich-text#mapa-do-site-block-link-4":{
+        "title": "Title",
+        "props":{
+            "text": "[Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) ",
+            "blockClass": "institucional-link-list"
+        }
+    },
+    "rich-text#mapa-do-site-block-link-5":{
+        "title": "Title",
+        "props":{
+            "text": "[Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) ",
+            "blockClass": "institucional-link-list"
+        }
+    },
+    "rich-text#mapa-do-site-block-link-6":{
+        "title": "Title",
+        "props":{
+            "text": "[Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) \n \n [Item de lista lorem ipsum lorem ipsum ax](https://www.google.com/) ",
+            "blockClass": "institucional-link-list"
+        }
+    }
+   
+}

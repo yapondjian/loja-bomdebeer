@@ -1,0 +1,58 @@
+{
+  "footer": {
+    "title": "Footers",
+    "blocks": ["footer-layout.desktop", "footer-layout.mobile"]
+  },
+
+  "footer-layout.desktop": {
+    "children": [
+      "react-footer"
+    ]
+  },
+
+  "react-footer": {
+    "title": "Footer Desktop",
+    "children": [
+      "react-flex-layout-row#deals",
+      "react-flex-layout-row#newsletter",
+      "react-flex-layout-row#logo",
+      "react-flex-layout-col#disclosure-footer",
+      "react-flex-layout-col#copyright-footer"
+    ]
+  },
+
+  "footer-layout.mobile": {
+    "children": [
+      "react-footer-mobile"
+    ]
+  },
+
+  "react-footer-mobile": {
+    "title": "Footer Mobile",
+    "children": [
+      "react-flex-layout-row#deals",
+      "react-flex-layout-row#newsletter",
+      "react-flex-layout-col#disclosure-footer",
+      "react-flex-layout-col#copyright-footer"
+    ]
+  },
+
+  "react-flex-layout-row#logo": {
+    "title": "Logo",
+    "children": [
+      "image#logo-bom-de-beer"
+    ],
+    "props" : {
+      "blockClass": "logo"
+    }
+  },
+
+  "image#logo-bom-de-beer": {
+    "title": "Image",
+    "props": {
+      "src": "/arquivos/logo.png",
+      "maxHeight": 49,
+      "blockClass": "logo"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "header": {
+    "title": "Headers",
+    "blocks": ["header-layout.desktop", "header-layout.mobile"]
+  },
+  "header.full": {
+    "blocks": ["header-layout.desktop", "header-layout.mobile"]
+  },
+  "header-layout.desktop": {
+    "children": [
+      "react-header"
+    ]
+  },
+
+  "react-header": {
+    "title": "Header Desktop",
+    "children": [
+       "sticky-layout#header-desktop",
+      //  "thermometer",
+       "modal-18-years",
+       "modal-trigger#lgpd"
+    ]
+  },
+
+  "header-layout.mobile": {
+    "children": ["react-header-mobile"]
+  },
+
+  "react-header-mobile": {
+    "title": "Header Mobile",
+    "children": [
+       "sticky-layout#header-mobile",
+      //  "thermometer",
+       "modal-18-years",
+       "modal-trigger#lgpd"
+    ]
+  }
+}

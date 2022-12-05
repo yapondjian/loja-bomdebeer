@@ -1,0 +1,43 @@
+:global(.shelf-product-specifications) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%; }
+  :global(.shelf-product-specifications)__item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 47.5%;
+    max-width: 53px;
+    border-radius: 8px;
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 6px;
+    line-height: 7px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    padding: 4px 0;
+    margin: 0 auto; }
+    @media only screen and (min-width: 768px) {
+      :global(.shelf-product-specifications)__item {
+        max-width: 93px;
+        font-size: 10px;
+        line-height: 13px; } }
+    :global(.shelf-product-specifications)__item--amargor {
+      background-color: #4D4D4F; }
+      :global(.shelf-product-specifications)__item--amargor::before {
+        content: "";
+        background-image: url("/arquivos/amargor-icon.png");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        width: 6px;
+        height: 7px;
+        margin-right: 7px; }
+        @media only screen and (min-width: 768px) {
+          :global(.shelf-product-specifications)__item--amargor::before {
+            width: 11px;
+            height: 14px; } }
+    :global(.shelf-product-specifications)__item--novidade {
+      background-color: #F08700; }

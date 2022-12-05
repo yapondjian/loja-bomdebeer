@@ -1,0 +1,62 @@
+{
+    "react-flex-layout-col#disclosure-footer-third": {
+        "title": "Disclosure 3",
+        "children": [
+            "disclosure-layout#disclosure-footer-third"
+        ],
+        "props": {
+            "blockClass": "disclosure-footer-area"
+        }
+    },
+
+    "disclosure-layout#disclosure-footer-third": {
+        "children": ["disclosure-trigger#disclosure-footer-third", "disclosure-content#disclosure-footer-third"]
+    },
+
+    "disclosure-trigger#disclosure-footer-third": {
+        "children": ["rich-text#disclosure-footer-third-title"]
+    },
+
+    "rich-text#disclosure-footer-third-title": {
+        "title": "Trigger Text",
+        "props": {
+            "text": "Certificados"
+        }
+    },
+
+    "disclosure-content#disclosure-footer-third": {
+        "title": "Images",
+        "children": [
+            "image#disclosure-footer-third-image-1",
+            "image#disclosure-footer-third-image-2",
+            "image#disclosure-footer-third-image-3"
+        ]
+    },
+
+    "image#disclosure-footer-third-image-1": {
+        "title": "Image 1",
+        "props": {
+          "src": "/arquivos/certificado-lets-encrypt.png",
+          "maxHeight": 47,
+          "blockClass": "certificated"
+        }
+    },
+
+    "image#disclosure-footer-third-image-2": {
+        "title": "Image 2",
+        "props": {
+          "src": "/arquivos/certificado-clearsale.png",
+          "maxHeight": 17,
+          "blockClass": "certificated"
+        }
+    },
+
+    "image#disclosure-footer-third-image-3": {
+        "title": "Image 3",
+        "props": {
+          "src": "/arquivos/certificado-ebit.png",
+          "maxHeight": 33,
+          "blockClass": "certificated"
+        }
+    }
+}
