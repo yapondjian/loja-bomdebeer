@@ -1,0 +1,157 @@
+/* Navbar */
+:global(.vtex-store-drawer-0-x-drawer--menu-mobile) {
+  background-color: #FFFFFF; }
+  :global(.vtex-store-drawer-0-x-drawer--menu-mobile):global(.vtex-store-drawer-0-x-closed--menu-mobile) :global(.vtex-store-drawer-0-x-closeIconContainer--menu-mobile) {
+    display: none; }
+  :global(.vtex-store-drawer-0-x-drawer--menu-mobile):global(.vtex-store-drawer-0-x-opened--menu-mobile) :global(.vtex-store-drawer-0-x-drawerContent--menu-mobile) {
+    -webkit-overflow-scrolling: unset !important; }
+  :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.vtex-store-drawer-0-x-childrenContainer--menu-mobile) {
+    width: 90%;
+    margin: 0 auto;
+    flex-direction: column; }
+  :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.vtex-store-drawer-0-x-closeIconContainer--menu-mobile) {
+    position: absolute;
+    top: 10px;
+    right: -33px; }
+    :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.vtex-store-drawer-0-x-closeIconContainer--menu-mobile) :global(.vtex-store-drawer-0-x-closeIconButton--menu-mobile) {
+      padding: 0; }
+    :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.vtex-store-drawer-0-x-closeIconContainer--menu-mobile) :global(.vtex-store-drawer-0-x-closeIcon--menu-mobile) {
+      color: #FFFFFF; }
+  :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.vtex-login-2-x-container) {
+    border-bottom: 1px solid #F1F1F1; }
+    :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.vtex-login-2-x-container) :global(.vtex-button) {
+      border: 0;
+      min-height: unset;
+      padding: 23px 0;
+      display: flex;
+      justify-content: center;
+      align-items: center; }
+      :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.vtex-login-2-x-container) :global(.vtex-button)::before {
+        content: '';
+        display: block;
+        width: 13px;
+        height: 14px;
+        background-image: url(/arquivos/login-icon-io.png?v=2);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        margin-right: 18px; }
+      :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.vtex-login-2-x-container) :global(.vtex-button):hover, :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.vtex-login-2-x-container) :global(.vtex-button):focus {
+        background-color: unset; }
+    :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.vtex-login-2-x-container) :global(.vtex-button__label) {
+      padding: 0 !important;
+      justify-content: flex-start; }
+      :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.vtex-login-2-x-container) :global(.vtex-button__label) span {
+        font-family: 'Lato';
+        font-style: normal;
+        font-weight: 800;
+        font-size: 12px;
+        line-height: 14px;
+        text-transform: none;
+        display: block;
+        color: #2A2A2A;
+        padding-left: 0; }
+    :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.vtex-login-2-x-container) :global(.vtex-login-2-x-label) {
+      display: block;
+      font-family: 'Lato';
+      font-style: normal;
+      font-weight: 800;
+      font-size: 12px;
+      line-height: 14px;
+      letter-spacing: 0.02em;
+      color: #333333;
+      text-align: left;
+      text-transform: none;
+      padding: 0; }
+  :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.menu-mobile) {
+    width: 100%;
+    position: relative; }
+  :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.menu-mobile__list),
+  :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.submenu__list) {
+    list-style: none;
+    padding: 0;
+    margin: 0; }
+  :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.item) {
+    padding: 22px 0;
+    border-bottom: 1px solid #F1F1F1; }
+  :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.item__link) {
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 16px;
+    display: flex;
+    align-items: center;
+    color: #1E1E1E;
+    text-decoration: none; }
+    :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.item__link) :global(.submenu__arrow) {
+      background-image: url("/arquivos/new-arrow-right.png");
+      background-repeat: no-repeat;
+      display: block;
+      padding: 4px;
+      width: 12px;
+      height: 7px;
+      margin-left: auto; }
+  :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.item__submenu) {
+    position: fixed;
+    left: 0;
+    top: 0;
+    background-color: #FFF;
+    height: 100%;
+    width: 100%;
+    overflow: scroll; }
+  :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.submenu__header) {
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 30px;
+    text-align: center;
+    color: #2A2A2A;
+    position: relative;
+    padding: 10px 0;
+    border-bottom: 1px solid #F1F1F1;
+    width: 90%;
+    margin: 0 auto; }
+    :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.submenu__header) :global(.submenu__arrow) {
+      background-image: url("/arquivos/new-arrow-right.png");
+      background-repeat: no-repeat;
+      display: block;
+      padding: 4px;
+      width: 12px;
+      height: 7px;
+      position: absolute;
+      left: 0; }
+      :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.submenu__header) :global(.submenu__arrow)--left {
+        position: absolute;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        margin: auto;
+        transform: rotate(180deg); }
+  :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.submenu__content) {
+    width: 90%;
+    margin: 0 auto; }
+  :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.submenu__item) {
+    padding: 15px 0;
+    border-bottom: 1px solid #F1F1F1; }
+  :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.submenu__link) {
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 30px;
+    display: flex;
+    align-items: center;
+    color: #2A2A2A;
+    text-decoration: none; }
+  :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.submenu-opened-enter) {
+    transform: translateX(-100%); }
+  :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.submenu-opened-enter-active) {
+    transform: translateX(0);
+    transition: transform .3s ease-in-out; }
+  :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.submenu-opened-exit) {
+    transform: translateX(0); }
+  :global(.vtex-store-drawer-0-x-drawer--menu-mobile) :global(.submenu-opened-exit-active) {
+    transform: translateX(-100%);
+    transition: transform .3s ease-in-out; }

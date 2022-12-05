@@ -1,0 +1,109 @@
+.privacidadeForm-label-checkbox {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 16px;
+    padding-left: 10px;
+    color: #333333;
+}
+
+.privacidadeForm-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+div.privacidadeForm-checkbox {
+    margin-bottom: 24px;
+}
+
+.privacidadeForm-row-checkbox {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.privacidadeForm-title {
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 30px;
+    color: #333333;
+}
+
+.privacidadeForm-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.privacidadeForm-input-label {
+    margin-bottom: 5px;
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 13px;
+    line-height: 18px;
+    color: #686868;
+}
+
+.privacidadeForm-input {
+    border: 1px solid #B7B7B7;
+    border-radius: 4px;
+    height: 30px;
+    width: 318px;
+    padding: 5px;
+    margin-bottom: 20px;
+}
+
+.privacidadeForm-row--flex-start {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.privacidadeForm-submit {
+    height: 50px;
+    width: 214px;
+    left: 318px;
+    top: 1602px;
+    border-radius: 10px;
+    background: #FDBC1E;
+    border: none;
+}
+
+.privacidadeForm-submit span {
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 17px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+
+.privacidadeForm-success {
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 30px;
+    color: #F1B51C;
+}
+
+@media screen and (min-width: 768px) {
+    .privacidadeForm-row--flex-start {
+        gap: 40px;
+        flex-direction: row;
+    }
+    .privacidadeForm-row-checkbox {
+        gap: 20px;
+        flex-wrap: nowrap;
+    }
+}

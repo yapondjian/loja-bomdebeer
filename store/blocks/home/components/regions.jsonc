@@ -1,0 +1,97 @@
+{
+    "react-flex-layout-row#regions": {
+        "title": "Regions",
+        "children": [
+            "react-flex-layout-col#regions-col-1",
+            "react-flex-layout-col#regions-col-2",
+            "react-flex-layout-col#regions-col-3",
+            "react-flex-layout-col#regions-col-4",
+            "react-flex-layout-col#regions-col-5"
+        ],
+        "props": {
+            "justifyContent": "space-between",
+            "blockClass": "regions-row"
+        }
+    },
+
+    "react-flex-layout-col#regions-col-1": {
+        "title": "Coluna 1",
+        "children": ["link#coluna-1"],
+        "props": {
+            "blockClass": "regions-col",
+            "alignItems": "center"
+        }
+    },
+
+    "link#coluna-1": {
+        "props": {
+          "href": "/",
+          "label": "Região Sul"
+        }
+    },
+
+    "react-flex-layout-col#regions-col-2": {
+        "title": "Coluna 2",
+        "children": ["link#coluna-2"],
+        "props": {
+            "blockClass": "regions-col",
+            "alignItems": "center"
+        }
+    },
+
+    "link#coluna-2": {
+        "props": {
+          "href": "/",
+          "label": "Região Norte"
+        }
+    },
+
+    "react-flex-layout-col#regions-col-3": {
+        "title": "Coluna 3",
+        "children": ["link#coluna-3"],
+        "props": {
+            "blockClass": "regions-col",
+            "alignItems": "center"
+        }
+    },
+
+    "link#coluna-3": {
+        "props": {
+          "href": "/",
+          "label": "Região Sudeste"
+        }
+    },
+
+    "react-flex-layout-col#regions-col-4": {
+        "title": "Coluna 4",
+        "children": ["link#coluna-4"],
+        "props": {
+            "blockClass": "regions-col",
+            "alignItems": "center"
+        }
+    },
+    
+    "link#coluna-4": {
+        "props": {
+          "href": "/",
+          "label": "Região Centro Oeste"
+        }
+    },
+
+    "react-flex-layout-col#regions-col-5": {
+        "title": "Coluna 5",
+        "children": ["link#coluna-5"],
+        "props": {
+            "blockClass": "regions-col",
+            "alignItems": "center"
+        }
+    },
+    
+    "link#coluna-5": {
+        "props": {
+          "href": "/",
+          "label": "Ver Todas"
+        }
+    }
+
+}

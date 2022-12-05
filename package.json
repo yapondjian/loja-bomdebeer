@@ -1,0 +1,32 @@
+{
+  "name": "ed3digital",
+  "private": true,
+  "license": "ISC",
+  "scripts": {
+    "scss-linear": "node-sass ./styles/scss -o ./styles/css --source-map-root ./styles/scss/global",
+    "scss": "node-sass-chokidar ./react/ --output ./react/ -quiet --source-map-root ./global  --watch  --usePolling --polling-interval 500 | node-sass-chokidar ./styles/scss --output ./styles/css -quiet --source-map-root ./global  --watch  --usePolling --polling-interval 500"
+  },
+  "devDependencies": {
+    "typescript": "^3.8.3"
+  },
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "dependencies": {
+    "axios": "^0.27.2",
+    "node-sass": "^7.0.1",
+    "node-sass-chokidar": "^1.5.0",
+    "python": "^0.0.4",
+    "@vtex/intl-equalizer": "^2.4.2",
+    "@vtex/prettier-config": "^0.1.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "author": "",
+  "homepage": ""
+}

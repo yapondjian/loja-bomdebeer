@@ -1,0 +1,28 @@
+{
+    "store.custom#institucional-model-1": {
+        "path": "/institucional/model-1"
+    },
+
+    "store.custom#institucional-sobre": {
+        "path": "/institucional/sobre"
+    },
+
+    "store.custom#institucional-privacidade": {
+        "path": "/institucional/privacidade"
+    },
+    "store.custom#institucional-trocas-e-devolucoes": {
+        "path": "/institucional/trocas-e-devolucoes"
+    },
+    "store.custom#institucional-politica-de-privacidade": {
+        "path": "/institucional/politica-de-privacidade"
+    },
+    "store.custom#institucional-atendimento-e-faq": {
+        "path": "/institucional/atendimento-e-faq"
+    },
+    "store.custom#institucional-mapa-do-site": {
+        "path": "/institucional/mapa-do-site"
+    },
+    "store.custom#institucional-politica-de-entrega": {
+        "path": "/institucional/politica-de-entrega"
+    }
+}

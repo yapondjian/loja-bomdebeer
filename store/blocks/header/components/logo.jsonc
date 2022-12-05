@@ -1,0 +1,27 @@
+{
+    "react-flex-layout-col#logo": {
+        "title": "Logo",
+        "children": [
+            "logo#logo-black-bom-de-beer"
+        ],
+        "props": {
+          "blockClass": "logo",
+          "alignItems": "flex-start"
+        }
+    },
+
+    "logo#logo-black-bom-de-beer": {
+        "title": "Image",
+        "props": {
+          "url": "/arquivos/logo-black.png",
+          "height": 51,
+          "width": 120,
+          "mobileHeight": 23,
+          "mobileWidth": 55,
+          "blockClass": "logo",
+          "title": "Logo",
+          "showLabel": false,
+          "href": "/"
+        }
+    }
+}

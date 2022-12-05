@@ -1,0 +1,917 @@
+/* CONTAINER RESULT SEARCH */
+:global(.vtex-search-result-3-x-searchResultContainer){
+    padding: 0;
+}
+
+/* IMAGE BANNER */
+:global(.vtex-store-components-3-x-imageElement){
+    width: 100%;
+}
+
+:global(.search-title-container),
+:global(.vtex-flex-layout-0-x-flexRow--search-result-layout),
+:global(.search-descriptions){
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+/* BREADCRUMB */
+:global(.vtex-breadcrumb-1-x-container){
+    font-size: 11px;
+    font-weight: 400;
+    font-family: 'Lato';
+    text-transform: capitalize;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding-top: 20px;
+    padding-left: 10px;
+
+    @media screen and (min-width: 768px){
+        padding-top: 30px;
+    }
+
+    :global(.vtex-breadcrumb-1-x-homeLink){
+        padding: 0;
+
+        :global(.vtex-breadcrumb-1-x-homeIcon){
+            display: none;
+        }
+        &::after{
+            content: "Home";
+            display: inline;
+            color: #F1B51C;
+            font-weight: 700;
+        }
+    }
+
+    :global(.vtex-breadcrumb-1-x-caretIcon){
+        color: #F1B51C;
+    }
+}
+
+/* SEARCH TITLE & TOTAL PRODUCTS & ORDER-BY */
+:global(.search-title-wrapper){
+    width: 100%;
+    padding-left: 10px;
+
+    @media screen and (min-width: 768px){
+        flex-direction: row!important;
+    }
+        
+    /* SEARCH TITLE */
+    :global(.vtex-search-result-3-x-galleryTitle--layout){
+        font-family: 'Lato';
+        font-size: 18px;
+        color: #333333;
+        font-weight: 900;
+        text-transform: uppercase;
+        line-height: 30px;
+        margin-top: 0;
+    
+        @media screen and (min-width: 768px){
+            font-size: 24px;
+        }
+    }
+
+    /* TEXT TITLE */
+    :global(.vtex-rich-text-0-x-paragraph--text-title-search){
+        font-family: 'Lato';
+        font-size: 18px;
+        color: #333333;
+        font-weight: 900;
+        text-transform: uppercase;
+        line-height: 30px;
+        margin-top: 0;
+        margin-right: 8px;
+        margin-bottom: 0;
+    
+        @media screen and (min-width: 768px){
+            font-size: 24px;
+        }
+    }
+}  
+
+
+/* TOTAL PRODUCTS */
+:global(.vtex-search-result-3-x-totalProducts--layout){
+    padding: 0;
+    padding-left: 10px;
+    text-align: left;
+    font-size: 10px;
+    color: #686868!important;
+    border: none;
+    text-transform: lowercase;
+    font-family: 'Lato';
+
+    :global(.vtex-search-result-3-x-totalProductsMessage){
+        color: inherit;
+    }
+    @media screen and (min-width: 1026px){
+        font-size : 14px;
+        padding-right: 15px;
+    }
+}
+
+/* ORDER BY */
+:global(.vtex-search-result-3-x-orderByDropdown){
+    padding: 0;
+    :global(.vtex-search-result-3-x-orderByButton){
+        padding: 0;
+        margin: 0;
+        border: none;
+    
+        :global(.vtex-search-result-3-x-filterPopupTitle){
+            font-size: 14px;
+            color: #F1B51C;
+            font-weight: 800;
+            text-transform: capitalize;
+            font-family: 'Lato';
+    
+            :global(.vtex-search-result-3-x-orderByText){
+                color: #333333;
+                font-weight: 400;
+            }
+        }
+    }
+}
+
+
+/* PRODUCT */
+:global(.vtex-search-result-3-x-galleryItem){
+    :global(.vtex-product-summary-2-x-container) {
+        border-radius: 0;
+        margin: 0 auto;
+
+        @media screen and (min-width: 768px) {
+            height: 438px;
+        }
+    
+        @media only screen and (min-width: 1026px) {
+            border-radius: 0;
+            max-width: 221px !important;
+            transition: all .3s ease-in-out;
+            margin: 0 10px;
+        }
+        
+        
+    
+        &:hover {
+            :global(.vtex-product-quantity-1-x-summaryContainer) {
+                @media only screen and (min-width: 1026px) {
+                    opacity: 1;
+                    height: auto;
+                    transition: all .3s ease-in-out;
+                }
+            }
+    
+            :global(.product-summary-actions) {
+                :global(.vtex-button) {
+                    @media only screen and (min-width: 1026px) {
+                        opacity: 1;
+                        height: auto;
+                        transition: all .3s ease-in-out;
+                    }
+                }
+            }
+        }
+    }
+    /* Clear Link */
+    :global(.vtex-product-summary-2-x-clearLink) {
+        display: block;
+        position: relative;
+
+        &::after {
+            content: '';
+            display: block;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 80%;
+            background-color: #FFF;
+            border: 1px solid #F1F1F1;
+            box-sizing: border-box;
+            z-index: 0;
+            border-radius: 6px;
+            
+            @media only screen and (min-width: 768px) {
+                border-radius: 13px;
+            }
+        }
+    }
+
+    /* Element */
+    :global(.vtex-product-summary-2-x-element) {
+        position: relative;
+        padding: 0 8px 6px 8px;
+        z-index: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        
+        @media only screen and (min-width: 1026px) {
+            padding: 10px 14px 20px 14px;    
+            transition: all .3s ease-in-out;
+        }
+    }
+
+    /* Savings */
+    :global(.vtex-product-price-1-x-savings) {
+        position: absolute;
+        top: 0;
+        left: 0;
+        background: #BE0000;
+        border-radius: 2px;
+        z-index: 2;
+
+        @media only screen and (min-width: 1026px) {
+            border-radius: 3px;
+        }
+    }
+
+    :global(.vtex-product-price-1-x-savingsPercentage) {
+        font-family: 'Lato';
+        font-style: normal;
+        font-weight: 900;
+        font-size: 10px;
+        line-height: 7px;
+        display: flex;
+        align-items: center;
+        text-align: center;
+        text-transform: uppercase;
+        color: #FFFFFF;
+        padding: 6px 9px;
+
+        @media only screen and (min-width: 1026px) {
+            font-size: 13px;
+            line-height: 9px;
+        }
+    }
+
+    /* Stack Container */
+    :global(.vtex-stack-layout-0-x-stackContainer) {
+        @media only screen and (min-width: 1026px) {
+            z-index: 1;
+            margin-bottom: 5px;
+        }
+    }
+
+    /* Image */
+    :global(.vtex-product-summary-2-x-image) {
+        display: block;
+        max-height: 90px;
+
+        @media only screen and (min-width: 1026px) {
+            max-height: 221px;
+        }
+    }
+
+    /* Name Container */
+    :global(.vtex-product-summary-2-x-nameContainer) {
+        padding: 0;
+        //margin-bottom: auto;
+
+        @media only screen and (min-width: 1026px) {
+            margin-bottom: 7px;
+        }
+    }
+
+    :global(.vtex-product-summary-2-x-productBrand) {
+        font-family: 'Lato';
+        font-style: normal;
+        font-weight: 900;
+        font-size: 10px;
+        line-height: 15px;
+        text-align: center;
+        letter-spacing: 0.01em;
+        text-transform: uppercase;
+        color: #2A2A2A;
+
+        @media only screen and (min-width: 768px) {
+            font-size: 16px;
+            line-height: 22px;
+            text-align: center;
+            letter-spacing: 0.01em;
+            text-transform: uppercase;
+            color: #2A2A2A;
+        }
+    }
+
+    /* List Price */
+    :global(.vtex-product-price-1-x-listPrice) {
+
+        @media only screen and (min-width: 1026px) {
+            margin-bottom: 7px;
+        }
+    }
+    
+    :global(.vtex-product-price-1-x-listPriceValue) {
+        font-family: 'Lato';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        text-decoration: line-through;
+        color: #686868;
+
+        @media only screen and (min-width: 1026px) {
+            font-size: 12.1775px;
+            line-height: 17px;
+        }
+    }
+
+    /* Selling Price */
+    :global(.vtex-product-price-1-x-sellingPrice) {
+        margin-bottom: 5px;
+
+        @media only screen and (min-width: 1026px) {
+            margin-bottom: 20px;
+        }
+    }
+
+    :global(.vtex-product-price-1-x-sellingPriceValue) {
+        font-family: 'Lato';
+        font-style: normal;
+        font-weight: 900;
+        font-size: 14px;
+        line-height: 20px;
+        text-align: center;
+        color: #F08700;
+
+        @media only screen and (min-width: 1026px) {
+            font-size: 17px;
+            line-height: 17px;
+        }
+    }
+
+    /* Quantity */
+    :global(.vtex-product-quantity-1-x-summaryContainer) {
+        display: none;
+        @media only screen and (min-width: 768px) {
+            width: 100%;
+            margin-bottom: 7px;
+            display: block;
+        }
+
+        @media only screen and (min-width: 1026px) {
+            opacity: 0;
+            height: 0;
+            overflow: hidden;
+        }
+
+        :global(.vtex-product-quantity-1-x-quantitySelectorContainer) {
+            @media only screen and (min-width: 768px) {
+                margin-bottom: 0;
+            }
+        }
+
+        :global(.vtex-numeric-stepper-container) {
+            @media only screen and (min-width: 768px) {
+                width: 100%;
+                background: #FFFFFF;
+                border: 0.869818px solid #D5D7D8;
+                box-sizing: border-box;
+                border-radius: 8.69818px;
+                padding: 2px 0;
+            }
+        }
+    
+        :global(.vtex-numeric-stepper__input) {
+            @media only screen and (min-width: 768px) {
+                width: 60%;
+                border: 0;
+                padding: 0;
+                font-family: 'Lato';
+                font-style: normal;
+                font-weight: 700;
+                font-size: 14x;
+                line-height: 17px;
+                text-align: center;
+                color: #414042;
+                outline: 0;
+            }
+        }
+
+        :global(.vtex-numeric-stepper__plus-button-container) {
+            @media only screen and (min-width: 768px) {
+                width: 20%;
+                cursor: pointer;
+            }
+
+            :global(.vtex-numeric-stepper__plus-button) {
+                @media only screen and (min-width: 768px) {
+                    width: 100% !important;
+                    border: 0;
+                    background-color: #FFFFFF;
+                    border-radius: 8px;
+                }
+            }
+
+            :global(.vtex-numeric-stepper__plus-button__text) {
+                color: transparent;
+                position: relative;
+                font-size: 0;
+                width: 100%;
+                height: 100%;
+                display: block;
+
+                &::before {
+                    content: '';
+                    display: block;
+                    width: 3px;
+                    height: 11px;
+                    position: absolute;
+                    top: 0;
+                    bottom: 0;
+                    left: 0;
+                    right: 0;
+                    margin: auto;
+                    background-color: #65AA01;
+                }
+
+                &::after {
+                    content: '';
+                    display: block;
+                    width: 11px;
+                    height: 3px;
+                    position: absolute;
+                    top: 0;
+                    bottom: 0;
+                    left: 0;
+                    right: 0;
+                    margin: auto;
+                    background-color: #65AA01;
+                }
+            }
+        }
+
+        :global(.vtex-numeric-stepper__minus-button-container) {
+            @media only screen and (min-width: 768px) {
+                width: 20%;
+                cursor: pointer;
+            }
+
+            :global(.vtex-numeric-stepper__minus-button) {
+                @media only screen and (min-width: 768px) {
+                    width: 100% !important;
+                    border: 0;
+                    background-color: #FFFFFF;
+                    border-radius: 8px;
+                }
+            }
+
+            :global(.vtex-numeric-stepper__minus-button__text) {
+                color: transparent;
+                position: relative;
+                font-size: 0;
+                width: 100%;
+                height: 100%;
+                display: block;
+
+                &::after {
+                    content: '';
+                    display: block;
+                    width: 11px;
+                    height: 3px;
+                    position: absolute;
+                    top: 0;
+                    bottom: 0;
+                    left: 0;
+                    right: 0;
+                    margin: auto;
+                    background-color: #65AA01;
+                }
+            }
+        }
+    }
+
+    /* Add To Cart Button */
+    :global(.product-summary-actions) {
+        :global(.vtex-button) {
+            min-height: 21px;
+            border: 0;
+            border-radius: 8px;
+            font-family: 'Lato';
+            font-style: normal;
+            font-weight: 700;
+            font-size: 7px;
+            line-height: 8px;
+            color: #FFFFFF;
+            background: #65AA01;
+            
+            @media only screen and (min-width: 768px) {
+                font-size: 11px;
+                min-height: 40px;
+            }
+
+            @media only screen and (min-width: 1026px) {
+                opacity: 0;
+                height: 0;
+                overflow: hidden;
+                line-height: 13px;
+            }
+
+            &:global(.bg-disabled) {
+                background-color: unset;
+                font-weight: 400;
+                color: #686868;
+                font-size: 7px;
+                line-height: 8px;
+                margin-bottom: auto;
+
+                @media only screen and (min-width: 768px) {
+                    font-size: 12px;
+                    line-height: 17px;
+                    opacity: 1;
+                    height: auto;
+                    margin-bottom: unset;
+                }
+            }
+        }
+
+        :global(.vtex-button__label) {
+            @media only screen and (min-width: 1026px) {
+                padding: 5px 0 !important;
+            }
+        }
+    }
+}
+
+/* SEARCH DESCRIPTION */
+
+:global(.search-descriptions) {
+    padding: 30px 18px;
+    :global(.vtex-rich-text-0-x-container--search-descriptions-text){
+        max-width: 755px;
+    }
+    :global(.vtex-rich-text-0-x-wrapper--search-descriptions-text){
+        color: #686868;
+        font-family: 'Lato';
+        font-size: 14px;
+        margin-bottom: 30px;
+
+        :global(.vtex-rich-text-0-x-heading--search-descriptions-text){
+            font-weight: 900;
+            font-size: 18px;
+            color: #2A2A2A;
+            font-family: 'Lato';
+            margin-bottom: 30px;
+            margin-top: 0;
+        }
+    }
+
+    @media screen and (min-width: 768px) {
+        flex-direction: row!important;
+        justify-content: space-evenly;
+
+        :global(.vtex-store-components-3-x-imageElement){
+            max-width: 370px;
+        }
+    }
+}
+
+/* BOTAO MOSTRAR MAIS */
+:global(.vtex-search-result-3-x-buttonShowMore){
+    :global(.vtex-button){
+        margin-top: 34px;
+        background-color: transparent;
+        border-radius: 10px;
+        max-width: 292px;
+        width: 100%;
+        height: 45px;
+        border: 1px solid #B7B7B7;
+        font-family: 'Lato';
+        font-weight: 700;
+        font-size: 14px;
+        line-height: 17px;
+        text-align: center;
+        text-transform: uppercase;
+        color: #2A2A2A;
+        display: flex;
+        justify-content: center;
+
+        :global(.vtex-button__label){
+            display: none;
+        }
+        &::after{
+            display: block;
+            content: 'VER MAIS PRODUTOS';
+        }
+    }
+}
+
+
+/* BUSCA */
+:global(.vtex-flex-layout-0-x-flexRowContent--search-result-layout) {
+
+    /* FILTROS */
+    :global(.vtex-flex-layout-0-x-flexColChild--filterCol){
+        width: 254px;
+    
+        :global(.vtex-search-result-3-x-filtersWrapper) {
+            :global(.vtex-search-result-3-x-filter__container--title){
+                display: none;
+            }
+            :global(.vtex-search-result-3-x-filter__container--selectedFilters){
+                display: none;
+            }
+            :global(.vtex-search-result-3-x-filter__container){
+                :global(.vtex-search-result-3-x-filterTitle){
+                    font-family: 'Open Sans';
+                    font-weight: 900;
+                    font-size: 13px;
+                    color: #000;
+                }
+    
+                :global(.vtex-checkbox__line-container){
+                    margin-bottom: 15px;
+                    :global(.vtex-checkbox__container){
+                        :global(.vtex-checkbox__inner-container){
+                            border-radius: 5px;
+                            border: 1px solid #000000;
+                        }
+
+                        :global(.vtex-checkbox__inner-container.bg-action-primary) {
+                            background-color: #F1B51C;
+                        }
+                    }
+                    :global(.vtex-checkbox__label){
+                        font-family: 'Open Sans';
+                        font-size: 13px;
+                        line-height: 18px;
+                        color: #686868;
+                    }
+                }
+    
+                :global(.vtex-slider-container){
+                    :global(.bg-action-primary){
+                        background-color: #FDBC1E;
+                    }
+                }
+            }
+    
+        }
+        
+    }
+}
+
+:global(.vtex-search-result-3-x-searchResultContainer) {
+    :global(.filters) {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        z-index: 3;
+        background-color: #FFF;
+        border: 1px solid #F1F1F1;
+        box-shadow: 0px -6px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    :global(.filter) {
+        width: 50%;
+        border-right: .5px solid #F1F1F1;
+
+        :global(.vtex-search-result-3-x-filters--layout) {
+            width: 100%;
+        }
+
+        :global(.vtex-search-result-3-x-filterPopupTitle) {
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 700;
+            font-size: 12px;
+            line-height: 16px;
+            color: #333333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 0;
+
+            &::after {
+                content: '';
+                background-image: url("/arquivos/filter-icon-mobile.png");
+                background-position: center;
+                background-size: cover;
+                background-repeat: no-repeat;
+                width: 16.8px;
+                height: 13.8px;
+                display: block;
+                margin-left: 10px;
+            }
+        }
+
+        :global(.vtex-search-result-3-x-filterPopupArrowIcon) {
+            display: none;
+        }
+    }
+
+    :global(.order-by) {
+        width: 50%;
+        border-left: .5px solid #F1F1F1;
+        margin-top: auto;
+        margin-bottom: auto;
+        position: relative;
+
+        :global(.vtex-search-result-3-x-orderByDropdown) {
+            position: unset;
+        }
+
+        :global(.vtex-search-result-3-x-orderByButton) {
+            justify-content: center;
+        }
+
+        :global(.vtex-search-result-3-x-filterPopupTitle) {
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 700;
+            font-size: 12px;
+            line-height: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        :global(.vtex-search-result-3-x-orderByText) {
+            display: block;
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 700 !important;
+            font-size: 12px;
+            line-height: 16px;
+            color: #333333 !important;
+            text-transform: uppercase;
+
+            &::after {
+                content: ':';
+                margin-left: 2px;
+            }
+        }
+
+        :global(.vtex-search-result-3-x-filterPopupArrowIcon) {
+            display: none;
+        }
+
+        :global(.vtex-search-result-3-x-orderByOptionsContainer) {
+            bottom: 0;
+            top: unset;
+            left: 0;
+            right: unset;
+            border: 0;
+            min-width: unset
+        }
+
+        :global(.vtex-search-result-3-x-orderByOptionItem) {
+            min-width: unset;
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 700;
+            font-size: 12px;
+            line-height: 16px;
+
+            &--selected {
+                background-color: unset;
+                color: #F1B51C;
+            }
+        }
+    }
+}
+
+:global(.vtex-search-result-3-x-sidebar) {
+    :global(.vtex-search-result-3-x-filterAccordionBreadcrumbs) {
+        border: 0;
+        padding: 13px;
+    }
+
+    :global(.vtex-search-result-3-x-filterBreadcrumbsText),
+    :global(.vtex-search-result-3-x-filterBreadcrumbsItemName) {
+        font-family: 'Lato';
+        font-style: normal;
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 30px;
+        color: #333333;
+    }
+
+    :global(.vtex-search-result-3-x-filterBreadcrumbsItem) {
+        margin-left: 10px;
+    }
+
+    :global(.vtex-search-result-3-x-filterBreadcrumbsItemName) {
+        color: #F1B51C;
+    }
+
+    :global(.vtex-search-result-3-x-accordionFilterContainer) {
+        padding-left: 13px;
+        padding-right: 13px;
+
+        :global(.vtex-tag) {
+            background-color: #F1B51C;
+        }
+    }
+
+    :global(.vtex-search-result-3-x-filterAccordionItemBox) {
+        padding: 0;
+        border-bottom: 1px solid #E2E2E2;
+    }
+
+    :global(.vtex-search-result-3-x-accordionFilterContent) {
+        padding-top: 13px;
+        padding-bottom: 13px;
+    }
+
+    :global(.vtex-search-result-3-x-accordionFilterItemTitle) {
+        font-family: 'Open Sans';
+        font-style: normal;
+        font-weight: 800;
+        font-size: 13px;
+        line-height: 30px;
+        color: #000000;
+    }
+
+    :global(.vtex-search-result-3-x-filterAccordionItemBox) {
+        :global(.vtex-checkbox__container) {
+            width: 28px;
+            height: 20px;
+        }
+
+        :global(.vtex-checkbox__inner-container) {
+            width: 18px;
+            height: 18px;
+            border: 1px solid #000;
+            border-radius: 5px;
+            margin: 0;
+        }
+
+        :global(.vtex-checkbox__inner-container.bg-action-primary ) {
+            background-color: #F1B51C;
+        }
+
+        :global(.vtex-checkbox__box-wrapper) {
+            width: 18px;
+            height: 18px;
+        }
+
+        :global(.vtex-checkbox__box) {
+            width: 18px;
+            height: 18px;
+        }
+
+        :global(.vtex-checkbox__label) {
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 400;
+            font-size: 13px;
+            line-height: 18px;
+            color: #686868;
+            margin-left: 16px;
+        }
+    }
+
+    :global(.vtex-search-result-3-x-filterButtonsBox) {
+        :global(.vtex-button) {
+            border: 1px solid #FDBC1E;
+        }
+
+        :global(.vtex-button__label) {
+            color: #FDBC1E;
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 600;
+            font-size: 13px;
+            line-height: 18px;
+        }
+
+        :global(.vtex-search-result-3-x-filterApplyButtonWrapper) {
+            :global(.vtex-button) {
+                background-color: #FDBC1E;
+            }
+
+            :global(.vtex-button__label) {
+                color: #FFF;
+            }
+        }
+    }
+
+    :global(.vtex-search-result-3-x-accordionFilterItemOptions) {
+        :global(.vtex-slider__base-internal),
+        :global(.vtex-slider__selector) {
+            background-color: #FDBC1E;
+        }
+
+        :global(.vtex-slider__left-value),
+        :global(.vtex-slider__right-value) {
+            font-family: 'Open Sans';
+            font-style: normal;
+            font-weight: 400;
+            font-size: 12px;
+            line-height: 16px;
+            color: #333333;
+        }
+    }
+}

@@ -1,0 +1,412 @@
+/* Home Wrapper Mobile First */
+
+:global(.home-wrapper) {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    @media only screen and (min-width: 1026px) {
+        max-width: 100%;
+        margin-top: 16px;
+    }
+    /* Banner Hero */
+     :global(.banner-hero) {
+        margin-bottom: 16px;
+        width: 100%;
+        @media only screen and (min-width: 1026px) {
+            margin-bottom: 18px;
+            max-width: 1195px;
+            width: 90%;
+        }
+        /* Dots */
+         :global(.vtex-slider-layout-0-x-paginationDotsContainer--banner-hero) {
+            bottom: 20px;
+            left: 27px;
+            right: auto;
+            @media only screen and (min-width: 1026px) {
+                bottom: 16px;
+                left: auto;
+                right: 10px;
+            }
+        }
+         :global(.vtex-slider-layout-0-x-paginationDot--banner-hero) {
+            padding: 0;
+            margin-left: 5px;
+            margin-right: 5px;
+            width: 13px !important;
+            height: 2px !important;
+            border-radius: 0;
+            transform: none;
+            &:first-child {
+                border-radius: 10px 0px 0px 10px;
+            }
+            &:last-child {
+                border-radius: 0px 10px 10px 0px;
+            }
+            @media only screen and (min-width: 1026px) {
+                width: 27px !important;
+                height: 4px !important;
+            }
+        }
+    }
+    /* Regions Row */
+     :global(.regions-row) {
+        width: 95%;
+        margin: 0 auto;
+        margin-bottom: 44px;
+        @media only screen and (min-width: 1026px) {
+            justify-content: space-between;
+            margin-bottom: 60px;
+            max-width: 1195px;
+            width: 90%;
+        }
+        /* Regions Col */
+         :global(.regions-col) {
+            width: 17.5%;
+            border: 1px solid #B7B7B7;
+            border-radius: 6px;
+            justify-content: center;
+            align-items: center;
+            padding: 0 5px;
+            @media only screen and (min-width: 1026px) {
+                max-width: 225px;
+                padding: 0;
+                transition: background-color .3s linear, color .3s linear;
+                &:hover {
+                    background-color: #FDBC1E;
+                    box-shadow: 0px 15px 20px rgba(0, 0, 0, 0.07);
+                     :global(.vtex-store-link-0-x-link) {
+                        color: #FFFFFF;
+                    }
+                }
+            }
+            /* Link */
+             :global(.vtex-store-link-0-x-link) {
+                font-family: 'Lato';
+                font-style: normal;
+                font-weight: 700;
+                font-size: 10px;
+                line-height: 12px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                text-transform: uppercase;
+                color: #2A2A2A;
+                padding: 5px 0px 6px 0px;
+                text-decoration: none;
+
+                @media only screen and (min-width: 768px) {
+                    font-size: 14px;
+                    line-height: 17px;
+                }
+
+                @media only screen and (min-width: 1026px) {
+                    padding: 12.5px 0px 13.5px 0px;
+                }
+            }
+        }
+    }
+
+    /* Brands Row */
+    :global(.brands-row) {
+        flex-direction: column;
+        width: 90%;
+        margin-bottom: 48px;
+        @media only screen and (min-width: 1026px) {
+            position: relative;
+            margin-bottom: 99px;
+            max-width: 1195px;
+        }
+        /* Title */
+            :global(.vtex-rich-text-0-x-paragraph--banner-slider-brands) {
+            font-family: 'Lato';
+            font-style: normal;
+            font-weight: 900;
+            font-size: 14px;
+            line-height: 17px;
+            text-align: center;
+            text-transform: uppercase;
+            color: #2A2A2A;
+            margin: 0 0 19px 0;
+            max-width: 224px;
+
+            @media only screen and (min-width: 768px) {
+                font-size: 16px;
+                line-height: 19px;
+                max-width: unset;
+            }
+
+            @media only screen and (min-width: 1026px) {
+                font-size: 18px;
+                line-height: 22px;
+                color: #2A2A2A;
+                margin: 0 0 40px 0;
+                max-width: unset;
+            }
+        }
+        /* Banner Slider Brands */
+            :global(.banner-slider-brands) {
+            border: 0;
+            border-radius: 0;
+        }
+        /* Slider */
+            :global(.vtex-slider-layout-0-x-sliderLayoutContainer--banner-slider-brands) {
+            margin: 0 auto;
+            position: relative;
+            border: 1px solid #D3D3D3;
+            border-radius: 10px;
+            padding: 0 6px;
+            @media only screen and (min-width: 1026px) {
+                position: unset;
+                max-width: 1155px;
+                border: 2px solid #D3D3D3;
+            }
+        }
+        /* Track Container */
+            :global(.vtex-slider-layout-0-x-sliderTrackContainer--banner-slider-brands) {
+            position: relative;
+            &::after {
+                content: '';
+                display: block;
+                width: 2px;
+                height: 100%;
+                background-color: #FFFDFA;
+                position: absolute;
+                top: 0;
+                right: 0px;
+                z-index: 1;
+            }
+            @media only screen and (min-width: 1026px) {}
+        }
+        /* Slides */
+            :global(.vtex-slider-layout-0-x-slide--banner-slider-brands.vtex-slider-layout-0-x-slide--banner-slider-brands--visible) {
+            border-right: 1px solid #DCDCDC;
+        }
+        /* Left Arrow */
+            :global(.vtex-slider-layout-0-x-sliderLeftArrow) {
+            left: -10px;
+            @media only screen and (min-width: 1026px) {
+                left: 0px;
+            }
+        }
+        /* Right Arrow */
+            :global(.vtex-slider-layout-0-x-sliderRightArrow) {
+            right: -10px;
+            @media only screen and (min-width: 1026px) {
+                right: 0px;
+            }
+        }
+        /* Images */
+            :global(.vtex-store-components-3-x-imageElement--banner-slider-brands) {
+            max-width: 41px;
+            display: block;
+            padding: 16px 17px 9px;
+            @media only screen and (min-width: 1026px) {
+                max-width: 89px;
+                display: block;
+                padding: 16px 36px 9px 36px;
+            }
+        }
+    }
+
+    /* Promotion Cards Row */
+     :global(.promotion-card-slide) {
+        width: 95%;
+        margin-left: auto;
+        margin-bottom: 20px;
+        @media only screen and (min-width: 1026px) {
+            width: 90%;
+            margin-right: auto;
+            max-width: 1195px;
+            margin-bottom: 56px;
+            border: 0;
+        }
+         :global(.vtex-slider-layout-0-x-slide--promotion-card-slide) {
+            @media only screen and (min-width: 1026px) {
+                padding: 0 15px;
+            }
+        }
+    }
+    /* Shelf 1 Row */
+     :global(.shelf-home-1-row) {
+        flex-direction: column;
+        width: 95%;
+        margin: 0 auto 22px;
+        @media only screen and (min-width: 1026px) {
+            margin-bottom: 64px;
+            max-width: 1195px;
+            width: 90%;
+        }
+         :global(.shelf-slide-shelf-home-1) {
+            border: 0;
+            border-radius: 0;
+            @media only screen and (min-width: 1026px) {}
+        }
+        /* Title Container */
+         :global(.vtex-rich-text-0-x-container--banner-slider-shelf-home-1) {
+            margin-bottom: 11px;
+            @media only screen and (min-width: 1026px) {
+                margin-bottom: 32px;
+            }
+        }
+        /* Title */
+         :global(.vtex-rich-text-0-x-paragraph--banner-slider-shelf-home-1) {
+            font-family: 'Lato';
+            font-style: normal;
+            font-weight: 900;
+            font-size: 16px;
+            line-height: 19px;
+            text-align: center;
+            text-transform: uppercase;
+            color: #2A2A2A;
+            margin: 0;
+            @media only screen and (min-width: 1026px) {
+                font-size: 18px;
+                line-height: 22px;
+                text-align: center;
+                text-transform: uppercase;
+                color: #2A2A2A;
+                margin: 0;
+            }
+        }
+        /* Slider Container */
+         :global(.vtex-slider-layout-0-x-sliderLayoutContainer--shelf-home-1) {
+            flex-direction: column;
+        }
+        /* Slider Track Container */
+         :global(.vtex-slider-layout-0-x-sliderTrackContainer--shelf-home-1) {
+            margin-bottom: 14px;
+        }
+        /* Dots */
+         :global(.vtex-slider-layout-0-x-paginationDotsContainer--shelf-home-1) {
+            position: unset;
+        }
+    }
+    /* Banner List 1 */
+     :global(.banner-list) {
+        margin-bottom: 50px;
+        @media only screen and (min-width: 1026px) {
+            max-width: 1195px;
+            width: 90%;
+        }
+         :global(.vtex-slider-layout-0-x-sliderTrackContainer--banner-list) {
+            @media only screen and (min-width: 1026px) {
+                border-radius: 10px;
+            }
+        }
+        /* Arrow Left*/
+         :global(.vtex-slider-layout-0-x-sliderLeftArrow--banner-list) {
+            left: 14px;
+        }
+        /* Arrow Right*/
+         :global(.vtex-slider-layout-0-x-sliderRightArrow--banner-list) {
+            right: 14px;
+        }
+        /* Dots */
+         :global(.vtex-slider-layout-0-x-paginationDotsContainer--banner-list) {
+            bottom: -19px;
+            @media only screen and (min-width: 1026px) {
+                left: 0;
+                right: 0;
+            }
+        }
+         :global(.vtex-slider-layout-0-x-paginationDot--banner-list) {
+            width: 26px !important;
+            height: 4px !important;
+            padding: 0;
+            border-radius: 0;
+            transform: none;
+            margin-left: 5px;
+            margin-right: 5px;
+            &:first-child {
+                border-radius: 10px 0px 0px 10px;
+            }
+            &:last-child {
+                border-radius: 0px 10px 10px 0px;
+            }
+            @media only screen and (min-width: 1026px) {}
+        }
+    }
+    /* Shelf 2 Row */
+     :global(.shelf-home-2-row) {
+        flex-direction: column;
+        margin-bottom: 53px;
+        max-width: 100%;
+        padding: 25px 0 29px 0;
+        background-image: url("/arquivos/background-image-shelf-2.png?v=3");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        @media only screen and (min-width: 1026px) {
+            margin-bottom: 2px;
+            padding: 64px 0 100px 0;
+        }
+         :global(.shelf-slide-shelf-home-2) {
+            @media only screen and (min-width: 1026px) {
+                border: 0;
+                border-radius: 0;
+                max-width: 1195px;
+                margin: 0 auto;
+            }
+        }
+        /* Title Container */
+         :global(.vtex-rich-text-0-x-container--banner-slider-shelf-home-2) {
+            margin-bottom: 42px;
+            @media only screen and (min-width: 1026px) {
+                margin-bottom: 70px;
+            }
+        }
+        /* Title */
+         :global(.vtex-rich-text-0-x-paragraph--banner-slider-shelf-home-2) {
+            font-family: 'Lato';
+            font-style: normal;
+            font-weight: 900;
+            font-size: 16px;
+            line-height: 19px;
+            text-align: center;
+            text-transform: uppercase;
+            color: #2A2A2A;
+            margin: 0;
+            @media only screen and (min-width: 1026px) {
+                font-size: 18px;
+                line-height: 22px;
+                text-align: center;
+                text-transform: uppercase;
+                color: #2A2A2A;
+                margin: 0;
+            }
+            // font-family: 'Lato';
+            // font-style: normal;
+            // font-weight: 900;
+            // font-size: 14px;
+            // line-height: 17px;
+            // text-align: center;
+            // text-transform: uppercase;
+            // color: #FFFFFF;
+            // margin: 0;
+            // background-color: #FDBC1E;
+            // border-radius: 10px;
+            // padding: 8px 15px 9px;
+            // @media only screen and (min-width: 1026px) {
+            //     font-size: 18px;
+            //     line-height: 22px;
+            //     padding: 5px 35px 6px;
+            // }
+
+        }
+        /* Slider Container */
+         :global(.vtex-slider-layout-0-x-sliderLayoutContainer--shelf-home-2) {
+            flex-direction: column;
+        }
+        /* Slider Track Container */
+         :global(.vtex-slider-layout-0-x-sliderTrackContainer--shelf-home-2) {
+            margin-bottom: 14px;
+        }
+        /* Dots */
+         :global(.vtex-slider-layout-0-x-paginationDotsContainer--shelf-home-2) {
+            position: unset;
+        }
+    }
+}

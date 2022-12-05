@@ -1,0 +1,207 @@
+{
+    "store.custom#institucional-model-1":{
+        "children":[
+            "react-flex-layout-row#institucional-model-1"
+        ]
+    },
+
+    "react-flex-layout-row#institucional-model-1":{
+        "children":[
+            "react-flex-layout-col#institucional-menu",
+            "react-flex-layout-col#institucional-content"
+        ],
+        "props":{
+            "justifyContent": "space-between",
+            "blockClass": "institucional-main"
+        }
+        
+    },
+
+    "react-flex-layout-col#institucional-content":{
+        "children":[
+            "rich-text#institucional-1-title",
+            "rich-text#institucional-1-paragraph",
+            "rich-text#institucional-1-subtitle",
+            "rich-text#institucional-1-paragraph-2",
+            "react-dropdown-menu",
+            "rich-text#institucional-1-subtitle-2",
+            "rich-text#institucional-1-paragraph-3",
+            "rich-text#institucional-quote",
+            "rich-text#institucional-1-paragraph-4",
+            "react-flex-layout-row#institucional-list",
+            "rich-text#institucional-1-paragraph-5",
+            "react-flex-layout-row#institucional-ordered list",
+            "rich-text#institucional-1-subtitle-3",
+            "rich-text#institucional-1-paragraph-6"
+
+        ],
+        "props":{
+            "blockClass": "institucional-content"
+        }
+    },
+    
+    "rich-text#institucional-1-title":{
+        "title": "Title",
+        "props":{
+            "text": "# Sobre a Bom de Beer",
+            "blockClass": "institucional-title"
+        }
+    },
+
+    "rich-text#institucional-1-paragraph":{
+        "title": "Paragraph",
+        "props":{
+            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ac mollis massa. Praesent aliquet enim tellus, sed cursus nulla efficitur sed. Vestibulum pharetra sem et orci maximus, nec malesuada ligula semper. Fusce volutpat est sed eros accumsan tincidunt. Pellentesque tellus erat, mattis in urna non, lacinia pharetra sem. Vestibulum at enim porta, pretium dui id, molestie risus. Sed convallis vulputate lacus, vitae consequat leo lacinia et. Sed lectus velit, mollis eget bibendum at, pulvinar vehicula leo. Nam fringilla felis at nisi accumsan, a porta tellus pellentesque. Donec semper commodo justo a sagittis. Curabitur ornare, augue sit amet dictum hendrerit, enim turpis bibendum tortor, eget rutrum quam ex sed urna. Pellentesque sem enim, tempor at efficitur pellentesque, vehicula eget ante. \n \n Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ac mollis massa. Praesent aliquet enim tellus, sed cursus nulla efficitur sed. Vestibulum pharetra sem et orci maximus, nec malesuada ligula semper. Fusce volutpat est sed eros accumsan tincidunt. Pellentesque tellus erat, mattis in urna non, lacinia pharetra sem. Vestibulum at enim porta, pretium dui id, molestie risus. Sed convallis vulputate lacus, vitae consequat leo lacinia et. Sed lectus velit, mollis eget bibendum at, pulvinar vehicula leo. Nam fringilla felis at nisi accumsan, a porta tellus pellentesque. Donec semper commodo justo a sagittis. Curabitur ornare, augue sit amet dictum hendrerit, enim turpis bibendum tortor, eget rutrum quam ex sed urna. Pellentesque sem enim, tempor at efficitur pellentesque, vehicula eget ante.",
+            "blockClass": "institucional-paragraph"
+        }    
+    },
+
+    "rich-text#institucional-1-subtitle":{
+        "title": "Subtitle",
+        "props":{
+            "text": "## Sobre a Bom de Beer",
+            "blockClass": "institucional-subtitle"
+        }
+    },
+
+    "rich-text#institucional-1-paragraph-2":{
+        "title": "Paragraph",
+        "props":{
+            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ac mollis massa. Praesent aliquet enim tellus, sed cursus nulla efficitur sed. Vestibulum pharetra sem et orci maximus, nec malesuada ligula semper. Fusce volutpat est sed eros accumsan tincidunt. Pellentesque tellus erat, mattis in urna non, lacinia pharetra sem. Vestibulum at enim porta, pretium dui id, molestie risus. Sed convallis vulputate lacus, vitae consequat leo lacinia et. Sed lectus velit, mollis eget bibendum at, pulvinar vehicula leo. Nam fringilla felis at nisi accumsan, a porta tellus pellentesque. Donec semper commodo justo a sagittis. Curabitur ornare, augue sit amet dictum hendrerit, enim turpis bibendum tortor, eget rutrum quam ex sed urna. Pellentesque sem enim, tempor at efficitur pellentesque, vehicula eget ante. \n \n Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ac mollis massa. Praesent aliquet enim tellus, sed cursus nulla efficitur sed. Vestibulum pharetra sem et orci maximus, nec malesuada ligula semper. Fusce volutpat est sed eros accumsan tincidunt. Pellentesque tellus erat, mattis in urna non, lacinia pharetra sem. Vestibulum at enim porta, pretium dui id, molestie risus. Sed convallis vulputate lacus, vitae consequat leo lacinia et. Sed lectus velit, mollis eget bibendum at, pulvinar vehicula leo. Nam fringilla felis at nisi accumsan, a porta tellus pellentesque. Donec semper commodo justo a sagittis. Curabitur ornare, augue sit amet dictum hendrerit, enim turpis bibendum tortor, eget rutrum quam ex sed urna. Pellentesque sem enim, tempor at efficitur pellentesque, vehicula eget ante.",
+            "blockClass": "institucional-paragraph"
+        }    
+    },
+
+    
+    "rich-text#institucional-1-subtitle-2":{
+        "title": "Subtitle",
+        "props":{
+            "text": "## Sobre a Bom de Beer",
+            "blockClass": "institucional-subtitle"
+        }
+    },
+
+    "rich-text#institucional-1-paragraph-3":{
+        "title": "Paragraph",
+        "props":{
+            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ac mollis massa. Praesent aliquet enim tellus, sed cursus nulla efficitur sed. Vestibulum pharetra sem et orci maximus, nec malesuada ligula semper. Fusce volutpat est sed eros accumsan tincidunt. Pellentesque tellus erat, mattis in urna non, lacinia pharetra sem. Vestibulum at enim porta, pretium dui id, molestie risus. Sed convallis vulputate lacus, vitae consequat leo lacinia et. Sed lectus velit, mollis eget bibendum at, pulvinar vehicula leo. Nam fringilla felis at nisi accumsan, a porta tellus pellentesque. Donec semper commodo justo a sagittis. Curabitur ornare, augue sit amet dictum hendrerit, enim turpis bibendum tortor, eget rutrum quam ex sed urna. Pellentesque sem enim, tempor at efficitur pellentesque, vehicula eget ante. \n \n Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ac mollis massa. Praesent aliquet enim tellus, sed cursus nulla efficitur sed. Vestibulum pharetra sem et orci maximus, nec malesuada ligula semper. Fusce volutpat est sed eros accumsan tincidunt. Pellentesque tellus erat, mattis in urna non, lacinia pharetra sem. Vestibulum at enim porta, pretium dui id, molestie risus. Sed convallis vulputate lacus, vitae consequat leo lacinia et. Sed lectus velit, mollis eget bibendum at, pulvinar vehicula leo. Nam fringilla felis at nisi accumsan, a porta tellus pellentesque. Donec semper commodo justo a sagittis. Curabitur ornare, augue sit amet dictum hendrerit, enim turpis bibendum tortor, eget rutrum quam ex sed urna. Pellentesque sem enim, tempor at efficitur pellentesque, vehicula eget ante.",
+            "blockClass": "institucional-paragraph"
+        }    
+    },
+
+
+    
+    "rich-text#institucional-quote":{
+        "title": "Quote",
+        "props":{
+            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ac mollis massa. Praesent aliquet enim tellus, sed cursus nulla efficitur sed. Vestibulum pharetra sem et orci maximus, nec malesuada ligula semper. Fusce volutpat est sed eros accumsan tincidunt. Pellentesque tellus erat, mattis in urna non, lacinia pharetra sem. Vestibulum at enim porta, pretium dui id, molestie risus. Sed convallis vulputate lacus, vitae consequat leo lacinia et. Sed lectus velit, mollis eget bibendum at, pulvinar vehicula leo. Nam fringilla felis at nisi accumsan, a porta tellus pellentesque. Donec semper commodo justo a sagittis. ",
+            "blockClass": "institucional-quote"
+        }  
+    },
+    "rich-text#institucional-1-paragraph-4":{
+        "title": "Paragraph",
+        "props":{
+            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ac mollis massa. Praesent aliquet enim tellus, sed cursus nulla efficitur sed. Vestibulum pharetra sem et orci maximus, nec malesuada ligula semper. Fusce volutpat est sed eros accumsan tincidunt.",
+            "blockClass": "institucional-paragraph"
+        }    
+    },
+
+
+    "react-flex-layout-row#institucional-list":{
+        "title": "list",
+        "children":[
+            "rich-text#institucional-list-items-1",
+            "rich-text#institucional-list-items-2",
+            "rich-text#institucional-list-items-3"
+        ],
+        "props":{
+            "blockClass":"institucional-list"
+        }
+    },
+
+    //list
+    "rich-text#institucional-list-items-1":{
+        "title": "List",
+        "props":{
+            "text": "* Item de lista 1 \n* Item de lista 2 \n* Item de lista 3 \n* Item de lista 4 \n* Item de lista 5 \n* Item de lista 6 \n* Item de lista 7",
+            "blockClass": "institucional-list"
+        }    
+    },
+    "rich-text#institucional-list-items-2":{
+        "title": "List",
+        "props":{
+            "text": "* Item de lista 1 \n* Item de lista 2 \n* Item de lista 3 \n* Item de lista 4 \n* Item de lista 5 \n* Item de lista 6 \n* Item de lista 7",
+            "blockClass": "institucional-list"
+        }  
+    },
+    "rich-text#institucional-list-items-3":{
+        "title": "List",
+        "props":{
+            "text": "* Item de lista 1 \n* Item de lista 2 \n* Item de lista 3 \n* Item de lista 4 \n* Item de lista 5 \n* Item de lista 6 \n* Item de lista 7",
+            "blockClass": "institucional-list"
+        }    
+    },
+    
+    "rich-text#institucional-1-paragraph-5":{
+        "title": "Paragraph",
+        "props":{
+            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ac mollis massa. Praesent aliquet enim tellus, sed cursus nulla efficitur sed. Vestibulum pharetra sem et orci maximus, nec malesuada ligula semper. Fusce volutpat est sed eros accumsan tincidunt.",
+            "blockClass": "institucional-paragraph"
+        }    
+    },
+    
+    // ordered list
+    "react-flex-layout-row#institucional-ordered list":{
+    "children":[
+            "rich-text#institucional-ordered list-1",
+            "rich-text#institucional-ordered list-2",
+            "rich-text#institucional-ordered list-3"
+        ],
+        "props":{
+            "blockClass":"institucional-list"
+        }
+    },
+
+    
+    "rich-text#institucional-ordered list-1":{
+        "title": "List",
+        "props":{
+            "text": "1. Item de lista 1 \n2. Item de lista 2 \n3. Item de lista 3 \n4. Item de lista 4 \n5. Item de lista 5 \n6. Item de lista 6 \n7. Item de lista 7",
+            "blockClass": "institucional-list"
+        }    
+    },
+
+    "rich-text#institucional-ordered list-2":{
+        "title": "List",
+        "props":{
+            "text": "1. Item de lista 1 \n2. Item de lista 2 \n3. Item de lista 3 \n4. Item de lista 4 \n5. Item de lista 5 \n6. Item de lista 6 \n7. Item de lista 7",
+            "blockClass": "institucional-list"
+        }    
+    },
+
+    "rich-text#institucional-ordered list-3":{
+        "title": "List",
+        "props":{
+            "text": "1. Item de lista 1 \n2. Item de lista 2 \n3. Item de lista 3 \n4. Item de lista 4 \n5. Item de lista 5 \n6. Item de lista 6 \n7. Item de lista 7",
+            "blockClass": "institucional-list"
+        }    
+    },
+    
+    
+    "rich-text#institucional-1-subtitle-3":{
+        "title": "Subtitle",
+        "props":{
+            "text": "## Sobre a Bom de Beer",
+            "blockClass": "institucional-subtitle"
+        }
+    },
+
+    "rich-text#institucional-1-paragraph-6":{
+        "title": "Paragraph",
+        "props":{
+            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ac mollis massa. Praesent aliquet enim tellus, sed cursus nulla efficitur sed. Vestibulum pharetra sem et orci maximus, nec malesuada ligula semper. Fusce volutpat est sed eros accumsan tincidunt. Pellentesque tellus erat, mattis in urna non, lacinia pharetra sem. Vestibulum at enim porta, pretium dui id, molestie risus. Sed convallis vulputate lacus, vitae consequat leo lacinia et. Sed lectus velit, mollis eget bibendum at, pulvinar vehicula leo. Nam fringilla felis at nisi accumsan, a porta tellus pellentesque. Donec semper commodo justo a sagittis. Curabitur ornare, augue sit amet dictum hendrerit, enim turpis bibendum tortor, eget rutrum quam ex sed urna. Pellentesque sem enim, tempor at efficitur pellentesque, vehicula eget ante. \n \n Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ac mollis massa. Praesent aliquet enim tellus, sed cursus nulla efficitur sed. Vestibulum pharetra sem et orci maximus, nec malesuada ligula semper. Fusce volutpat est sed eros accumsan tincidunt. Pellentesque tellus erat, mattis in urna non, lacinia pharetra sem. Vestibulum at enim porta, pretium dui id, molestie risus. Sed convallis vulputate lacus, vitae consequat leo lacinia et. Sed lectus velit, mollis eget bibendum at, pulvinar vehicula leo. Nam fringilla felis at nisi accumsan, a porta tellus pellentesque. Donec semper commodo justo a sagittis. Curabitur ornare, augue sit amet dictum hendrerit, enim turpis bibendum tortor, eget rutrum quam ex sed urna. Pellentesque sem enim, tempor at efficitur pellentesque, vehicula eget ante.",
+            "blockClass": "institucional-paragraph"
+        }    
+    }
+    
+}

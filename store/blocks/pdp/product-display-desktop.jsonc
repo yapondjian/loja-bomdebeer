@@ -1,0 +1,72 @@
+{
+    "flex-layout.row#product-display-desktop":{
+        "children":[
+          "flex-layout.row#product-main"
+        ],
+        "props":{
+          "blockClass":"product-display-desktop"
+        }
+      },
+
+    "flex-layout.row#product-main": {
+        "props": {
+            "colGap": 7,
+            "rowGap": 7,
+            "marginTop": 4,
+            "marginBottom": 7,
+            "paddingTop": 7,
+            "paddingBottom": 7
+        },
+        "children": ["flex-layout.col#stack", "flex-layout.col#right-col"]
+    },
+
+    "flex-layout.col#stack": {
+        "children": ["stack-layout"],
+        "props": {
+            "width": "60%",
+            "rowGap": 0
+        }
+    },
+
+    "stack-layout": {
+        "props": {
+            "blockClass": "product"
+        },
+        "children": [
+            "add-to-list-btn",
+            "flex-layout.row#product-image",
+            "product-bookmark",
+            "product-specification-badges"
+        ]
+    },
+
+    "flex-layout.col#right-col": {
+        "props": {
+            "preventVerticalStretch": true,
+            "rowGap": 0
+        },
+        "children": [
+            "flex-layout.row#product-name",
+            "flex-layout.row#list-price-savings",
+            "react-flex-layout-row#selling-price-pdp",
+            "product-installments#pdp",
+            "product-separator",
+            "react-product-specifications",
+            "flex-layout.row#sku-selector",
+            "condition-layout.product#availability"
+        ]
+    },
+
+    "react-flex-layout-row#selling-price-pdp":{
+        "children": ["flex-layout.row#selling-price-pdp"],
+        "props":{
+            "blockClass":"selling-price-pdp"
+        }
+    },
+    "product-installments#pdp": {
+        "props": {
+            "blockClass": "installments-container",
+            "message": "ou {installmentsNumber}x de R$ {installmentValue} sem juros"
+        }
+    }
+}

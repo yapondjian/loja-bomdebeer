@@ -1,0 +1,87 @@
+{
+    "react-flex-layout-col#disclosure-footer-second": {
+        "title": "Disclosure 2",
+        "children": [
+            "disclosure-layout#disclosure-footer-second"
+        ],
+        "props": {
+            "blockClass": "disclosure-footer-area"
+        }
+    },
+
+    "disclosure-layout#disclosure-footer-second": {
+        "children": ["disclosure-trigger#disclosure-footer-second", "disclosure-content#disclosure-footer-second"]
+    },
+
+    "disclosure-trigger#disclosure-footer-second": {
+        "children": ["rich-text#disclosure-footer-second-title"]
+    },
+
+    "rich-text#disclosure-footer-second-title": {
+        "title": "Trigger Text",
+        "props": {
+            "text": "Informações úteis"
+        }
+    },
+
+    "disclosure-content#disclosure-footer-second": {
+        "title": "Links",
+        "children": [
+            "link#content-second-link-1",
+            "link#content-second-link-2",
+            "link#content-second-link-3",
+            "link#content-second-link-4",
+            "link#content-second-link-5",
+            "link#content-second-link-6"
+        ]
+    },
+
+
+    "link#content-second-link-1": {
+        "title": "Link 1",
+        "props": {
+          "href": "/",
+          "label": "Atendimento e FAQ"
+        }
+    },
+
+    "link#content-second-link-2": {
+        "title": "Link 2",
+        "props": {
+          "href": "/",
+          "label": "Trocas e Devoluções"
+        }
+    },
+
+    "link#content-second-link-3": {
+        "title": "Link 3",
+        "props": {
+          "href": "/",
+          "label": "Política de Entrega"
+        }
+    },
+
+    "link#content-second-link-4": {
+        "title": "Link 4",
+        "props": {
+          "href": "/",
+          "label": "Política de Privacidade"
+        }
+    },
+
+    "link#content-second-link-5": {
+        "title": "Link 5",
+        "props": {
+          "href": "/",
+          "label": "Receba em Até 24 horas"
+        }
+    },
+
+    "link#content-second-link-6": {
+        "title": "Link 6",
+        "props": {
+          "href": "/",
+          "label": "Privacidade"
+        }
+    }
+}

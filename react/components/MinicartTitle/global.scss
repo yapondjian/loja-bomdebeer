@@ -1,0 +1,13 @@
+:global(.minicart-title__container){
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #333333;
+    color: #fff;
+    font-size: 14px;
+    margin-bottom: 20px;
+
+    :global(.minicart-title__title){
+        font-weight: 400;;
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "react-flex-layout-row#shelf-specifications-tags": {
+        "title": "Product Specifications",
+        "children": [
+            "shelf-product-specification"
+        ],
+        "props": {
+            "blockClass": "shelf-product-specificatons",
+            "justifyContent": "center"
+        }
+    }
+}

@@ -1,0 +1,147 @@
+{   
+  "modal-trigger#modal-newsletter": {
+    "title": "Modal Newsletter",
+    "children": [
+      "modal-layout#modal-newsletter"
+    ],
+    "props":{
+      "trigger": "load-session"
+    }
+  },
+
+  "modal-layout#modal-newsletter": {
+    "title": "Container",
+    "children": [
+      "react-flex-layout-row#modal-newsletter"
+    ],
+    "props":{
+      "blockClass":"newsletter"
+    }
+  },
+
+  "react-flex-layout-row#modal-newsletter":{
+    "title": "Modal Container",
+    "children":[
+      "react-flex-layout-row#newsletter-row-close",
+      "list-context.image-list##modal-newsletter",
+      "react-flex-layout-col#modal-newsletter-col-right"
+    ],
+    "props":{
+      "blockClass": "newsletter"
+    }
+  },
+
+  "react-flex-layout-row#newsletter-row-close":{
+    "children":[
+      "modal-actions.close#modal-newsletter"
+    ],
+    "props":{
+      "blockClass":["newsletter-close newsletter-mob"],
+      "justifyContent":"flex-end"
+    }
+  },
+
+  "list-context.image-list##modal-newsletter": {
+    "title": "Slider Images List",
+    "children": [
+      "slider-layout#modal-newsletter"
+    ],	
+    "props": {
+      "images": [
+        {
+          "image": "/arquivos/banner__newsletter_bdb.png",
+          "mobileImage": "/arquivos/banner__newsletter_bdb-mob.png",
+          "description": "something something"
+        }
+      ],
+      "blockClass":"newsletter"
+    }
+  },
+
+  "slider-layout#modal-newsletter": {
+    "title": "Slider Layout Configs",
+    "props": {
+      "itemsPerPage": {
+        "desktop": 1,
+        "tablet": 1,
+        "phone": 1
+      },
+      "infinite": true,
+      "showNavigationArrows": "always",
+      "blockClass": "banner-list",
+      "arrowSize": {
+        "desktop": 15,
+        "mobile": 15
+      }
+    }
+  },
+
+  "react-flex-layout-col#modal-newsletter-col-right":{
+    "props":{
+      "blockClass":"newsletter-col-right"
+    },
+    "children":[
+      "react-flex-layout-row#newsletter-row-1",
+      "react-flex-layout-row#newsletter-row-2"
+    ]
+  },
+  
+  "react-flex-layout-row#newsletter-row-1":{
+    "children":[
+      "modal-actions.close#modal-newsletter"
+    ],
+    "props":{
+      "blockClass":["newsletter-close newsletter-close-desk"],
+      "justifyContent":"flex-end"
+    }
+  },
+
+
+  "react-flex-layout-row#newsletter-row-2":{
+    "children":[
+      "rich-text#modal-registration",
+      "newsletter-form#modal"
+    ],
+    "props":{
+      "blockClass": "newsletter-row-2"
+    }
+
+  },
+
+  "modal-actions.close#modal-newsletter":{
+    "props":{
+      "label":"X",
+      "blockClass":"newsletter"
+    }
+  },
+
+  "rich-text#modal-registration":{
+    "title": "Text",
+    "props":{
+      "blockClass":"newsletter",
+      "text":"## Você ganhou 20% de desconto \n \n Preencha o formulário lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras semper cursus tempus. Ut quis leo nec neque hendrerit pharetra. Fusce rhoncus felis ornare, varius nibh eget, imperdiet ipsum."
+    }
+  },
+
+  "newsletter-form#modal": {
+    "props":{
+      "blockClass":"modal"
+    },
+    "children": [
+      "newsletter-input-email#modal",
+      "newsletter-submit#modal"
+    ]
+  },
+  
+  "newsletter-input-email#modal":{
+    "props":{
+      "placeholderText": "Digite seu e-mail"
+    }
+  },
+  "newsletter-submit#modal":{
+    "props":{
+      "submitButtonLabel":"Cadastrar e-mail"
+    }
+  }
+}
+  

@@ -1,0 +1,52 @@
+{
+    "react-flex-layout-row#page-404": {
+        "children": ["react-flex-layout-col#page-404", "react-flex-layout-row#shelf-default"],
+        "props":{
+            "blockClass": "page-404"
+        }
+    },
+    
+    "react-flex-layout-col#page-404": {
+        "children": [
+            "rich-text#page-404",
+            "rich-text#page-404-title",
+            "link.product#page-404-button"
+        ],
+        "props": {
+            "alignItems": "center",
+            "blockClass": "page-404-content",
+            "fullWidth": true
+        }
+    },
+
+    "rich-text#page-404":{
+        "props": {
+            "text": "404", 
+            "blockClass": "page-404-number"
+        }
+    },
+
+    "rich-text#page-404-title":{
+        "props": {
+        "text": "Desculpe! A página que você lorem ipsum dolor sit amet, consectetur adipiscing elit. \n \n Suspendisse ac mollis massa. Praesent aliquet enim tellus.",
+        "blockClass": "page-404",
+        "textAlignment": "CENTER",
+        "textPosition": "CENTER"
+        }
+    },
+
+    "link.product#page-404-button": {
+        "props": {
+          "href": "/",
+          "label": "Voltar para home",
+          "blockClass": "page-404"
+        }
+    },
+
+    "search-bar#search-page-404":{
+        "props": {
+        "blockClass": "page-404",
+        "displayMode": "search-and-clear-buttons"
+        }
+    }
+}
