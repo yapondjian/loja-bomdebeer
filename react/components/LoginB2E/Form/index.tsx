@@ -34,7 +34,7 @@ const CollaboratorForm: StorefrontFunctionComponent<CollaboratorFormProps> = ({t
         .then((response) => {
           if (response?.data) {
             sessionStorage.setItem("colaborador", "true")
-            setTimeout(() => window.location.href = "/login", 2000)
+            setTimeout(() => window.location.href = "/login", 100)
           } else {
             console.log("Domínio inexistente!");
             setLoading(false)
@@ -49,7 +49,7 @@ const CollaboratorForm: StorefrontFunctionComponent<CollaboratorFormProps> = ({t
         .then((response) => {
           if (response?.data) {
             sessionStorage.setItem("colaborador", "true")
-            setTimeout(() => window.location.href = "/login", 2000)
+            setTimeout(() => window.location.href = "/login", 100)
           } else {
             console.log("Matrícula inexistente!");
             setLoading(false)
