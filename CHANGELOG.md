@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+## [0.0.28] - 2022-12-13
+- Reduz tempo de redirecionamento para login de colaborador **DLIFC-6528**
+
 ## [0.0.27] - 2022-12-05
 ## Changed
 
