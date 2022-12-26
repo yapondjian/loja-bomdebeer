@@ -1,0 +1,79 @@
+{
+  "rich-text#beneficios": {
+    "props": {
+      "blockClass": [
+        "assinatura-title",
+        "assinatura-title--beneficios"
+      ],
+      "text": "# benefícios",
+      "textPosition": "CENTER"
+    }
+  },
+  "flex-layout.row#beneficios-lista": {
+    "props": {
+      "blockClass": "beneficios-lista"
+    },
+    "children": [
+      "flex-layout.col#beneficios-lista-item-1",
+      "flex-layout.col#beneficios-lista-item-2",
+      "flex-layout.col#beneficios-lista-item-3",
+      "flex-layout.col#beneficios-lista-item-4"
+    ]
+  },
+  "flex-layout.col#beneficios-lista-item-1": {
+    "props": {
+      "blockClass": "beneficios-item"
+    },
+    "children": [
+      "rich-text#beneficio-item-1"
+    ]
+  },
+  "flex-layout.col#beneficios-lista-item-2": {
+    "props": {
+      "blockClass": "beneficios-item"
+    },
+    "children": [
+      "rich-text#beneficio-item-2"
+    ]
+  },
+  "flex-layout.col#beneficios-lista-item-3": {
+    "props": {
+      "blockClass": "beneficios-item"
+    },
+    "children": [
+      "rich-text#beneficio-item-3"
+    ]
+  },
+  "flex-layout.col#beneficios-lista-item-4": {
+    "props": {
+      "blockClass": "beneficios-item"
+    },
+    "children": [
+      "rich-text#beneficio-item-4"
+    ]
+  },
+  "rich-text#beneficio-item-1": {
+    "props": {
+      "text": "**Lorem Ipsum is simply dummy text**",
+      "textPosition": "CENTER"
+    }
+  },
+  "rich-text#beneficio-item-2": {
+    "props": {
+      "text": "**Lorem Ipsum is simply dummy text**",
+      "textPosition": "CENTER"
+    }
+  },
+  "rich-text#beneficio-item-3": {
+    "props": {
+      "text": "**Lorem Ipsum is simply dummy text**",
+      "textPosition": "CENTER"
+    }
+  },
+  "rich-text#beneficio-item-4": {
+    "props": {
+      "text": "**Lorem Ipsum is simply dummy text**",
+      "textPosition": "CENTER"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "flex-layout.row#assine-agora": {
+    "props": {
+      "blockClass": "assine-agora"
+    },
+    "children": [
+      "flex-layout.col#assine-agora-info",
+      "flex-layout.col#assine-agora-produtos"
+    ]
+  },
+  "flex-layout.col#assine-agora-info": {
+    "props": {
+      "blockClass": "assine-agora-content"
+    },
+    "children": [
+      "rich-text#assine-agora-titulo",
+      "image#assineagora"
+    ]
+  },
+  "rich-text#assine-agora-titulo": {
+    "props": {
+      "text": "**assine agora** \n Agora o clube \n de cervejas",
+      "textPosition": "CENTER"
+    }
+  },
+  "image#assineagora": {
+    "props": {
+      "src": "/arquivos/assine-agora.png?v=4875493",
+      "maxWidth": "612px",
+      "maxHeight": "505px"
+    }
+  },
+
+  "flex-layout.col#assine-agora-produtos": {
+    "props": {
+      "blockClass": "assine-agora-produtos"
+    },
+    "children": [
+      "list-context.product-list#shelf-assinatura-1"
+    ]
+  },
+
+  "list-context.product-list#shelf-assinatura-1": {
+    "title": "Product List Configs",
+    "blocks": ["product-summary.shelf"],
+    "children": ["slider-layout#shelf-assinatura-1"]
+  },
+
+  "slider-layout#shelf-assinatura-1": {
+    "title": "Slider Layout Configs",
+    "props": {
+      "itemsPerPage": {
+        "desktop": 3,
+        "tablet": 3,
+        "phone": 2
+      },
+      "infinite": true,
+      "showNavigationArrows": "never",
+      "showPaginationDots": "always",
+      "blockClass": [
+        "shelf-home-1",
+        "shelf-assinatura"
+      ]
+    }
+  }
+}
