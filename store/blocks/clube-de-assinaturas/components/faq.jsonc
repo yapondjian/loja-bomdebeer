@@ -1,0 +1,152 @@
+{
+  "rich-text#faq": {
+    "props": {
+      "blockClass": "faq--assinatura-title",
+      "text": "# ficou alguma dúvida? \n Veja aqui as perguntas mais frequentes!",
+      "textPosition": "CENTER"
+    }
+  },
+  "flex-layout.row#faq-lista": {
+    "props": {
+      "blockClass": "faq-lista--row"
+    },
+    "children": [
+      "flex-layout.col#faq-lista"
+    ]
+  },
+  "flex-layout.col#faq-lista": {
+    "props": {
+      "blockClass": "faq-lista--col"
+    },
+    "children": [
+      "disclosure-layout#faq-1",
+      "disclosure-layout#faq-2",
+      "disclosure-layout#faq-3",
+      "disclosure-layout#faq-4",
+      "disclosure-layout#faq-5",
+      "disclosure-layout#faq-6"
+    ]
+  },
+
+  "disclosure-layout#faq-1": {
+    "children": ["disclosure-trigger#faq-1", "disclosure-content#faq-1"]
+  },
+  "disclosure-trigger#faq-1": {
+    "children": ["rich-text#question-1"]
+  },
+  "disclosure-content#faq-1": {
+    "children": ["rich-text#answer-1"]
+  },
+  "rich-text#question-1": {
+    "props": {
+      "text": "como funciona o clube de assinatura"
+    }
+  },
+  "rich-text#answer-1": {
+    "props": {
+      "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+    }
+  },
+
+  "disclosure-layout#faq-2": {
+    "children": ["disclosure-trigger#faq-2", "disclosure-content#faq-2"]
+  },
+  "disclosure-trigger#faq-2": {
+    "children": ["rich-text#question-2"]
+  },
+  "disclosure-content#faq-2": {
+    "children": ["rich-text#answer-2"]
+  },
+  "rich-text#question-2": {
+    "props": {
+      "text": "como funciona o clube de assinatura"
+    }
+  },
+  "rich-text#answer-2": {
+    "props": {
+      "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+    }
+  },
+
+  "disclosure-layout#faq-3": {
+    "children": ["disclosure-trigger#faq-3", "disclosure-content#faq-3"]
+  },
+  "disclosure-trigger#faq-3": {
+    "children": ["rich-text#question-3"]
+  },
+  "disclosure-content#faq-3": {
+    "children": ["rich-text#answer-3"]
+  },
+  "rich-text#question-3": {
+    "props": {
+      "text": "como funciona o clube de assinatura"
+    }
+  },
+  "rich-text#answer-3": {
+    "props": {
+      "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+    }
+  },
+
+  "disclosure-layout#faq-4": {
+    "children": ["disclosure-trigger#faq-4", "disclosure-content#faq-4"]
+  },
+  "disclosure-trigger#faq-4": {
+    "children": ["rich-text#question-4"]
+  },
+  "disclosure-content#faq-4": {
+    "children": ["rich-text#answer-4"]
+  },
+  "rich-text#question-4": {
+    "props": {
+      "text": "como funciona o clube de assinatura"
+    }
+  },
+  "rich-text#answer-4": {
+    "props": {
+      "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+    }
+  },
+
+  "disclosure-layout#faq-5": {
+    "children": ["disclosure-trigger#faq-5", "disclosure-content#faq-5"]
+  },
+  "disclosure-trigger#faq-5": {
+    "children": ["rich-text#question-5"]
+  },
+  "disclosure-content#faq-5": {
+    "children": ["rich-text#answer-5"]
+  },
+  "rich-text#question-5": {
+    "props": {
+      "text": "como funciona o clube de assinatura"
+    }
+  },
+  "rich-text#answer-5": {
+    "props": {
+      "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+    }
+  },
+
+  "disclosure-layout#faq-6": {
+    "children": ["disclosure-trigger#faq-6", "disclosure-content#faq-6"]
+  },
+  "disclosure-trigger#faq-6": {
+    "children": ["rich-text#question-6"]
+  },
+  "disclosure-content#faq-6": {
+    "children": ["rich-text#answer-6"]
+  },
+  "rich-text#question-6": {
+    "props": {
+      "text": "como funciona o clube de assinatura"
+    }
+  },
+  "rich-text#answer-6": {
+    "props": {
+      "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+    }
+  }
+
+
+}

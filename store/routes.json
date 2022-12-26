@@ -24,5 +24,8 @@
     },
     "store.custom#institucional-politica-de-entrega": {
         "path": "/institucional/politica-de-entrega"
+    },
+    "store.custom#clube-de-assinaturas": {
+        "path": "/clube-de-assinaturas"
     }
 }

@@ -13,6 +13,7 @@
     "react-flex-layout-col#product-wrapper-qtd-bt-shipping":{
         "children":[
             "react-flex-layout-row#product-quantity-buy-button",
+            "flex-layout.col#assembly-options",
             "react-flex-layout-col#disclosure-pdp-share",
             "react-flex-layout-row#shipping-simulator"
         ],
@@ -27,6 +28,14 @@
         ],
         "props":{
             "blockClass":"product-quantity-buy-button"
+        }
+    },
+    "flex-layout.col#assembly-options":{
+        "children":[
+          "product-assembly-options"
+        ],
+        "props":{
+          "blockClass":"product-assembly-options"
         }
     },
     "flex-layout.row#product-quantity":{
@@ -52,7 +61,7 @@
           "blockClass": "shipping-simulator-pdp"
         }
     },
-    
+
     "react-flex-layout-row#availability": {
         "children": ["AvailabilitySubscriber"]
     }
