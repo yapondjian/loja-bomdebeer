@@ -313,7 +313,7 @@
   margin: 30px 0 40px;
 
     :global(.vtex-button) {
-        width: 194px;
+        width: 250px;
         height: 37px;
         border: 1px solid #000;
         border-radius: 10px;
@@ -327,7 +327,7 @@
             font-size: 0;
 
             &::before {
-                content: "ASSINAR";
+                content: "ADICIONAR ASSINATURA";
                 font-size: 12px;
                 font-weight: 700;
                 line-height: 14.4px;

@@ -47,12 +47,14 @@
     margin: 62px auto 29px; }
     @media (max-width: 991px) {
       :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-rich-text-0-x-headingLevel1--assinatura-title--beneficios) {
-        margin: 57px auto 44px; } }
+        margin: 57px auto 44px;
+        max-width: 65%;
+        text-align: center; } }
     @media (max-width: 767px) {
       :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-rich-text-0-x-headingLevel1--assinatura-title--beneficios) {
         margin: 45px auto 25px; } }
   :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexCol--como-funciona-item) {
-    box-shadow: 0px 15px 20px rgba(0, 0, 0, 0.7);
+    box-shadow: 0 15px 20px rgba(0, 0, 0, 0.07);
     max-width: 90%;
     background: #FFF;
     border-radius: 18px;
@@ -80,10 +82,18 @@
   :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--beneficios-lista) {
     max-width: 1195px;
     margin: 0 auto 136px; }
+    @media (max-width: 991px) {
+      :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--beneficios-lista) {
+        overflow-x: auto; }
+        :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--beneficios-lista) :global(.vtex-store-components-3-x-container) {
+          width: 1130px; } }
     @media (max-width: 767px) {
       :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--beneficios-lista) {
+        overflow-x: hidden;
         margin: 0 auto;
         position: relative; }
+        :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--beneficios-lista) :global(.vtex-store-components-3-x-container) {
+          width: 100%; }
         :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--beneficios-lista) :global(.vtex-flex-layout-0-x-flexRow.vtex-flex-layout-0-x-flexRow--beneficios-lista::after) {
           content: "";
           display: block;
@@ -125,7 +135,8 @@
     background-repeat: repeat-x;
     background-position: 0px -118px; }
     :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--assine-agora) :global(.vtex-store-components-3-x-container) {
-      max-width: 100%; }
+      max-width: 100%;
+      padding: 0; }
     @media (max-width: 767px) {
       :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--assine-agora) :global(.vtex-flex-layout-0-x-flexCol--assine-agora-content) {
         flex-direction: column-reverse; } }
@@ -153,13 +164,7 @@
             font-size: 30px;
             line-height: 40px; } }
         :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--assine-agora) :global(.vtex-flex-layout-0-x-flexCol--assine-agora-content) :global(.vtex-flex-layout-0-x-flexColChild--assine-agora-content) :global(.vtex-rich-text-0-x-paragraph) :global(.vtex-rich-text-0-x-strong) {
-          display: block;
-          background-color: #f3af00;
-          border-radius: 10px;
-          font-weight: 900; }
-          @media (min-width: 992px) {
-            :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--assine-agora) :global(.vtex-flex-layout-0-x-flexCol--assine-agora-content) :global(.vtex-flex-layout-0-x-flexColChild--assine-agora-content) :global(.vtex-rich-text-0-x-paragraph) :global(.vtex-rich-text-0-x-strong) {
-              padding: 0 23px; } }
+          display: block; }
     @media (min-width: 768px) {
       :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--assine-agora) {
         background: url(/arquivos/bg-trigo.png); }
@@ -167,10 +172,24 @@
           display: none; }
         :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--assine-agora) :global(.vtex-product-summary-2-x-element):hover :global(.product-summary-actions) {
           display: flex; } }
+    :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--assine-agora) :global(.vtex-flex-layout-0-x-flexCol--assine-agora-produtos) {
+      padding: 0 37px; }
+      :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--assine-agora) :global(.vtex-flex-layout-0-x-flexCol--assine-agora-produtos) :global(.vtex-slider-layout-0-x-caretIcon--shelf-home-1) {
+        width: 21px; }
+    @media (max-width: 991px) {
+      :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--assine-agora) :global(.vtex-flex-layout-0-x-flexRowContent--assine-agora) {
+        flex-direction: column;
+        margin-bottom: 55px; }
+        :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--assine-agora) :global(.vtex-flex-layout-0-x-flexRowContent--assine-agora) :global(.vtex-flex-layout-0-x-stretchChildrenWidth) {
+          width: 100% !important; } }
     :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--assine-agora) :global(.vtex-slider-layout-0-x-paginationDotsContainer--shelf-assinatura) {
       bottom: -60px; }
+      @media (max-width: 991px) {
+        :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--assine-agora) :global(.vtex-slider-layout-0-x-paginationDotsContainer--shelf-assinatura) {
+          display: none; } }
       @media (max-width: 767px) {
         :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--assine-agora) :global(.vtex-slider-layout-0-x-paginationDotsContainer--shelf-assinatura) {
+          display: flex;
           bottom: -14px; } }
     :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--assine-agora) :global(.vtex-slider-layout-0-x-paginationDot--shelf-assinatura) {
       width: 26.35px !important;
@@ -193,7 +212,7 @@
     font-size: 24px;
     line-height: 28px;
     margin: 60px auto 16px; }
-    @media (max-width: 991px) {
+    @media (max-width: 760px) {
       :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-rich-text-0-x-wrapper--faq--assinatura-title) :global(.vtex-rich-text-0-x-headingLevel1--faq--assinatura-title) {
         font-size: 16px;
         margin: 65px auto 0; } }
@@ -201,7 +220,7 @@
     font-size: 18px;
     line-height: 24px;
     margin: 6px auto 50px; }
-    @media (max-width: 991px) {
+    @media (max-width: 760px) {
       :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-rich-text-0-x-wrapper--faq--assinatura-title) :global(.vtex-rich-text-0-x-paragraph--faq--assinatura-title) {
         font-size: 14px;
         line-height: 20px;
@@ -226,17 +245,23 @@
       background-image: url("data:image/svg+xml,%3Csvg width='15' height='9' viewBox='0 0 15 9' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M8.13249 8.41813L8.13172 8.41893C8.04347 8.51219 7.93707 8.58226 7.82152 8.6246L7.81464 8.62712L7.80788 8.62998C7.70198 8.67477 7.58976 8.6984 7.47665 8.69999C7.36705 8.69925 7.25802 8.67676 7.15551 8.63346C7.04995 8.58127 6.95306 8.50914 6.86959 8.42003L6.8696 8.42003L6.86778 8.41812L0.552494 1.79471L0.552513 1.79469L0.549757 1.79187C0.473506 1.71398 0.411526 1.62005 0.36808 1.51548C0.325832 1.40564 0.302673 1.28827 0.300042 1.16939C0.301899 1.05546 0.324862 0.943257 0.367366 0.838841L0.367393 0.838853L0.368929 0.834925C0.411358 0.726349 0.473703 0.628674 0.551592 0.547411C0.62818 0.467906 0.718721 0.405699 0.817904 0.363282C0.917247 0.320797 1.02224 0.299379 1.12709 0.300014L1.12759 0.300016C1.33765 0.300942 1.54201 0.388205 1.69543 0.547535L1.69562 0.547734L7.28423 6.34086L7.50014 6.56467L7.71605 6.34086L13.3047 0.547734L13.3048 0.547533C13.3816 0.467815 13.472 0.405636 13.571 0.363282C13.6703 0.320827 13.7755 0.299379 13.8805 0.300014L13.881 0.300016C14.0909 0.300942 14.295 0.388145 14.4485 0.547535L14.4485 0.54757L14.4524 0.551434C14.5292 0.628381 14.5898 0.723197 14.629 0.829488L14.6289 0.829546L14.6326 0.838842C14.6751 0.943257 14.6981 1.05546 14.7 1.16939C14.6973 1.2893 14.6738 1.40767 14.6308 1.51833L14.6308 1.51832L14.6299 1.5207C14.5913 1.62285 14.5316 1.71339 14.4566 1.7856L14.4564 1.7854L14.4475 1.79471L8.13249 8.41813Z' fill='%23F1B51C' stroke='%23F1B51C' stroke-width='0.6'/%3E%3C/svg%3E%0A");
       background-repeat: no-repeat;
       background-position: right 34px; }
-      @media (max-width: 767px) {
+      @media (max-width: 991px) {
+        :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--faq-lista--row) :global(.vtex-disclosure-layout-1-x-trigger) {
+          background-image: url("data:image/svg+xml,%3Csvg width='12' height='7' viewBox='0 0 15 9' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M8.13249 8.41813L8.13172 8.41893C8.04347 8.51219 7.93707 8.58226 7.82152 8.6246L7.81464 8.62712L7.80788 8.62998C7.70198 8.67477 7.58976 8.6984 7.47665 8.69999C7.36705 8.69925 7.25802 8.67676 7.15551 8.63346C7.04995 8.58127 6.95306 8.50914 6.86959 8.42003L6.8696 8.42003L6.86778 8.41812L0.552494 1.79471L0.552513 1.79469L0.549757 1.79187C0.473506 1.71398 0.411526 1.62005 0.36808 1.51548C0.325832 1.40564 0.302673 1.28827 0.300042 1.16939C0.301899 1.05546 0.324862 0.943257 0.367366 0.838841L0.367393 0.838853L0.368929 0.834925C0.411358 0.726349 0.473703 0.628674 0.551592 0.547411C0.62818 0.467906 0.718721 0.405699 0.817904 0.363282C0.917247 0.320797 1.02224 0.299379 1.12709 0.300014L1.12759 0.300016C1.33765 0.300942 1.54201 0.388205 1.69543 0.547535L1.69562 0.547734L7.28423 6.34086L7.50014 6.56467L7.71605 6.34086L13.3047 0.547734L13.3048 0.547533C13.3816 0.467815 13.472 0.405636 13.571 0.363282C13.6703 0.320827 13.7755 0.299379 13.8805 0.300014L13.881 0.300016C14.0909 0.300942 14.295 0.388145 14.4485 0.547535L14.4485 0.54757L14.4524 0.551434C14.5292 0.628381 14.5898 0.723197 14.629 0.829488L14.6289 0.829546L14.6326 0.838842C14.6751 0.943257 14.6981 1.05546 14.7 1.16939C14.6973 1.2893 14.6738 1.40767 14.6308 1.51833L14.6308 1.51832L14.6299 1.5207C14.5913 1.62285 14.5316 1.71339 14.4566 1.7856L14.4564 1.7854L14.4475 1.79471L8.13249 8.41813Z' fill='%23F1B51C' stroke='%23F1B51C' stroke-width='0.6'/%3E%3C/svg%3E%0A");
+          background-position: right 23px; } }
+      @media (max-width: 760px) {
         :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--faq-lista--row) :global(.vtex-disclosure-layout-1-x-trigger) {
           background-image: url("data:image/svg+xml,%3Csvg width='12' height='7' viewBox='0 0 15 9' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M8.13249 8.41813L8.13172 8.41893C8.04347 8.51219 7.93707 8.58226 7.82152 8.6246L7.81464 8.62712L7.80788 8.62998C7.70198 8.67477 7.58976 8.6984 7.47665 8.69999C7.36705 8.69925 7.25802 8.67676 7.15551 8.63346C7.04995 8.58127 6.95306 8.50914 6.86959 8.42003L6.8696 8.42003L6.86778 8.41812L0.552494 1.79471L0.552513 1.79469L0.549757 1.79187C0.473506 1.71398 0.411526 1.62005 0.36808 1.51548C0.325832 1.40564 0.302673 1.28827 0.300042 1.16939C0.301899 1.05546 0.324862 0.943257 0.367366 0.838841L0.367393 0.838853L0.368929 0.834925C0.411358 0.726349 0.473703 0.628674 0.551592 0.547411C0.62818 0.467906 0.718721 0.405699 0.817904 0.363282C0.917247 0.320797 1.02224 0.299379 1.12709 0.300014L1.12759 0.300016C1.33765 0.300942 1.54201 0.388205 1.69543 0.547535L1.69562 0.547734L7.28423 6.34086L7.50014 6.56467L7.71605 6.34086L13.3047 0.547734L13.3048 0.547533C13.3816 0.467815 13.472 0.405636 13.571 0.363282C13.6703 0.320827 13.7755 0.299379 13.8805 0.300014L13.881 0.300016C14.0909 0.300942 14.295 0.388145 14.4485 0.547535L14.4485 0.54757L14.4524 0.551434C14.5292 0.628381 14.5898 0.723197 14.629 0.829488L14.6289 0.829546L14.6326 0.838842C14.6751 0.943257 14.6981 1.05546 14.7 1.16939C14.6973 1.2893 14.6738 1.40767 14.6308 1.51833L14.6308 1.51832L14.6299 1.5207C14.5913 1.62285 14.5316 1.71339 14.4566 1.7856L14.4564 1.7854L14.4475 1.79471L8.13249 8.41813Z' fill='%23F1B51C' stroke='%23F1B51C' stroke-width='0.6'/%3E%3C/svg%3E%0A");
           background-position: right 25px; } }
       :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--faq-lista--row) :global(.vtex-disclosure-layout-1-x-trigger) :global(.vtex-rich-text-0-x-wrapper) {
+        margin: 0 !important;
         font-weight: 900;
         font-size: 18px;
         line-height: 24px;
         text-transform: uppercase;
-        color: #242424;
-        margin: 0 !important; }
+        color: #242424; }
+        :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--faq-lista--row) :global(.vtex-disclosure-layout-1-x-trigger) :global(.vtex-rich-text-0-x-wrapper) :global(.vtex-rich-text-0-x-paragraph) {
+          font-family: 'Lato', sans-serif; }
         @media (max-width: 991px) {
           :global(.render-route-store-custom-clube-de-assinaturas) :global(.vtex-flex-layout-0-x-flexRow--faq-lista--row) :global(.vtex-disclosure-layout-1-x-trigger) :global(.vtex-rich-text-0-x-wrapper) {
             font-size: 12px;
