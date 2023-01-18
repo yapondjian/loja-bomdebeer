@@ -37,6 +37,10 @@
       :global(.thermometer)__text {
         font-size: 10px;
         line-height: 14px; } }
+    @media (max-width: 767px) {
+      :global(.thermometer)__text {
+        max-width: 61%;
+        margin: 0 auto 7px; } }
   :global(.thermometer)__progress {
     display: flex;
     align-items: center;
