@@ -224,7 +224,7 @@
 :global(.vtex-flex-layout-0-x-flexCol--product-assembly-options) {
   margin: 30px 0 40px; }
   :global(.vtex-flex-layout-0-x-flexCol--product-assembly-options) :global(.vtex-button) {
-    width: 194px;
+    width: 250px;
     height: 37px;
     border: 1px solid #000;
     border-radius: 10px;
@@ -236,7 +236,7 @@
       padding: 0;
       font-size: 0; }
       :global(.vtex-flex-layout-0-x-flexCol--product-assembly-options) :global(.vtex-button) :global(.vtex-button__label)::before {
-        content: "ASSINAR";
+        content: "ADICIONAR ASSINATURA";
         font-size: 12px;
         font-weight: 700;
         line-height: 14.4px;

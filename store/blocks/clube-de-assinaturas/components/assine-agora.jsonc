@@ -1,4 +1,22 @@
 {
+  "rich-text#assine-agora": {
+    "props": {
+      "blockClass": [
+        "assinatura-title",
+        "assinatura-title--beneficios"
+      ],
+      "text": "# ASSINE AGORA O CLUBE BOM DE BEER",
+      "textPosition": "CENTER"
+    }
+  },
+  "flex-layout.row#assine-agora-titulo": {
+    "props": {
+      "blockClass": "assine-agora-titulo"
+    },
+    "children": [
+      "rich-text#assine-agora"
+    ]
+  },
   "flex-layout.row#assine-agora": {
     "props": {
       "blockClass": "assine-agora"
@@ -13,13 +31,13 @@
       "blockClass": "assine-agora-content"
     },
     "children": [
-      "rich-text#assine-agora-titulo",
+      // "rich-text#assine-agora-titulo",
       "image#assineagora"
     ]
   },
   "rich-text#assine-agora-titulo": {
     "props": {
-      "text": "**assine agora** \n Agora o clube \n de cervejas",
+      "text": "assine agora \n o clube \n Bom de Beer",
       "textPosition": "CENTER"
     }
   },
@@ -55,7 +73,7 @@
         "phone": 2
       },
       "infinite": true,
-      "showNavigationArrows": "never",
+      "showNavigationArrows": "desktopOnly",
       "showPaginationDots": "always",
       "blockClass": [
         "shelf-home-1",
