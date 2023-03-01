@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+## [0.0.29] - 2023-03-01
+### Fixed
+- Ajuste tamanho do subtítulo seção "Sobre o produto" **VTEX-104**
+
 ## [0.0.28] - 2022-12-13
 - Reduz tempo de redirecionamento para login de colaborador **DLIFC-6528**
 
