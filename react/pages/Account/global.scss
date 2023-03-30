@@ -369,10 +369,23 @@
     }
 
     :global(a[href="#/subscriptions"]) {
-        display: none;
+        // display: none;
     }
 
     :global(.vtex-my-orders-app-3-x-cancelBtn) {
         display: none;
+    }
+
+    :global(.subscription__listing-card) {
+      :global(.bg-action-secondary) {
+        border: none;
+        height: 50px;
+        background: #F1B51C;
+        border-radius: 4px;
+
+        &:hover {
+          background-color: #000000;
+        }
+      }
     }
 }
