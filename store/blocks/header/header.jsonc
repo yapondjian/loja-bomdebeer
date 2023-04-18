@@ -16,7 +16,7 @@
     "title": "Header Desktop",
     "children": [
        "sticky-layout#header-desktop",
-      //  "thermometer",
+       "thermometer",
        "modal-18-years",
        "modal-trigger#lgpd"
     ]
