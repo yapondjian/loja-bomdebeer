@@ -16,9 +16,6 @@
     "store.custom#institucional-politica-de-privacidade": {
         "path": "/institucional/politica-de-privacidade"
     },
-    "store.custom#institucional-atendimento-e-faq": {
-        "path": "/institucional/atendimento-e-faq"
-    },
     "store.custom#institucional-mapa-do-site": {
         "path": "/institucional/mapa-do-site"
     },
