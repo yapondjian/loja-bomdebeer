@@ -192,12 +192,12 @@
       text-transform: uppercase;
       color: #333333;
       margin-top: 0;
-      margin-bottom: 22px; }
+      margin-bottom: 22px;
+      width: 85%; }
       :global(.footer-wrapper) :global(.newsletter) :global(.vtex-rich-text-0-x-paragraph--newsletter) :global(.vtex-rich-text-0-x-strong--newsletter) {
         color: #FDBC1E; }
       @media only screen and (min-width: 768px) {
         :global(.footer-wrapper) :global(.newsletter) :global(.vtex-rich-text-0-x-paragraph--newsletter) {
-          width: 85%;
           max-width: 502px;
           font-size: 28px;
           line-height: 37px; } }
@@ -218,8 +218,11 @@
       margin-bottom: 12px; }
       @media only screen and (min-width: 1026px) {
         :global(.footer-wrapper) :global(.newsletter) :global(.vtex-store-newsletter-1-x-nameInputContainer) {
-          margin-bottom: 16px;
-          height: 50px; } }
+          margin-bottom: 25px;
+          height: 50px; }
+          :global(.footer-wrapper) :global(.newsletter) :global(.vtex-store-newsletter-1-x-nameInputContainer) :global(.vtex-input__error) {
+            margin-top: 2px;
+            font-size: 12px; } }
       :global(.footer-wrapper) :global(.newsletter) :global(.vtex-store-newsletter-1-x-nameInputContainer) :global(.vtex-input-prefix__group) {
         border: 0.3px solid #000000;
         box-sizing: border-box;
@@ -264,8 +267,11 @@
       margin-bottom: 12px; }
       @media only screen and (min-width: 1026px) {
         :global(.footer-wrapper) :global(.newsletter) :global(.vtex-store-newsletter-1-x-emailInputContainer) {
-          margin-bottom: 16px;
-          height: 50px; } }
+          margin-bottom: 25px;
+          height: 50px; }
+          :global(.footer-wrapper) :global(.newsletter) :global(.vtex-store-newsletter-1-x-emailInputContainer) :global(.vtex-input__error) {
+            margin-top: 2px;
+            font-size: 12px; } }
       :global(.footer-wrapper) :global(.newsletter) :global(.vtex-store-newsletter-1-x-emailInputContainer) :global(.vtex-input-prefix__group) {
         border: 0.355178px solid #000000;
         box-sizing: border-box;
@@ -324,17 +330,16 @@
         font-weight: 400;
         font-size: 12px;
         line-height: 11px;
-        display: flex;
-        align-items: center;
+        display: block;
         color: #000000; }
         :global(.footer-wrapper) :global(.newsletter) :global(.vtex-store-newsletter-1-x-confirmationCheckboxContainer) :global(.vtex-checkbox__label) :global(.vtex-store-newsletter-1-x-labelLink--first) {
           color: #000000;
-          margin: 0 4px;
+          margin: 0 4px 0 0;
           white-space: nowrap;
           text-decoration-line: none; }
         :global(.footer-wrapper) :global(.newsletter) :global(.vtex-store-newsletter-1-x-confirmationCheckboxContainer) :global(.vtex-checkbox__label) :global(.vtex-store-newsletter-1-x-labelLink--second) {
           color: #000000;
-          margin-left: 4px;
+          margin-right: 4px;
           white-space: nowrap;
           text-decoration-line: none; }
         @media only screen and (min-width: 1026px) {

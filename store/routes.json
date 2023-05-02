@@ -16,13 +16,13 @@
     "store.custom#institucional-politica-de-privacidade": {
         "path": "/institucional/politica-de-privacidade"
     },
-    "store.custom#institucional-atendimento-e-faq": {
-        "path": "/institucional/atendimento-e-faq"
-    },
     "store.custom#institucional-mapa-do-site": {
         "path": "/institucional/mapa-do-site"
     },
     "store.custom#institucional-politica-de-entrega": {
         "path": "/institucional/politica-de-entrega"
+    },
+    "store.custom#clube-de-assinaturas": {
+        "path": "/clube-de-assinaturas"
     }
 }

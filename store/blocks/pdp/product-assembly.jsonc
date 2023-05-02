@@ -1,0 +1,15 @@
+{
+  "product-assembly-options": {
+    "children": [
+      "assembly-option-input-values"
+    ],
+    "props" : {
+      "blockClass" : "assinatura"
+    }
+  },
+  "assembly-option-input-values": {
+    "props": {
+      "optionsDisplay": "select"
+    }
+  }
+}

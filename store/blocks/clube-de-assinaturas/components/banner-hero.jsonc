@@ -1,0 +1,65 @@
+{
+  "list-context.image-list#assinatura-desktop": {
+    "title": "Slider Images List",
+    "children": ["slider-layout#assinatura"],
+    "props": {
+      "images": [
+        {
+          "image": "/arquivos/banner-assinatura-01.png"
+        },
+        {
+          "image": "/arquivos/banner-assinatura-01.png"
+        },
+        {
+          "image": "/arquivos/banner-assinatura-01.png"
+        },
+        {
+          "image": "/arquivos/banner-assinatura-01.png"
+        }
+      ],
+      "blockClass": "assinatura-slider-content"
+    }
+  },
+  "list-context.image-list#assinatura-mobile": {
+    "title": "Slider Images List",
+    "children": ["slider-layout#assinatura"],
+    "props": {
+      "images": [
+        {
+          "image": "/arquivos/banner-assinatura-01-mobiles.png"
+        },
+        {
+          "image": "/arquivos/banner-assinatura-01-mobiles.png"
+        },
+        {
+          "image": "/arquivos/banner-assinatura-01-mobiles.png"
+        },
+        {
+          "image": "/arquivos/banner-assinatura-01-mobiles.png"
+        }
+      ],
+      "blockClass": "assinatura-slider-content"
+    }
+  },
+  "slider-layout#assinatura": {
+    "title": "Slider Layout Configs",
+    "props": {
+      "itemsPerPage": {
+        "desktop": 1,
+        "tablet": 1,
+        "phone": 1
+      },
+      "autoplay": {
+        "stopOnHover":true,
+        "timeout": 4000
+      },
+      "infinite": true,
+      "showNavigationArrows": "desktopOnly",
+      "blockClass": "assinatura-slider",
+      "arrowSize": {
+        "desktop": 15,
+        "mobile": 15
+      }
+    }
+  }
+}

@@ -309,6 +309,72 @@
 }
 
 
+:global(.vtex-flex-layout-0-x-flexCol--product-assembly-options) {
+  margin: 30px 0 40px;
+
+    :global(.vtex-button) {
+        width: 250px;
+        height: 37px;
+        border: 1px solid #000;
+        border-radius: 10px;
+        background-image: url("data:image/svg+xml,%3Csvg width='21' height='14' viewBox='0 0 21 14' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cg clip-path='url(%23clip0_5361_90834)'%3E%3Cpath d='M5.22793 5.28754L7.76608 7.79301C8.04976 8.07303 8.50915 8.07303 8.79168 7.79301C8.93294 7.65356 9.00414 7.46991 9.00414 7.28625C9.00414 7.10259 8.93294 6.92006 8.79168 6.77949L5.01546 3.0519C4.87994 2.91812 4.69504 2.84216 4.50209 2.84216C4.30915 2.84216 4.12539 2.91812 3.98872 3.0519L0.212512 6.78062C-0.0711629 7.06064 -0.0711629 7.51412 0.212512 7.79414C0.496187 8.07417 0.95558 8.07417 1.23811 7.79414L3.77625 5.28868V10.2293C3.77625 12.3085 5.48979 14.0011 7.59725 14.0011H14.0299C14.4307 14.0011 14.7557 13.6803 14.7557 13.2846C14.7557 12.889 14.4307 12.5681 14.0299 12.5681H7.59725C6.29028 12.5681 5.22793 11.5183 5.22793 10.2293V5.28754Z' fill='%23333333'/%3E%3Cpath d='M6.24438 0.716495C6.24438 1.11215 6.56941 1.43299 6.97023 1.43299H13.4029C14.7098 1.43299 15.7722 2.48279 15.7722 3.7718V8.71245L13.234 6.20698C12.9504 5.92696 12.491 5.92696 12.2085 6.20698C11.9248 6.487 11.9248 6.94048 12.2085 7.2205L15.9858 10.9492C16.1213 11.083 16.3062 11.159 16.4992 11.159C16.6921 11.159 16.8759 11.083 17.0126 10.9492L20.7899 7.2205C20.9312 7.08106 21.0024 6.8974 21.0024 6.71374C21.0024 6.53008 20.9312 6.34756 20.7899 6.20698C20.5062 5.92696 20.0468 5.92696 19.7643 6.20698L17.2262 8.71245V3.7718C17.2227 1.69147 15.5092 0 13.4017 0H6.97023C6.56941 0 6.24438 0.320836 6.24438 0.716495Z' fill='%23333333'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='clip0_5361_90834'%3E%3Crect width='21' height='14' fill='white'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E%0A");
+        background-repeat: no-repeat;
+        background-position: 22px 13px;
+        background-color: #F1F1F1;
+
+        :global(.vtex-button__label) {
+            padding: 0;
+            font-size: 0;
+
+            &::before {
+                content: "ADICIONAR ASSINATURA";
+                font-size: 12px;
+                font-weight: 700;
+                line-height: 14.4px;
+                color: #000;
+            }
+        }
+    }
+
+    :global(.vtex-product-customizer-2-x-productAssemblyGroupNameRow--assinatura) {
+        :global(.vtex-button) {
+            background: #fff;
+            width: inherit;
+            height: inherit;
+            border: inherit;
+
+            :global(.vtex-button__label) {
+                font-size: inherit;
+                text-transform: inherit;
+                color: #686868;
+
+                &::before {
+                    display: none;
+                }
+            }
+        }
+    }
+
+    :global(.vtex-product-customizer-2-x-productAssemblyGroupName--assinatura) {
+        color: #000;
+        font-size: 18px;
+        text-transform: uppercase;
+    }
+
+    :global(.vtex-product-customizer-2-x-optionsInputValueDropdown) {
+        :global(.vtex-dropdown__label) {
+            color: #000;
+            text-transform: uppercase;
+        }
+    }
+
+    :global(.vtex-dropdown__container) {
+        border: 1px solid #000;
+        border-radius: 10px;
+    }
+
+}
+
 /* ADICIONAR AO CARRINHO */
 :global(.vtex-flex-layout-0-x-flexRowContent--buy-button-pdp){
     margin: 0;

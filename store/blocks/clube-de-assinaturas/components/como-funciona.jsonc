@@ -1,0 +1,108 @@
+{
+  "rich-text#como-funciona": {
+    "props": {
+      "blockClass": "assinatura-title",
+      "text": "# como funciona o clube de cervejas",
+      "textPosition": "CENTER"
+    }
+  },
+  "flex-layout.row#como-funciona-lista": {
+    "props": {
+      "blockClass": "como-funciona-lista"
+    },
+    "children": [
+      "flex-layout.col#como-funciona-lista-item-1",
+      "flex-layout.col#como-funciona-lista-item-2",
+      "flex-layout.col#como-funciona-lista-item-3",
+      "flex-layout.col#como-funciona-lista-item-4"
+    ]
+  },
+  "flex-layout.col#como-funciona-lista-item-1": {
+    "props": {
+      "blockClass": "como-funciona-item"
+    },
+    "children": [
+      "rich-text#item-titulo-1",
+      "rich-text#item-texto-1"
+    ]
+  },
+  "flex-layout.col#como-funciona-lista-item-2": {
+    "props": {
+      "blockClass": "como-funciona-item"
+    },
+    "children": [
+      "rich-text#item-titulo-2",
+      "rich-text#item-texto-2"
+    ]
+  },
+  "flex-layout.col#como-funciona-lista-item-3": {
+    "props": {
+      "blockClass": "como-funciona-item"
+    },
+    "children": [
+      "rich-text#item-titulo-3",
+      "rich-text#item-texto-3"
+    ]
+  },
+  "flex-layout.col#como-funciona-lista-item-4": {
+    "props": {
+      "blockClass": "como-funciona-item"
+    },
+    "children": [
+      "rich-text#item-titulo-4",
+      "rich-text#item-texto-4"
+    ]
+  },
+  "rich-text#item-titulo-1": {
+    "props": {
+      "text": "**Lorem Ipsum is simply dummy text**",
+      "textPosition": "CENTER"
+    }
+  },
+  "rich-text#item-texto-1": {
+    "props": {
+      "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "textPosition": "CENTER",
+      "textAlignment": "CENTER"
+    }
+  },
+  "rich-text#item-titulo-2": {
+    "props": {
+      "text": "**Lorem Ipsum is simply dummy text**",
+      "textPosition": "CENTER"
+    }
+  },
+  "rich-text#item-texto-2": {
+    "props": {
+      "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "textPosition": "CENTER",
+      "textAlignment": "CENTER"
+    }
+  },
+  "rich-text#item-titulo-3": {
+    "props": {
+      "text": "**Lorem Ipsum is simply dummy text**",
+      "textPosition": "CENTER"
+    }
+  },
+  "rich-text#item-texto-3": {
+    "props": {
+      "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "textPosition": "CENTER",
+      "textAlignment": "CENTER"
+    }
+  },
+  "rich-text#item-titulo-4": {
+    "props": {
+      "text": "**Lorem Ipsum is simply dummy text**",
+      "textPosition": "CENTER"
+    }
+  },
+  "rich-text#item-texto-4": {
+    "props": {
+      "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "textPosition": "CENTER",
+      "textAlignment": "CENTER"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "store.custom#clube-de-assinaturas":{
+    "children":[
+      "responsive-layout.desktop#assinaturas",
+      "responsive-layout.mobile#assinaturas"
+    ]
+  },
+
+  "responsive-layout.desktop#assinaturas": {
+    "title": "Clube de Assinaturas Components",
+    "children": [
+      "list-context.image-list#assinatura-desktop",
+      "rich-text#como-funciona",
+      "flex-layout.row#como-funciona-lista",
+      "rich-text#beneficios",
+      "flex-layout.row#beneficios-lista",
+      "rich-text#assine-agora",
+      "flex-layout.row#assine-agora",
+      "rich-text#faq",
+      "flex-layout.row#faq-lista"
+    ]
+  },
+
+  "responsive-layout.mobile#assinaturas": {
+    "title": "Clube de Assinaturas Components",
+    "children": [
+      "list-context.image-list#assinatura-mobile",
+      "rich-text#como-funciona",
+      "flex-layout.row#como-funciona-lista",
+      "rich-text#beneficios",
+      "flex-layout.row#beneficios-lista",
+      "rich-text#assine-agora",
+      "flex-layout.row#assine-agora",
+      "rich-text#faq",
+      "flex-layout.row#faq-lista"
+    ]
+  }
+}
