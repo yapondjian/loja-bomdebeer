@@ -95,5 +95,8 @@
     "customSwitchRender": {
       "component": "customSwitchRender",
       "composition": "children"
-  }
+    },
+    "react-EbitOrderPlaced": {
+      "component": "EbitOrderPlaced"
+    }
 }
