@@ -1,10 +1,11 @@
-import React from "react"
+import React  from "react"
+import { useEffect } from "react";
 import { OrderGroupContext } from 'vtex.order-placed'
+import './global.css'
 
 const OrderConfirmationEbit = () => {
   const { useOrderGroup } = OrderGroupContext
   const orderGroup = useOrderGroup()
-  // console.log('orderGroup ', orderGroup)
   // Variáveis que para os parametros da tag param
   // Switch para paytype baseado na doc do EBit
   let payType;
@@ -43,7 +44,7 @@ const OrderConfirmationEbit = () => {
   let delType;
   switch (orderGroup.orders[0].deliveryParcels[0].selectedSla) {
     case 'Normal':
-      delType = 1
+      delType = 'Entrega comum'
       break;
     default:
       break;
@@ -70,34 +71,45 @@ const OrderConfirmationEbit = () => {
   const brand = orderGroup.analyticsData[0].transactionProducts[0].brand;
   const subbrand = orderGroup.analyticsData[0].transactionProducts[0].brand;
   const param = `
-  "storeId=${storeId}
-  &transactionId= ${transactionId}
+  storeId=${storeId}
+  &transactionId= ${transactionId.toString()}
   &platform=${platform}
-  &zipCode=${zipCode}
+  &zipCode=${zipCode.replace('-','').toString()}
   &parcels= ${parcels}
-  &deliveryTax=${deliveryTax}
-  &deliveryTime=${deliveryTime}
-  &totalSpent=${totalSpent}
-  &value=${value}
+  &deliveryTax=${deliveryTax.toFixed(2)}
+  &deliveryTime=${deliveryTime.replace('bd', '')}
+  &totalSpent=${totalSpent.toFixed(2)}
+  &value=${value.toFixed(2)}
   &quantity=${quantity}
   &productName=${productName}
   &paymentType=${paymentType}
-  &sku=${sku}
+  &sku=${sku.toString()}
   &productCondition= ${productCondition}
-  &deliveryType=${deliveryType}
-  &mktSaleId= ${mktSaleId}
-  &ean=${ean}
-  &l5=${categoryl5}
-  &man=${manufacturer}
-  &brd=${brand}
-  &brds=${subbrand}"`;
+  &deliveryType=${deliveryType?.toString()}
+  &mktSaleId= ${mktSaleId.toString()}
+  &ean=${ean.toString()}
+  &l5=${categoryl5.toString()}
+  &man=${manufacturer.toString()}
+  &brd=${brand.toString()}
+  &brds=${subbrand.toString()}`;
   // console.log('param ===== \n',param);
+  useEffect(() => {
+    const script = document.createElement('script');
+    script.type = "text/javascript";
+    script.id = "getSelo";
+    script.src = "https://imgs.ebit.com.br/ebitBR/selo-ebit/js/getSelo.js?108905&lightbox=true"
+    script.async = true;
+    document.body.appendChild(script);
+    return () =>{
+      document.body.removeChild(script);
+    }
+  }, []);
+
   return (
     <div>
       <div id="banner-ebit">
         <param id="ebitParam" value={param} />
         <a id="bannerEbit"></a>
-        <script type="text/javascript" id="getSelo" src="https://imgs.ebit.com.br/ebitBR/selo-ebit/js/getSelo.js?108905&lightbox=true"></script>
       </div>
     </div>
   )
