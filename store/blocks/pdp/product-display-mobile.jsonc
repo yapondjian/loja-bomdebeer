@@ -1,43 +1,34 @@
 {
-    "flex-layout.row#product-display-mobile":{
-        "children":[
-            "flex-layout.col#product-display-mobile"
-        ],
-        "props":{
-            "blockClass":"product-display-mobile"
-        }
-    },
-    "flex-layout.col#product-display-mobile":{
-        "children":[
-            "flex-layout.row#product-name",
-            "react-flex-layout-row#product-image-pdp",
-            "flex-layout.row#list-price-savings",
-            "react-flex-layout-row#selling-price-pdp",
-            "product-installments#pdp",
-            "product-separator",
-            "react-product-specifications",
-            "flex-layout.row#sku-selector",
-            "condition-layout.product#availability"
-        ],
-        "props":{
-            "blockClass":"product-display-mobile"
-        }
-    },
-    "react-flex-layout-row#product-image-pdp":{
-        "children":[
-            "add-to-list-btn",
-            "product-images"
-        ],
-        "props":{
-            "blockClass":"product-image-pdp"
-        }
-    },  
-    "react-flex-layout-row#share":{
-        "children":[
-            "share#default"
-        ],
-        "props":{
-            "blockClass":"share-container"
-        }
+  "flex-layout.row#product-display-mobile": {
+    "children": ["flex-layout.col#product-display-mobile"],
+    "props": {
+      "blockClass": "product-display-mobile"
     }
+  },
+  "flex-layout.col#product-display-mobile": {
+    "children": [
+      "flex-layout.row#product-name",
+      "react-flex-layout-row#product-image-pdp",
+      "react-flex-layout-row#selling-price-pdp",
+      "product-separator",
+      "react-product-specifications",
+      "flex-layout.row#sku-selector",
+      "condition-layout.product#availability"
+    ],
+    "props": {
+      "blockClass": "product-display-mobile"
+    }
+  },
+  "react-flex-layout-row#product-image-pdp": {
+    "children": ["add-to-list-btn", "product-images"],
+    "props": {
+      "blockClass": "product-image-pdp"
+    }
+  },
+  "react-flex-layout-row#share": {
+    "children": ["share#default"],
+    "props": {
+      "blockClass": "share-container"
+    }
+  }
 }

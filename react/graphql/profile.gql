@@ -1,0 +1,10 @@
+{
+  profile(customFields: "colaborador") {
+    email
+    customFields {
+      cacheId
+      key
+      value
+    }
+  }
+}

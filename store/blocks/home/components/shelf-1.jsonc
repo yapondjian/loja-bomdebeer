@@ -30,7 +30,7 @@
 
   "list-context.product-list#shelf-home-1": {
     "title": "Product List Configs",
-    "blocks": ["product-summary.shelf"],
+    "blocks": ["product-summary.shelf#default"],
     "children": ["slider-layout#shelf-home-1"]
   },
 
