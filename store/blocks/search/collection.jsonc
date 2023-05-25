@@ -1,105 +1,103 @@
 {
   "store.custom#collections": {
-      "blocks": [
-          "search-result-layout.customQuery#collections"
-      ],
-      "parent": {
-          "challenge": "challenge.trade-policy-condition"
-      }
+    "blocks": ["search-result-layout.customQuery#collections"],
+    "parent": {
+      "challenge": "challenge.trade-policy-condition"
+    }
   },
 
   "search-result-layout.customQuery#collections": {
-      "blocks": [
-          "search-result-layout.desktop#collections",
-          "search-result-layout.mobile#collections",
-          "search-not-found-layout#collections"
-      ]
+    "blocks": [
+      "search-result-layout.desktop#collections",
+      "search-result-layout.mobile#collections",
+      "search-not-found-layout#collections"
+    ]
   },
 
   "search-result-layout.desktop#collections": {
-      "children": [
-          "flex-layout.row#colelction-title-top",
-          // "flex-layout.row#colelction-banner-tv",
-          "flex-layout.row#result"
-      ],
-      "props": {
-          "blockClass": "grid-collection",
-          "hiddenFacets": {
-              "brands": false,
-              "categories": true,
-              "priceRange": false,
-              "specificationFilters": {
-                  "hideAll": false,
-                  "hiddenFilters": []
-              }
-          },
-          "pagination": "show-more",
-          "showProductsCount": true,
-          "preventRouteChange": true,
-          "mobileLayout": {
-              "mode1": "small",
-              "mode2": "normal"
-          }
+    "children": [
+      "flex-layout.row#colelction-title-top",
+      // "flex-layout.row#colelction-banner-tv",
+      "flex-layout.row#result"
+    ],
+    "props": {
+      "blockClass": "grid-collection",
+      "hiddenFacets": {
+        "brands": false,
+        "categories": true,
+        "priceRange": false,
+        "specificationFilters": {
+          "hideAll": false,
+          "hiddenFilters": []
+        }
+      },
+      "pagination": "show-more",
+      "showProductsCount": true,
+      "preventRouteChange": true,
+      "mobileLayout": {
+        "mode1": "small",
+        "mode2": "normal"
       }
+    }
   },
 
   "search-result-layout.mobile#collections": {
-      "children": [
-          "flex-layout.row#colelction-title-top",
-          // "flex-layout.row#colelction-banner-tv",
-          "flex-layout.row#result"
-      ],
-      "props": {
-          "blockClass": "grid-collection",
-          "hiddenFacets": {
-              "brands": false,
-              "categories": true,
-              "priceRange": false,
-              "specificationFilters": {
-                  "hideAll": false,
-                  "hiddenFilters": []
-              }
-          },
-          "pagination": "show-more",
-          "showProductsCount": false,
-          "preventRouteChange": true,
-          "mobileLayout": {
-              "mode1": "small",
-              "mode2": "normal"
-          }
+    "children": [
+      "flex-layout.row#colelction-title-top",
+      // "flex-layout.row#colelction-banner-tv",
+      "flex-layout.row#result"
+    ],
+    "props": {
+      "blockClass": "grid-collection",
+      "hiddenFacets": {
+        "brands": false,
+        "categories": true,
+        "priceRange": false,
+        "specificationFilters": {
+          "hideAll": false,
+          "hiddenFilters": []
+        }
+      },
+      "pagination": "show-more",
+      "showProductsCount": false,
+      "preventRouteChange": true,
+      "mobileLayout": {
+        "mode1": "small",
+        "mode2": "normal"
       }
+    }
   },
 
   "search-not-found-layout#collections": {
-      "children": [
-          // "flex-layout.row#notfound__title",
-          // "search-title.v2#not-found",
-          // "flex-layout.row#notfound__text",
-          // "flex-layout.row#notfound__search-bar",
-          // "flex-layout.row#notfound__shelf-title",
-          // "flex-layout.row#notfound__shelf-content"
-      ]
+    "children": [
+      // "flex-layout.row#notfound__title",
+      // "search-title.v2#not-found",
+      // "flex-layout.row#notfound__text",
+      // "flex-layout.row#notfound__search-bar",
+      // "flex-layout.row#notfound__shelf-title",
+      // "flex-layout.row#notfound__shelf-content"
+    ]
   },
   // ==============================
   //  Title page
   // ==============================
   "flex-layout.row#colelction-title-top": {
-      "children": ["flex-layout.col#colelction-title-top"],
-      "props": {
-          "blockClass": "collection-top",
-          "paddingBottom": 6
-      }
+    "children": ["flex-layout.col#colelction-title-top"],
+    "props": {
+      "blockClass": "collection-top",
+      "paddingBottom": 6
+    }
   },
   "flex-layout.col#colelction-title-top": {
-      "children": [
-          // "flex-layout.row#searchtitle",
-          "rich-text#colelction-title-top--description"
-      ]
+    "children": [
+      // "flex-layout.row#searchtitle",
+      "rich-text#colelction-title-top--description"
+    ]
   },
   "rich-text#colelction-title-top--description": {
-      "props": {
-          "text": "bus a faucibus lacinia sed erat. Ultrices at sollicitudin commodo ut ut fel"
-      }
+    "props": {
+      "text": "bus a faucibus lacinia sed erat. Ultrices at sollicitudin commodo ut ut fel"
+    }
   }
 
   // ==============================

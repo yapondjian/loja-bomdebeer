@@ -1,5 +1,5 @@
-import React from 'react'
-import { useProduct } from 'vtex.product-context'
+import React from 'react';
+import { useProduct } from 'vtex.product-context';
 
 interface ProductSpecificationsProps {
   children: any
@@ -7,7 +7,7 @@ interface ProductSpecificationsProps {
 
 const ProductSpecifications: StorefrontFunctionComponent<ProductSpecificationsProps> = ({
 }: any) => {
-  const productContext = useProduct();
+  const productContext = useProduct() as any;
   const properties = productContext.product.properties;
   const skuSpecifications = productContext.product?.skuSpecifications
 
@@ -26,12 +26,12 @@ const ProductSpecifications: StorefrontFunctionComponent<ProductSpecificationsPr
   }
 
   return (
-    <div className={haveSize && propArray.length > 0 ? 'ProductSpecifications__container' : ''}   style={{display: showBeerSpecs ? "":"none"}}>
+    <div className={haveSize && propArray.length > 0 ? 'ProductSpecifications__container' : ''} style={{ display: showBeerSpecs ? "" : "none" }}>
 
       <div className="icons-container">
         <div className="border-icons"></div>
 
-        <div className="icon-estilo product-spec-item" style={{display: estilo ? "":"none"}}>
+        <div className="icon-estilo product-spec-item" style={{ display: estilo ? "" : "none" }}>
           <div className="container-img">
             <img src="/arquivos/icon-estilo.png" alt="" />
           </div>
@@ -39,7 +39,7 @@ const ProductSpecifications: StorefrontFunctionComponent<ProductSpecificationsPr
           <span className="product-spec-info">{estilo}</span>
         </div>
 
-        <div className="icon-amargor product-spec-item" style={{display: amargor ? "":"none"}}>
+        <div className="icon-amargor product-spec-item" style={{ display: amargor ? "" : "none" }}>
           <div className="container-img">
             <img src="/arquivos/icon-ibu.png" alt="" />
           </div>
@@ -47,7 +47,7 @@ const ProductSpecifications: StorefrontFunctionComponent<ProductSpecificationsPr
           <span className="product-spec-info">{amargor}</span>
         </div>
 
-        <div className="icon-teorAlcoolico product-spec-item" style={{display: teorAlcoolico ? "":"none"}}>
+        <div className="icon-teorAlcoolico product-spec-item" style={{ display: teorAlcoolico ? "" : "none" }}>
           <div className="container-img">
             <img src="/arquivos/icon-teor.png" alt="" />
           </div>
@@ -55,7 +55,7 @@ const ProductSpecifications: StorefrontFunctionComponent<ProductSpecificationsPr
           <span className="product-spec-info">{teorAlcoolico}</span>
         </div>
 
-        <div className="icon-familia product-spec-item" style={{display: familia ? "":"none"}}>
+        <div className="icon-familia product-spec-item" style={{ display: familia ? "" : "none" }}>
           <div className="container-img">
             <img src="/arquivos/info-garrafa.svg" alt="" />
           </div>

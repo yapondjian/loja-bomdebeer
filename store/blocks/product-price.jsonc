@@ -6,9 +6,7 @@
       "preventHorizontalStretch": true,
       "marginBottom": 4
     },
-    "children": [
-      "product-selling-price"
-    ]
+    "children": ["product-selling-price"]
   },
   "flex-layout.row#selling-price-pdp": {
     "props": {
@@ -17,13 +15,20 @@
       "preventHorizontalStretch": true,
       "marginBottom": 4
     },
+    "children": ["custom-product-page-price#pdp"]
+  },
+
+  "custom-product-page-price#pdp": {
     "children": [
-      "product-selling-price#pdp"
+      "flex-layout.row#list-price-savings",
+      "product-selling-price#pdp",
+      "product-installments#pdp"
     ]
   },
-  "product-selling-price#pdp":{
-    "props":{
-      "alwaysShow":true
+
+  "product-selling-price#pdp": {
+    "props": {
+      "alwaysShow": true
     }
   },
 
@@ -35,9 +40,6 @@
       "marginBottom": 2,
       "marginTop": 5
     },
-    "children": [
-      "product-list-price",
-      "product-price-savings"
-    ]
+    "children": ["product-list-price", "product-price-savings"]
   }
 }

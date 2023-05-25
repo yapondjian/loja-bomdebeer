@@ -3,10 +3,27 @@
   "private": true,
   "license": "ISC",
   "scripts": {
+    "lint": "eslint --ext js,jsx,ts,tsx .",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json}\"",
     "scss-linear": "node-sass ./styles/scss -o ./styles/css --source-map-root ./styles/scss/global",
     "scss": "node-sass-chokidar ./react/ --output ./react/ -quiet --source-map-root ./global  --watch  --usePolling --polling-interval 500 | node-sass-chokidar ./styles/scss --output ./styles/css -quiet --source-map-root ./global  --watch  --usePolling --polling-interval 500"
   },
+  "lint-staged": {
+    "*.{ts,js,tsx,jsx}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{json,graphql,gql}": [
+      "prettier --write"
+    ]
+  },
   "devDependencies": {
+    "eslint": "^7.12.1",
+    "eslint-config-vtex": "^12.3.2",
+    "eslint-config-vtex-react": "^6.3.2",
+    "husky": "^4.2.3",
+    "lint-staged": "^10.1.1",
+    "prettier": "^2.0.2",
     "typescript": "^3.8.3"
   },
   "version": "0.0.30",
@@ -16,12 +33,12 @@
     "doc": "docs"
   },
   "dependencies": {
+    "@vtex/intl-equalizer": "^2.4.2",
+    "@vtex/prettier-config": "^0.1.4",
     "axios": "^0.27.2",
     "node-sass": "^7.0.1",
     "node-sass-chokidar": "^1.5.0",
-    "python": "^0.0.4",
-    "@vtex/intl-equalizer": "^2.4.2",
-    "@vtex/prettier-config": "^0.1.4"
+    "python": "^0.0.4"
   },
   "repository": {
     "type": "git",
