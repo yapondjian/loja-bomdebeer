@@ -1,5 +1,9 @@
 {
   "store.product": {
+    "children": ["custom-profile-context#pdp"]
+  },
+
+  "custom-profile-context#pdp": {
     "children": [
       "flex-layout.row#product-breadcrumb",
       "flex-layout.row#product-display-mobile",
@@ -67,10 +71,10 @@
   },
   "product-images.high-quality-image": {},
 
-  "flex-layout.row#sku-selector":{
-    "children":["sku-selector"],
-    "props":{
-      "blockClass":"sku-selector-pdp"
+  "flex-layout.row#sku-selector": {
+    "children": ["sku-selector"],
+    "props": {
+      "blockClass": "sku-selector-pdp"
     }
   },
 
@@ -98,21 +102,21 @@
     }
   },
 
-  "flex-layout.row#product-shelf-related":{
-    "children":["react-flex-layout-col#product-shelf-related"],
-    "props":{
-      "blockClass":"product-shelf-related"
+  "flex-layout.row#product-shelf-related": {
+    "children": ["react-flex-layout-col#product-shelf-related"],
+    "props": {
+      "blockClass": "product-shelf-related"
     }
   },
 
-  "react-flex-layout-col#product-shelf-related":{
-    "children":[
+  "react-flex-layout-col#product-shelf-related": {
+    "children": [
       "rich-text#product-titleShelf",
       "flex-layout.row#product-shelf-conhecaTambem"
     ],
-    "props":{
+    "props": {
       "alignItems": "center",
-      "blockClass":"product-shelf-related"
+      "blockClass": "product-shelf-related"
     }
   },
 
@@ -125,7 +129,7 @@
   },
   "flex-layout.row#product-shelf-conhecaTambem": {
     "children": ["list-context.product-list#product-shelf-conhecaTambem"],
-    "props" : {
+    "props": {
       "marginBottom": 5
     }
   },

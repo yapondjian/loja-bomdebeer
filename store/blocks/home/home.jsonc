@@ -1,8 +1,14 @@
 {
   "store.home": {
-    "blocks": [
-      "react-home-page"
-    ]
+    "children": ["react-home-page"]
+  },
+
+  "custom-profile-context#shelf-home-1": {
+    "children": ["react-flex-layout-row#shelf-home-1"]
+  },
+
+  "custom-profile-context#shelf-home-2": {
+    "children": ["react-flex-layout-row#shelf-home-2"]
   },
 
   "react-home-page": {
@@ -15,9 +21,9 @@
       "react-flex-layout-row#regions",
       "react-flex-layout-row#banner-slider-brands",
       "react-slider-layout#promotion-card-slide",
-      "react-flex-layout-row#shelf-home-1",
+      "custom-profile-context#shelf-home-1",
       "react-slider-layout#banner-list",
-      "react-flex-layout-row#shelf-home-2",
+      "custom-profile-context#shelf-home-2",
       "react-blog-list"
     ]
   }

@@ -2,19 +2,31 @@
   "product-summary.shelf": {
     "children": [
       "react-flex-layout-col#shelf-products-floaters",
-      "product-price-savings",
+      "custom-product-summary-discount#summary",
       "stack-layout#prodsum",
       "react-flex-layout-col#product-summary-informations",
       "react-flex-layout-col#product-summary-actions"
     ]
   },
 
-  "stack-layout#prodsum": {
+  "product-summary.shelf#default": {
     "children": [
-      "product-summary-image#shelf"
+      "react-flex-layout-col#shelf-products-floaters",
+      "custom-product-summary-discount#summary",
+      "stack-layout#prodsum",
+      "react-flex-layout-col#product-summary-informations",
+      "react-flex-layout-col#product-summary-actions"
     ]
   },
-  
+
+  "custom-product-summary-discount#summary": {
+    "children": ["product-price-savings"]
+  },
+
+  "stack-layout#prodsum": {
+    "children": ["product-summary-image#shelf"]
+  },
+
   "product-summary-image#shelf": {
     "props": {
       "showBadge": false,
@@ -35,8 +47,7 @@
     "children": [
       "react-flex-layout-row#shelf-specifications-tags",
       "product-summary-name",
-      "product-list-price",
-      "product-selling-price"
+      "custom-product-summary-price-funcionarios#summary"
     ],
     "props": {
       "alignItems": "center",
@@ -44,12 +55,13 @@
     }
   },
 
+  "custom-product-summary-price-funcionarios#summary": {
+    "children": ["product-list-price", "product-selling-price"]
+  },
+
   "react-flex-layout-col#product-summary-actions": {
     "title": "Actions",
-    "children": [
-      "product-summary-quantity",
-      "add-to-cart-button"
-    ],
+    "children": ["product-summary-quantity", "add-to-cart-button"],
     "props": {
       "blockClass": "product-summary-actions"
     }

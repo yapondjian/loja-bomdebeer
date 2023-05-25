@@ -1,7 +1,7 @@
 {
   "vendor": "bomdebeer",
   "name": "bomdebeer-theme",
-  "version": "0.1.0",
+  "version": "0.0.30",
   "builders": {
     "styles": "2.x",
     "store": "0.x",
@@ -27,6 +27,7 @@
     "vtex.minicart": "2.x",
     "vtex.product-context": "0.x",
     "vtex.product-group-context": "0.x",
+    "vtex.native-types": "0.x",
     "vtex.product-list-context": "0.x",
     "vtex.product-details": "1.x",
     "vtex.product-kit": "1.x",
@@ -76,7 +77,9 @@
     "vtex.order-manager": "0.x",
     "vtex.order-items": "0.x",
     "bomdebeer.data-client": "0.x",
-    "vtex.session-client": "1.x"
+    "vtex.session-client": "1.x",
+    "vtex.product-summary-context": "0.x",
+    "vtex.store-graphql": "2.x"
   },
   "peerDependencies": {
     "vtex.wish-list": "1.x"
