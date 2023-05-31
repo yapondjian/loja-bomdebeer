@@ -20,7 +20,8 @@
       "op-confirmation-icon",
       "op-confirmation-title",
       "op-confirmation-message",
-      "flex-layout.row#confirmation-buttons"
+      "flex-layout.row#confirmation-buttons",
+      "react-EbitOrderPlaced"
     ]
   },
   "flex-layout.row#confirmation-buttons": {
