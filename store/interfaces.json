@@ -112,5 +112,8 @@
   "custom-product-page-price": {
     "component": "CustomProductPagePrice",
     "composition": "children"
+  },
+  "react-EbitOrderPlaced": {
+    "component": "EbitOrderPlaced"
   }
 }
