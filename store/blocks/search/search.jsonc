@@ -4,7 +4,7 @@
     "props": {
       "context": {
         "skusFilter": "ALL",
-        "simulationBehavior": "default"
+        "simulationBehavior": "skip"
       }
     }
   },
@@ -17,7 +17,7 @@
         "hideUnavailableItems": true,
         "maxItemsPerPage": 12,
         "skusFilter": "ALL",
-        "simulationBehavior": "default"
+        "simulationBehavior": "skip"
       }
     }
   },
@@ -27,7 +27,7 @@
     "props": {
       "context": {
         "skusFilter": "ALL",
-        "simulationBehavior": "default"
+        "simulationBehavior": "skip"
       }
     }
   },
@@ -37,7 +37,7 @@
     "props": {
       "context": {
         "skusFilter": "ALL",
-        "simulationBehavior": "default"
+        "simulationBehavior": "skip"
       }
     }
   },
@@ -47,7 +47,7 @@
     "props": {
       "context": {
         "skusFilter": "ALL",
-        "simulationBehavior": "default"
+        "simulationBehavior": "skip"
       }
     }
   },
@@ -70,16 +70,18 @@
 
   "custom-profile-context#search-desktop": {
     "children": [
-      "flex-layout.row#banner-tv",
-      "flex-layout.row#searchbread",
-      "react-flex-layout-row#searchtitle-totalproduct-orderBy",
-      "flex-layout.row#result",
-      "react-flex-layout-col#search-descriptions"
+      "flex-layout.row#result"
     ]
   },
 
   "search-result-layout.desktop": {
-    "children": ["custom-profile-context#search-desktop"],
+    "children": [
+      "flex-layout.row#banner-tv",
+      "flex-layout.row#searchbread",
+      "react-flex-layout-row#searchtitle-totalproduct-orderBy",
+      "custom-profile-context#search-desktop",
+      "react-flex-layout-col#search-descriptions"
+    ],
     "props": {
       "pagination": "show-more",
       "preventRouteChange": false,
@@ -89,16 +91,18 @@
 
   "custom-profile-context#search": {
     "children": [
-      "flex-layout.row#banner-tv",
-      "flex-layout.row#searchbread",
-      "react-flex-layout-row#searchtitle-totalproduct-orderBy-search",
-      "flex-layout.row#result-search",
-      "react-flex-layout-col#search-descriptions"
+      "flex-layout.row#result-search"
     ]
   },
 
   "search-result-layout.desktop#search": {
-    "children": ["custom-profile-context#search"],
+    "children": [
+      "flex-layout.row#banner-tv",
+      "flex-layout.row#searchbread",
+      "react-flex-layout-row#searchtitle-totalproduct-orderBy-search",
+      "custom-profile-context#search",
+      "react-flex-layout-col#search-descriptions"
+    ],
     "props": {
       "pagination": "show-more",
       "preventRouteChange": false,
@@ -106,17 +110,19 @@
     }
   },
 
-  "flex-layout.row#banner-tv": {
-    "children": ["image#banner-tv-desktop"],
-    "props": {
+  "flex-layout.row#banner-tv":{
+    "children": [
+      "image#banner-tv-desktop"
+    ],
+    "props":{
       "fullWidth": true,
-      "blockClass": "search-banner-list"
+      "blockClass":"search-banner-list"
     }
   },
 
-  "image#banner-tv-desktop": {
+  "image#banner-tv-desktop":{
     "title": "Banner TV",
-    "props": {
+    "props":{
       "src": "/arquivos/bannerSearch.png"
     }
   },
@@ -153,22 +159,25 @@
       "react-flex-layout-row#searchtitle",
       "react-flex-layout-row#totalprods-orderBy"
     ],
-    "props": {
+    "props":{
       "blockClass": "search-title-container"
     }
   },
 
-  "react-flex-layout-row#searchtitle": {
+  "react-flex-layout-row#searchtitle":{
     "children": ["search-title.v2"],
-    "props": {
-      "blockClass": "search-title-wrapper"
+    "props":{
+      "blockClass":"search-title-wrapper"
     }
   },
 
-  "react-flex-layout-row#totalprods-orderBy": {
-    "children": ["total-products.v2", "order-by.v2"],
-    "props": {
-      "blockClass": "search-totalprods-orderBy",
+  "react-flex-layout-row#totalprods-orderBy":{
+    "children": [
+      "total-products.v2",
+      "order-by.v2"
+    ],
+    "props":{
+      "blockClass":"search-totalprods-orderBy",
       "justifyContent": "flex-end"
     }
   },
@@ -178,21 +187,21 @@
       "react-flex-layout-col#searchtitle-search",
       "react-flex-layout-row#totalprods-orderBy"
     ],
-    "props": {
+    "props":{
       "blockClass": "search-title-container"
     }
   },
 
-  "react-flex-layout-col#searchtitle-search": {
-    "children": ["rich-text#text-title-search", "search-title.v2"],
-    "props": {
-      "blockClass": "search-title-wrapper"
+  "react-flex-layout-col#searchtitle-search":{
+    "children": [ "rich-text#text-title-search","search-title.v2"],
+    "props":{
+      "blockClass":"search-title-wrapper"
     }
   },
-  "rich-text#text-title-search": {
-    "props": {
+  "rich-text#text-title-search":{
+    "props":{
       "text": "RESULTADOS DE BUSCA PARA ",
-      "blockClass": "text-title-search"
+      "blockClass":"text-title-search"
     }
   },
 
@@ -300,11 +309,19 @@
     "blocks": ["gallery", "not-found"]
   },
 
-  "search-content#search": {
+  "search-content#search":{
     "blocks": ["gallery#search", "not-found"]
   },
 
+
   "custom-profile-context#search-mobile": {
+    "children": [
+      "flex-layout.row#contentmobile"
+    ]
+  },
+
+
+  "search-result-layout.mobile": {
     "children": [
       "react-flex-layout-row#filters",
       "flex-layout.row#banner-tv-mobile",
@@ -312,14 +329,10 @@
       "react-flex-layout-row#searchtitle",
       "total-products.v2",
       "flex-layout.row#fetchprevious",
-      "flex-layout.row#contentmobile",
+      "custom-profile-context#search-mobile",
       "flex-layout.row#fetchmore",
       "react-flex-layout-col#search-descriptions"
-    ]
-  },
-
-  "search-result-layout.mobile": {
-    "children": ["custom-profile-context#search-mobile"],
+    ],
     "props": {
       "pagination": "show-more",
       "mobileLayout": {
@@ -332,20 +345,22 @@
 
   "custom-profile-context#search-mobile-2": {
     "children": [
+      "flex-layout.row#contentmobile"
+    ]
+  },
+
+  "search-result-layout.mobile#search": {
+    "children": [
       "react-flex-layout-row#filters",
       "flex-layout.row#banner-tv-mobile",
       "flex-layout.row#searchbread",
       "react-flex-layout-col#searchtitle-search",
       "total-products.v2",
       "flex-layout.row#fetchprevious",
-      "flex-layout.row#contentmobile",
+      "custom-profile-context#search-mobile-2",
       "flex-layout.row#fetchmore",
       "react-flex-layout-col#search-descriptions"
-    ]
-  },
-
-  "search-result-layout.mobile#search": {
-    "children": ["custom-profile-context#search-mobile-2"],
+    ],
     "props": {
       "pagination": "show-more",
       "mobileLayout": {
@@ -356,17 +371,19 @@
     }
   },
 
-  "flex-layout.row#banner-tv-mobile": {
-    "children": ["image#banner-tv-mobile"],
-    "props": {
+  "flex-layout.row#banner-tv-mobile":{
+    "children": [
+      "image#banner-tv-mobile"
+    ],
+    "props":{
       "fullWidth": true,
-      "blockClass": "search-banner-list"
+      "blockClass":"search-banner-list"
     }
   },
 
-  "image#banner-tv-mobile": {
+  "image#banner-tv-mobile":{
     "title": "Banner TV",
-    "props": {
+    "props":{
       "src": "/arquivos/bannerSearchMob.png"
     }
   },
@@ -376,20 +393,20 @@
       "rich-text#search-descriptions",
       "image#search-descriptions-image"
     ],
-    "props": {
+    "props":{
       "blockClass": "search-descriptions"
     }
   },
 
-  "rich-text#search-descriptions": {
-    "props": {
+  "rich-text#search-descriptions":{
+    "props":{
       "blockClass": "search-descriptions-text",
-      "text": "## SOBRE A CATEGORIA \n\n\n O Bom de Beer surgiu em 2016, como um espaço para conversar sobre cerveja. Aqui, nós mostramos que malte e lúpulo são muito mais do que meros ingredientes, e como a cultura cervejeira é gigante pelo mundo todo. Em 2019, nosso objetivo passou a ser ainda maior: Levar as cervejas especiais e a cultura cervejeira para todos! Aqui, você encontrará diversos rótulos e estilos de cerveja para receber em casa, além de produtos especiais. Quer sua cerveja favorita? O Bom de Beer leva até você! \n\n\n At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga. Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime. \n\n\n At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi."
+      "text":"## SOBRE A CATEGORIA \n\n\n O Bom de Beer surgiu em 2016, como um espaço para conversar sobre cerveja. Aqui, nós mostramos que malte e lúpulo são muito mais do que meros ingredientes, e como a cultura cervejeira é gigante pelo mundo todo. Em 2019, nosso objetivo passou a ser ainda maior: Levar as cervejas especiais e a cultura cervejeira para todos! Aqui, você encontrará diversos rótulos e estilos de cerveja para receber em casa, além de produtos especiais. Quer sua cerveja favorita? O Bom de Beer leva até você! \n\n\n At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga. Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime. \n\n\n At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi."
     }
   },
 
-  "image#search-descriptions-image": {
-    "props": {
+  "image#search-descriptions-image":{
+    "props":{
       "src": "/arquivos/bannercashbackbig.png"
     }
   },
@@ -478,29 +495,42 @@
   },
 
   "gallery-layout-switcher": {
-    "children": ["gallery-layout-option#grid", "gallery-layout-option#list"]
+    "children": [
+      "gallery-layout-option#grid",
+      "gallery-layout-option#list"
+    ]
   },
 
   "gallery-layout-option#grid": {
     "props": {
       "name": "grid"
     },
-    "children": ["icon-grid", "responsive-layout.desktop#textOptionGrid"]
+    "children": [
+      "icon-grid",
+      "responsive-layout.desktop#textOptionGrid"
+    ]
   },
 
   "gallery-layout-option#list": {
     "props": {
       "name": "list"
     },
-    "children": ["icon-inline-grid", "responsive-layout.desktop#textOptionList"]
+    "children": [
+      "icon-inline-grid",
+      "responsive-layout.desktop#textOptionList"
+    ]
   },
 
   "responsive-layout.desktop#textOptionGrid": {
-    "children": ["rich-text#option-grid"]
+    "children": [
+      "rich-text#option-grid"
+    ]
   },
 
   "responsive-layout.desktop#textOptionList": {
-    "children": ["rich-text#option-list"]
+    "children": [
+      "rich-text#option-list"
+    ]
   },
 
   "rich-text#option-grid": {
