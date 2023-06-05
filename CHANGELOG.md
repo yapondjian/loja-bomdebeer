@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [0.1.5] - 2023-05-31
 ### Fix
-- Correção de blocos duplicados dos templates de search
+- Correção de blocos duplicados dos templates de search e correção do ebit
 
 ## [0.1.2] - 2023-05-31
 ### Feat
