@@ -50,7 +50,9 @@
     }
   },
   "flex-layout.row#searchbread": {
-    "children": ["breadcrumb.search"],
+    "children": [
+      "breadcrumb.search"
+    ],
     "props": {
       "preserveLayoutOnMobile": true
     }
@@ -64,7 +66,9 @@
     }
   },
   "flex-layout.row#searchtitle": {
-    "children": ["search-title.v2"]
+    "children": [
+      "search-title.v2"
+    ]
   },
   "flex-layout.row#result": {
     "children": [
@@ -73,23 +77,36 @@
     ],
     "props": {
       "preventHorizontalStretch": true,
-      "blockClass": ["search-result", "search-result--content"]
+      "blockClass": [
+        "search-result",
+        "search-result--content"
+      ]
     }
   },
   // RESULTADO DE BUSCA DESKTOP
   "responsive-layout.desktop#filters": {
-    "children": ["flex-layout.row#result--desktop"]
+    "children": [
+      "flex-layout.row#result--desktop"
+    ]
   },
   "flex-layout.row#result--desktop": {
-    "children": ["flex-layout.col#filter", "flex-layout.col#content"],
+    "children": [
+      "flex-layout.col#filter",
+      "flex-layout.col#content"
+    ],
     "props": {
       "preventHorizontalStretch": true,
-      "blockClass": ["search-result", "search-result--desktop"]
+      "blockClass": [
+        "search-result",
+        "search-result--desktop"
+      ]
     }
   },
   // RESULTADO DE BUSCA MOBILE
   "responsive-layout.mobile#filters": {
-    "children": ["flex-layout.col#result--mobile"]
+    "children": [
+      "flex-layout.col#result--mobile"
+    ]
   },
   "flex-layout.col#result--mobile": {
     "children": [
@@ -97,20 +114,27 @@
       "flex-layout.col#content"
 
       // "customSwitchRender#text-seo-products"
+
     ],
     "props": {
-      "blockClass": ["search-result", "search-result--mobile"]
+      "blockClass": [
+        "search-result",
+        "search-result--mobile"
+      ]
     }
   },
   "image#banner-department-filter": {
-    "props": {}
+    "props": {
+    }
   },
 
   "customSwitchRender#text-seo-products": {
     "title": "on/off TEXT SEO",
-    "children": ["rich-text#text-seo-category"],
+    "children": [
+      "rich-text#text-seo-category"
+    ],
     "props": {
-      "active": false
+        "active": false
     }
   },
 
@@ -133,7 +157,10 @@
     }
   },
   "flex-layout.col#filter": {
-    "children": ["filter-navigator.v3", "image#banner-department-filter"],
+    "children": [
+      "filter-navigator.v3",
+      "image#banner-department-filter"
+    ],
     "props": {
       "preventVerticalStretch": true,
       "blockClass": "filterCol",
@@ -163,16 +190,23 @@
     }
   },
   "responsive-layout.desktop#searchinfo": {
-    "children": ["flex-layout.row#searchinfo"]
+    "children": [
+      "flex-layout.row#searchinfo"
+    ]
   },
   "flex-layout.row#searchinfo": {
-    "children": ["flex-layout.row#totalProduct-&-orderBy"],
+    "children": [
+      "flex-layout.row#totalProduct-&-orderBy"
+    ],
     "props": {
       "blockClass": "searchinfo"
     }
   },
   "flex-layout.row#totalProduct-&-orderBy": {
-    "children": ["total-products.v2", "order-by.v2"],
+    "children": [
+      "total-products.v2",
+      "order-by.v2"
+    ],
     "props": {
       "horizontalAlign": "right",
       "preventHorizontalStretch": true,
@@ -184,13 +218,17 @@
     "props": {
       "marginBottom": 3
     },
-    "children": ["search-fetch-previous"]
+    "children": [
+      "search-fetch-previous"
+    ]
   },
   "flex-layout.row#fetchmore": {
     "props": {
       "marginTop": 3
     },
-    "children": ["search-fetch-more"]
+    "children": [
+      "search-fetch-more"
+    ]
   },
   "search-fetch-previous": {
     "props": {
@@ -203,10 +241,15 @@
     }
   },
   "flex-layout.row#products": {
-    "children": ["search-content"]
+    "children": [
+      "search-content"
+    ]
   },
   "search-content": {
-    "blocks": ["gallery", "not-found"]
+    "blocks": [
+      "gallery",
+      "not-found"
+    ]
   },
   "search-result-layout.mobile": {
     "children": [
@@ -228,7 +271,9 @@
     }
   },
   "flex-layout.row#contentmobile": {
-    "children": ["search-content"],
+    "children": [
+      "search-content"
+    ],
     "props": {
       "preserveLayoutOnMobile": true,
       "preventHorizontalStretch": true
@@ -256,19 +301,25 @@
     }
   },
   "flex-layout.col#orderByMobile": {
-    "children": ["order-by.v2"],
+    "children": [
+      "order-by.v2"
+    ],
     "props": {
       "blockClass": "orderByMobileCol"
     }
   },
   "flex-layout.col#productCountMobile": {
-    "children": ["total-products.v2"],
+    "children": [
+      "total-products.v2"
+    ],
     "props": {
       "blockClass": "productCountMobileRow"
     }
   },
   "flex-layout.col#filterMobile": {
-    "children": ["filter-navigator.v3"],
+    "children": [
+      "filter-navigator.v3"
+    ],
     "props": {
       "blockClass": "filterMobileCol"
     }
@@ -297,13 +348,17 @@
     }
   },
   "flex-layout.row#not-found-bar": {
-    "children": ["search-bar#not-found-bar"],
+    "children": [
+      "search-bar#not-found-bar"
+    ],
     "props": {
       "horizontalAlign": "center"
     }
   },
   "search-bar#not-found-bar": {
-    "blocks": ["autocomplete-result-list.v2"],
+    "blocks": [
+      "autocomplete-result-list.v2"
+    ],
     "props": {
       "__unstableProductOriginVtex": true,
       "openAutocompleteOnFocus": true,
@@ -318,7 +373,9 @@
     }
   },
   "flex-layout.row#section-search-not-found-top": {
-    "children": ["flex-layout.col#section-search-not-found-top-content"],
+    "children": [
+      "flex-layout.col#section-search-not-found-top-content"
+    ],
     "props": {
       "blockClass": "section-search-top",
       "paddingTop": {
@@ -352,7 +409,9 @@
     }
   },
   "flex-layout.row#search-not-found-text-title": {
-    "children": ["rich-text#search-not-found-text-title"],
+    "children": [
+      "rich-text#search-not-found-text-title"
+    ],
     "props": {
       "horizontalAlign": "center"
     }
@@ -381,7 +440,9 @@
   },
   // COLEÇÃO 01
   "flex-layout.row#not-found-collection-title-01": {
-    "children": ["rich-text#not-found-collection-title-01"]
+    "children": [
+      "rich-text#not-found-collection-title-01"
+    ]
   },
   "rich-text#not-found-collection-title-01": {
     "props": {
@@ -390,14 +451,20 @@
     }
   },
   "flex-layout.row#not-found-collection-01": {
-    "children": ["list-context.product-list#not-found-collection-01"],
+    "children": [
+      "list-context.product-list#not-found-collection-01"
+    ],
     "props": {
       "marginBottom": 8
     }
   },
   "list-context.product-list#not-found-collection-01": {
-    "blocks": ["product-summary.shelf"],
-    "children": ["slider-layout#not-found-slider"],
+    "blocks": [
+      "product-summary.shelf#shelf-slider"
+    ],
+    "children": [
+      "slider-layout#not-found-slider"
+    ],
     "props": {
       "blockClass": "shelf_colecao_2",
       "orderBy": "OrderByTopSaleDESC"
@@ -405,7 +472,9 @@
   },
   // COLEÇÃO 02
   "flex-layout.row#not-found-collection-title-02": {
-    "children": ["rich-text#not-found-collection-title-02"]
+    "children": [
+      "rich-text#not-found-collection-title-02"
+    ]
   },
   "rich-text#not-found-collection-title-02": {
     "props": {
@@ -414,14 +483,20 @@
     }
   },
   "flex-layout.row#not-found-collection-02": {
-    "children": ["list-context.product-list#not-found-collection-02"],
+    "children": [
+      "list-context.product-list#not-found-collection-02"
+    ],
     "props": {
       "marginBottom": 8
     }
   },
   "list-context.product-list#not-found-collection-02": {
-    "blocks": ["product-summary.shelf"],
-    "children": ["slider-layout#not-found-slider"],
+    "blocks": [
+      "product-summary.shelf#shelf-slider"
+    ],
+    "children": [
+      "slider-layout#not-found-slider"
+    ],
     "props": {
       "blockClass": "shelf_colecao_2",
       "orderBy": "OrderByTopSaleDESC"
@@ -467,19 +542,29 @@
     "props": {
       "name": "grid"
     },
-    "children": ["icon-grid", "responsive-layout.desktop#textOptionGrid"]
+    "children": [
+      "icon-grid",
+      "responsive-layout.desktop#textOptionGrid"
+    ]
   },
   "gallery-layout-option#list": {
     "props": {
       "name": "list"
     },
-    "children": ["icon-inline-grid", "responsive-layout.desktop#textOptionList"]
+    "children": [
+      "icon-inline-grid",
+      "responsive-layout.desktop#textOptionList"
+    ]
   },
   "responsive-layout.desktop#textOptionGrid": {
-    "children": ["rich-text#option-grid"]
+    "children": [
+      "rich-text#option-grid"
+    ]
   },
   "responsive-layout.desktop#textOptionList": {
-    "children": ["rich-text#option-list"]
+    "children": [
+      "rich-text#option-list"
+    ]
   },
   "rich-text#option-grid": {
     "props": {
@@ -527,7 +612,10 @@
       "marginBottom": 4,
       "blockClass": "shelf-02"
     },
-    "children": ["product-selling-price#summary", "product-list-price"]
+    "children": [
+      "product-selling-price#summary",
+      "product-list-price"
+    ]
   },
   "product-installments-list-item": {
     "props": {
@@ -547,12 +635,17 @@
   },
   "product-price-savings#summary": {
     "props": {
-      "markers": ["discount"],
+      "markers": [
+        "discount"
+      ],
       "blockClass": "summary"
     }
   },
   "flex-layout.row#prices-&-wishlist": {
-    "children": ["flex-layout.col#shelf-prices", "add-to-list-btn"],
+    "children": [
+      "flex-layout.col#shelf-prices",
+      "add-to-list-btn"
+    ],
     "props": {
       "preserveLayoutOnMobile": true,
       "preventHorizontalStretch": true,
@@ -567,15 +660,15 @@
   },
   "slider-layout#demo-images": {
     "props": {
-      "itemsPerPage": {
-        "desktop": 1,
-        "tablet": 1,
-        "phone": 1
-      },
-      "fullWidth": true,
-      "infinite": true,
-      "showNavigationArrows": "desktopOnly",
-      "blockClass": ["banner-tv", "arrow-rounded"]
+        "itemsPerPage": {
+            "desktop": 1,
+            "tablet": 1,
+            "phone": 1
+        },
+        "fullWidth" : true,
+        "infinite": true,
+        "showNavigationArrows": "desktopOnly",
+        "blockClass": ["banner-tv", "arrow-rounded"]
     }
   }
 }
