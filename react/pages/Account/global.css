@@ -227,7 +227,12 @@
           :global(.vtex-account) :global(.vtex-my-account-1-x-addressList) :global(.vtex-my-account-1-x-addressBox) :global(.vtex-my-account-1-x-boxContainer) :global(.vtex-my-account-1-x-boxContainerFooter) :global(.vtex-button__label)::after {
             content: 'Alterar dados';
             font-size: 13px; }
-  :global(.vtex-account) :global(a[href="#/subscriptions"]) {
-    display: none; }
   :global(.vtex-account) :global(.vtex-my-orders-app-3-x-cancelBtn) {
     display: none; }
+  :global(.vtex-account) :global(.subscription__listing-card) :global(.bg-action-secondary) {
+    border: none;
+    height: 50px;
+    background: #F1B51C;
+    border-radius: 4px; }
+    :global(.vtex-account) :global(.subscription__listing-card) :global(.bg-action-secondary):hover {
+      background-color: #000000; }
