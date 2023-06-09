@@ -20,10 +20,17 @@ const Thermometer: StorefrontFunctionComponent<ThermometerProps> = ({
   const [progress, setProgress]: any = useState(0)
 
   const getTotal = (orderForm: any) => {
-    const itemsTotal = orderForm?.totalizers.find(
-      (totalizer: any) => totalizer.id.toLowerCase() === 'items'
-    )
-    const total = itemsTotal ? itemsTotal.value / 100 : 0
+    let itemsTotal = 0
+
+    orderForm?.items.forEach((item: any) => {
+      if(!item.attachments.length ) {
+        itemsTotal += item.sellingPrice
+        console.warn('itemsTotal')
+        console.log(itemsTotal)
+      }
+    })
+
+    const total = itemsTotal ? itemsTotal / 100 : 0
 
     setCurrentValue(total)
   }
@@ -36,7 +43,7 @@ const Thermometer: StorefrontFunctionComponent<ThermometerProps> = ({
   useEffect(() => {
     getProgress()
   }, [currentValue])
-  
+
   useEffect(() => {
     const totalizer = orderForm?.totalizers
 
